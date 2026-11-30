@@ -1,0 +1,39 @@
+import json, os, sys, pytest
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
+from latam import has_vosotros, note
+from scenarios import tag, SCENARIOS
+from grade import level
+
+BANK = os.path.join(os.path.dirname(__file__), "..", "..", "app", "data", "bank.json")
+ranks = {"hola": 1, "si": 2, "sabido": 900, "habría": 7000, "reservado": 6000, "otra": 50, "habitación": 800, "hubiera": 3000}
+
+def test_vosotros_detected():
+    assert has_vosotros("¿Vosotros tenéis hambre?")
+    assert has_vosotros("¿Queréis venir?")
+    assert has_vosotros("Os lo dije.")
+    assert not has_vosotros("¿Ustedes tienen hambre?")
+    assert not has_vosotros("¿Dónde está el baño?")
+
+def test_latam_note():
+    assert note("Alquilé un coche.") == "coche → carro / auto"
+    assert note("Tengo un carro.") is None
+
+def test_tag():
+    assert tag("¿Dónde está la estación de tren?", "Where is the train station?") == "transport"
+    assert tag("La cuenta, por favor.", "The check, please.") == "restaurant"
+    assert tag("Tom obedeció.", "Tom obeyed.") is None
+
+def test_level_ordering():
+    assert level("Hola.", ranks) == 1
+    assert level("Hola.", ranks) < level("Si hubiera sabido, habría reservado otra habitación.", ranks)
+
+def test_bank_constraints():
+    if not os.path.exists(BANK):
+        pytest.fail("bank.json not built")
+    b = json.load(open(BANK))
+    assert 600 <= len(b) <= 900
+    assert {x["speaker"] for x in b} <= {"chile", "spain"}
+    assert not any(has_vosotros(x["es"]) for x in b)
+    assert all(1 <= x["level"] <= 6 for x in b)
+    assert {x["scenario"] for x in b} == set(SCENARIOS)
+    assert len({x["id"] for x in b}) == len(b)

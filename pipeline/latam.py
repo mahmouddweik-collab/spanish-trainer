@@ -1,0 +1,41 @@
+"""Latin American filter: detect vosotros forms and flag Spain-only words."""
+import re
+
+_VOS_WORDS = re.compile(r"\b(vosotr[oa]s|vuestr[oa]s?|os)\b", re.I)
+_VOS_VERB = re.compile(r"\b\w+(áis|éis|ís)\b", re.I)
+_NOT_VERBS = {"país", "anís", "parís", "maíz", "jerséis", "lis", "tenís", "frenesís"}
+
+def has_vosotros(es: str) -> bool:
+    if _VOS_WORDS.search(es):
+        return True
+    for m in _VOS_VERB.finditer(es):
+        if m.group(0).lower() not in _NOT_VERBS:
+            return True
+    return False
+
+# Spain-only word (regex on a word stem) -> note shown to learner
+GLOSSARY = [
+    (r"coches?", "coche → carro / auto"),
+    (r"móvil(es)?", "móvil → celular"),
+    (r"ordenador(es)?", "ordenador → computadora"),
+    (r"billetes? (de|para) (tren|avión|autobús|metro|ida)", "billete → boleto / pasaje"),
+    (r"zumos?", "zumo → jugo"),
+    (r"(coger|cojo|coges|coge|cogemos|cogen|cogí|cogió|cogimos|cogieron|coja|cogido)", "coger → tomar / agarrar (in much of Latin America «coger» is vulgar)"),
+    (r"gafas", "gafas → lentes / anteojos"),
+    (r"patatas?", "patata → papa"),
+    (r"vale", "vale → está bien / de acuerdo / dale"),
+    (r"pisos?", "piso (apartment) → departamento / apartamento"),
+    (r"autobús|autobuses", "autobús → camión (MX) / colectivo (AR) / bus"),
+    (r"conducir|conduce|conduzco|conduces|conducía", "conducir → manejar"),
+    (r"aparcar|aparcamiento|aparqué", "aparcar → estacionar"),
+    (r"melocot[oó]n(es)?", "melocotón → durazno"),
+    (r"chaquetas?", "chaqueta → chamarra (MX) / campera (AR) / chaqueta"),
+    (r"zapatillas?", "zapatillas → tenis / zapatillas"),
+    (r"ascensor(es)?", "ascensor → elevador (MX) / ascensor"),
+    (r"guay", "guay → chévere / padre / bacán"),
+]
+_GLOSS = [(re.compile(r"\b(" + p + r")\b", re.I), n) for p, n in GLOSSARY]
+
+def note(es: str):
+    notes = [n for rx, n in _GLOSS if rx.search(es)]
+    return "; ".join(notes) if notes else None
