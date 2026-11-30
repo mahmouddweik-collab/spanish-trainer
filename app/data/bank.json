@@ -9,7 +9,10 @@
 "audio_id": 1392,
 "license": "CC BY-NC 4.0",
 "audio": "clips/2636.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 0,
+"length": 13791
 },
 {
 "id": 2826,
@@ -21,7 +24,10 @@
 "audio_id": 1499,
 "license": "CC BY-NC 4.0",
 "audio": "clips/2826.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 13791,
+"length": 11283
 },
 {
 "id": 2998,
@@ -33,7 +39,10 @@
 "audio_id": 1586,
 "license": "CC BY-NC 4.0",
 "audio": "clips/2998.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 25074,
+"length": 9403
 },
 {
 "id": 3071,
@@ -45,7 +54,10 @@
 "audio_id": 1627,
 "license": "CC BY-NC 4.0",
 "audio": "clips/3071.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 34477,
+"length": 10448
 },
 {
 "id": 6144,
@@ -57,7 +69,10 @@
 "audio_id": 2034,
 "license": "CC BY-NC 4.0",
 "audio": "clips/6144.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 44925,
+"length": 8567
 },
 {
 "id": 445693,
@@ -69,7 +84,10 @@
 "audio_id": 34489,
 "license": "CC BY-NC 4.0",
 "audio": "clips/445693.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 53492,
+"length": 11283
 },
 {
 "id": 459233,
@@ -81,7 +99,10 @@
 "audio_id": 35310,
 "license": "CC BY-NC 4.0",
 "audio": "clips/459233.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 64775,
+"length": 13791
 },
 {
 "id": 463434,
@@ -93,7 +114,10 @@
 "audio_id": 35535,
 "license": "CC BY-NC 4.0",
 "audio": "clips/463434.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 78566,
+"length": 12955
 },
 {
 "id": 481456,
@@ -105,7 +129,10 @@
 "audio_id": 36158,
 "license": "CC BY-NC 4.0",
 "audio": "clips/481456.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 91521,
+"length": 14209
 },
 {
 "id": 483485,
@@ -117,7 +144,10 @@
 "audio_id": 36317,
 "license": "CC BY-NC 4.0",
 "audio": "clips/483485.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 105730,
+"length": 10030
 },
 {
 "id": 497588,
@@ -129,7 +159,10 @@
 "audio_id": 38005,
 "license": "CC BY-NC 4.0",
 "audio": "clips/497588.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 115760,
+"length": 12537
 },
 {
 "id": 499618,
@@ -141,7 +174,10 @@
 "audio_id": 38066,
 "license": "CC BY-NC 4.0",
 "audio": "clips/499618.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 128297,
+"length": 13373
 },
 {
 "id": 1010255,
@@ -153,7 +189,10 @@
 "audio_id": 721109,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1010255.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 141670,
+"length": 14594
 },
 {
 "id": 1069631,
@@ -165,7 +204,10 @@
 "audio_id": 450156,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1069631.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 156264,
+"length": 10698
 },
 {
 "id": 1100834,
@@ -177,7 +219,10 @@
 "audio_id": 721211,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1100834.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 166962,
+"length": 11348
 },
 {
 "id": 1690751,
@@ -189,7 +234,10 @@
 "audio_id": 77359,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1690751.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 178310,
+"length": 12955
 },
 {
 "id": 1784819,
@@ -201,7 +249,10 @@
 "audio_id": 79404,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1784819.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 191265,
+"length": 11350
 },
 {
 "id": 5056708,
@@ -213,7 +264,10 @@
 "audio_id": 462005,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/5056708.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 202615,
+"length": 11347
 },
 {
 "id": 2756,
@@ -225,7 +279,10 @@
 "audio_id": 1464,
 "license": "CC BY-NC 4.0",
 "audio": "clips/2756.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 213962,
+"length": 16090
 },
 {
 "id": 330011,
@@ -237,7 +294,10 @@
 "audio_id": 25330,
 "license": "CC BY-NC 4.0",
 "audio": "clips/330011.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 230052,
+"length": 21314
 },
 {
 "id": 454549,
@@ -249,7 +309,10 @@
 "audio_id": 35018,
 "license": "CC BY-NC 4.0",
 "audio": "clips/454549.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 251366,
+"length": 15254
 },
 {
 "id": 463424,
@@ -261,7 +324,10 @@
 "audio_id": 35527,
 "license": "CC BY-NC 4.0",
 "audio": "clips/463424.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 266620,
+"length": 18180
 },
 {
 "id": 473453,
@@ -273,7 +339,10 @@
 "audio_id": 35732,
 "license": "CC BY-NC 4.0",
 "audio": "clips/473453.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 284800,
+"length": 17344
 },
 {
 "id": 475529,
@@ -285,7 +354,10 @@
 "audio_id": 35824,
 "license": "CC BY-NC 4.0",
 "audio": "clips/475529.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 302144,
+"length": 15672
 },
 {
 "id": 493661,
@@ -297,7 +369,10 @@
 "audio_id": 37744,
 "license": "CC BY-NC 4.0",
 "audio": "clips/493661.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 317816,
+"length": 19643
 },
 {
 "id": 497564,
@@ -309,7 +384,10 @@
 "audio_id": 37993,
 "license": "CC BY-NC 4.0",
 "audio": "clips/497564.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 337459,
+"length": 11283
 },
 {
 "id": 499628,
@@ -321,7 +399,10 @@
 "audio_id": 38068,
 "license": "CC BY-NC 4.0",
 "audio": "clips/499628.mp3",
-"latam": "gafas → lentes / anteojos"
+"latam": "gafas → lentes / anteojos",
+"pack": "audio/directions.bin",
+"offset": 348742,
+"length": 14418
 },
 {
 "id": 501936,
@@ -333,7 +414,10 @@
 "audio_id": 38149,
 "license": "CC BY-NC 4.0",
 "audio": "clips/501936.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 363160,
+"length": 12537
 },
 {
 "id": 503632,
@@ -345,7 +429,10 @@
 "audio_id": 38253,
 "license": "CC BY-NC 4.0",
 "audio": "clips/503632.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 375697,
+"length": 21314
 },
 {
 "id": 1180509,
@@ -357,7 +444,10 @@
 "audio_id": 636701,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1180509.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 397011,
+"length": 14598
 },
 {
 "id": 1390060,
@@ -369,7 +459,10 @@
 "audio_id": 525395,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1390060.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 411609,
+"length": 11132
 },
 {
 "id": 1507732,
@@ -381,7 +474,10 @@
 "audio_id": 531681,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1507732.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 422741,
+"length": 12223
 },
 {
 "id": 1697831,
@@ -393,7 +489,10 @@
 "audio_id": 77612,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1697831.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 434964,
+"length": 19225
 },
 {
 "id": 1706161,
@@ -405,7 +504,10 @@
 "audio_id": 78060,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1706161.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 454189,
+"length": 19016
 },
 {
 "id": 1706313,
@@ -417,7 +519,10 @@
 "audio_id": 78084,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1706313.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 473205,
+"length": 14836
 },
 {
 "id": 2259714,
@@ -429,7 +534,10 @@
 "audio_id": 594614,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2259714.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 488041,
+"length": 16978
 },
 {
 "id": 2723,
@@ -441,7 +549,10 @@
 "audio_id": 1444,
 "license": "CC BY-NC 4.0",
 "audio": "clips/2723.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 505019,
+"length": 18598
 },
 {
 "id": 2841,
@@ -453,7 +564,10 @@
 "audio_id": 1508,
 "license": "CC BY-NC 4.0",
 "audio": "clips/2841.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 523617,
+"length": 14209
 },
 {
 "id": 3029,
@@ -465,7 +579,10 @@
 "audio_id": 1605,
 "license": "CC BY-NC 4.0",
 "audio": "clips/3029.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 537826,
+"length": 29256
 },
 {
 "id": 449886,
@@ -477,7 +594,10 @@
 "audio_id": 34702,
 "license": "CC BY-NC 4.0",
 "audio": "clips/449886.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 567082,
+"length": 20896
 },
 {
 "id": 475340,
@@ -489,7 +609,10 @@
 "audio_id": 35811,
 "license": "CC BY-NC 4.0",
 "audio": "clips/475340.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 587978,
+"length": 20061
 },
 {
 "id": 475555,
@@ -501,7 +624,10 @@
 "audio_id": 35829,
 "license": "CC BY-NC 4.0",
 "audio": "clips/475555.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 608039,
+"length": 23822
 },
 {
 "id": 483510,
@@ -513,7 +639,10 @@
 "audio_id": 36319,
 "license": "CC BY-NC 4.0",
 "audio": "clips/483510.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 631861,
+"length": 26539
 },
 {
 "id": 493002,
@@ -525,7 +654,10 @@
 "audio_id": 37726,
 "license": "CC BY-NC 4.0",
 "audio": "clips/493002.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 658400,
+"length": 18180
 },
 {
 "id": 534053,
@@ -537,7 +669,10 @@
 "audio_id": 39100,
 "license": "CC BY-NC 4.0",
 "audio": "clips/534053.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 676580,
+"length": 20479
 },
 {
 "id": 1116640,
@@ -549,7 +684,10 @@
 "audio_id": 64365,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1116640.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 697059,
+"length": 26539
 },
 {
 "id": 1687962,
@@ -561,7 +699,10 @@
 "audio_id": 77195,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1687962.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 723598,
+"length": 26121
 },
 {
 "id": 1693477,
@@ -573,7 +714,10 @@
 "audio_id": 77441,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1693477.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 749719,
+"length": 21732
 },
 {
 "id": 1695277,
@@ -585,7 +729,10 @@
 "audio_id": 77547,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1695277.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 771451,
+"length": 16926
 },
 {
 "id": 1701674,
@@ -597,7 +744,10 @@
 "audio_id": 77760,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1701674.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 788377,
+"length": 19643
 },
 {
 "id": 1854963,
@@ -609,7 +759,10 @@
 "audio_id": 704046,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1854963.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 808020,
+"length": 15464
 },
 {
 "id": 5201631,
@@ -621,7 +774,10 @@
 "audio_id": 552255,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/5201631.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 823484,
+"length": 17418
 },
 {
 "id": 5633109,
@@ -633,7 +789,10 @@
 "audio_id": 296324,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/5633109.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 840902,
+"length": 24325
 },
 {
 "id": 7411066,
@@ -645,7 +804,10 @@
 "audio_id": 540901,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/7411066.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 865227,
+"length": 16768
 },
 {
 "id": 3050,
@@ -657,7 +819,10 @@
 "audio_id": 733123,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/3050.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 881995,
+"length": 21316
 },
 {
 "id": 453648,
@@ -669,7 +834,10 @@
 "audio_id": 34935,
 "license": "CC BY-NC 4.0",
 "audio": "clips/453648.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 903311,
+"length": 24449
 },
 {
 "id": 727826,
@@ -681,7 +849,10 @@
 "audio_id": 931416,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/727826.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 927760,
+"length": 81755
 },
 {
 "id": 774321,
@@ -693,7 +864,10 @@
 "audio_id": 691795,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/774321.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 1009515,
+"length": 19803
 },
 {
 "id": 845517,
@@ -705,7 +879,10 @@
 "audio_id": 691871,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/845517.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 1029318,
+"length": 21317
 },
 {
 "id": 969733,
@@ -717,7 +894,10 @@
 "audio_id": 706034,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/969733.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 1050635,
+"length": 16987
 },
 {
 "id": 1126410,
@@ -729,7 +909,10 @@
 "audio_id": 64700,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1126410.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 1067622,
+"length": 28420
 },
 {
 "id": 1136803,
@@ -741,7 +924,10 @@
 "audio_id": 599997,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1136803.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 1096042,
+"length": 14390
 },
 {
 "id": 1215345,
@@ -753,7 +939,10 @@
 "audio_id": 587326,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1215345.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 1110432,
+"length": 19805
 },
 {
 "id": 1278739,
@@ -765,7 +954,10 @@
 "audio_id": 692719,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1278739.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 1130237,
+"length": 18939
 },
 {
 "id": 1688140,
@@ -777,7 +969,10 @@
 "audio_id": 77221,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1688140.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 1149176,
+"length": 24867
 },
 {
 "id": 1695489,
@@ -789,7 +984,10 @@
 "audio_id": 77567,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1695489.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 1174043,
+"length": 23404
 },
 {
 "id": 1698447,
@@ -801,7 +999,10 @@
 "audio_id": 767840,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1698447.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 1197447,
+"length": 31948
 },
 {
 "id": 1766846,
@@ -813,7 +1014,10 @@
 "audio_id": 689387,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1766846.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 1229395,
+"length": 17413
 },
 {
 "id": 2268713,
@@ -825,7 +1029,10 @@
 "audio_id": 689533,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2268713.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 1246808,
+"length": 17418
 },
 {
 "id": 6404579,
@@ -837,7 +1044,10 @@
 "audio_id": 585967,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/6404579.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 1264226,
+"length": 15908
 },
 {
 "id": 6457109,
@@ -849,7 +1059,10 @@
 "audio_id": 585978,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/6457109.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 1280134,
+"length": 14170
 },
 {
 "id": 10067116,
@@ -861,7 +1074,10 @@
 "audio_id": 858020,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/10067116.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 1294304,
+"length": 64520
 },
 {
 "id": 475259,
@@ -873,7 +1089,10 @@
 "audio_id": 35798,
 "license": "CC BY-NC 4.0",
 "audio": "clips/475259.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 1358824,
+"length": 30092
 },
 {
 "id": 514871,
@@ -885,7 +1104,10 @@
 "audio_id": 691361,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/514871.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 1388916,
+"length": 24357
 },
 {
 "id": 855888,
@@ -897,7 +1119,10 @@
 "audio_id": 733523,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/855888.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 1413273,
+"length": 21973
 },
 {
 "id": 862670,
@@ -909,7 +1134,10 @@
 "audio_id": 928985,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/862670.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 1435246,
+"length": 93685
 },
 {
 "id": 872359,
@@ -921,7 +1149,10 @@
 "audio_id": 929751,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/872359.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 1528931,
+"length": 75493
 },
 {
 "id": 973112,
@@ -933,7 +1164,10 @@
 "audio_id": 692154,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/973112.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 1604424,
+"length": 20022
 },
 {
 "id": 976287,
@@ -945,7 +1179,10 @@
 "audio_id": 553953,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/976287.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 1624446,
+"length": 23922
 },
 {
 "id": 1128912,
@@ -957,7 +1194,10 @@
 "audio_id": 64880,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1128912.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 1648368,
+"length": 34480
 },
 {
 "id": 1136898,
@@ -969,7 +1209,10 @@
 "audio_id": 65157,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1136898.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 1682848,
+"length": 32181
 },
 {
 "id": 1882284,
@@ -981,7 +1224,10 @@
 "audio_id": 693710,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1882284.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 1715029,
+"length": 16997
 },
 {
 "id": 2886597,
@@ -993,7 +1239,10 @@
 "audio_id": 635459,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2886597.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 1732026,
+"length": 63898
 },
 {
 "id": 3300147,
@@ -1005,7 +1254,10 @@
 "audio_id": 551969,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/3300147.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 1795924,
+"length": 20664
 },
 {
 "id": 5720494,
@@ -1017,7 +1269,10 @@
 "audio_id": 301551,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/5720494.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 1816588,
+"length": 34523
 },
 {
 "id": 5854224,
@@ -1029,7 +1284,10 @@
 "audio_id": 306466,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/5854224.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 1851111,
+"length": 28241
 },
 {
 "id": 6629989,
@@ -1041,7 +1299,10 @@
 "audio_id": 616008,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/6629989.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 1879352,
+"length": 19581
 },
 {
 "id": 6684866,
@@ -1053,7 +1314,10 @@
 "audio_id": 616108,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/6684866.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 1898933,
+"length": 18294
 },
 {
 "id": 9728223,
@@ -1065,7 +1329,10 @@
 "audio_id": 823839,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/9728223.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 1917227,
+"length": 70914
 },
 {
 "id": 10106244,
@@ -1077,7 +1344,10 @@
 "audio_id": 871964,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/10106244.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 1988141,
+"length": 61246
 },
 {
 "id": 977998,
@@ -1089,7 +1359,10 @@
 "audio_id": 692200,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/977998.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 2049387,
+"length": 23054
 },
 {
 "id": 1330909,
@@ -1101,7 +1374,10 @@
 "audio_id": 608805,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1330909.mp3",
-"latam": "gafas → lentes / anteojos"
+"latam": "gafas → lentes / anteojos",
+"pack": "audio/directions.bin",
+"offset": 2072441,
+"length": 23918
 },
 {
 "id": 6760607,
@@ -1113,7 +1389,10 @@
 "audio_id": 611976,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/6760607.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/directions.bin",
+"offset": 2096359,
+"length": 19806
 },
 {
 "id": 2884,
@@ -1125,7 +1404,10 @@
 "audio_id": 1526,
 "license": "CC BY-NC 4.0",
 "audio": "clips/2884.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 0,
+"length": 10865
 },
 {
 "id": 3056,
@@ -1137,7 +1419,10 @@
 "audio_id": 1618,
 "license": "CC BY-NC 4.0",
 "audio": "clips/3056.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 10865,
+"length": 19016
 },
 {
 "id": 455032,
@@ -1149,7 +1434,10 @@
 "audio_id": 35093,
 "license": "CC BY-NC 4.0",
 "audio": "clips/455032.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 29881,
+"length": 13791
 },
 {
 "id": 461015,
@@ -1161,7 +1449,10 @@
 "audio_id": 35408,
 "license": "CC BY-NC 4.0",
 "audio": "clips/461015.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 43672,
+"length": 12537
 },
 {
 "id": 475610,
@@ -1173,7 +1464,10 @@
 "audio_id": 35844,
 "license": "CC BY-NC 4.0",
 "audio": "clips/475610.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 56209,
+"length": 13791
 },
 {
 "id": 483521,
@@ -1185,7 +1479,10 @@
 "audio_id": 36321,
 "license": "CC BY-NC 4.0",
 "audio": "clips/483521.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 70000,
+"length": 11701
 },
 {
 "id": 490944,
@@ -1197,7 +1494,10 @@
 "audio_id": 37566,
 "license": "CC BY-NC 4.0",
 "audio": "clips/490944.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 81701,
+"length": 13373
 },
 {
 "id": 945387,
@@ -1209,7 +1509,10 @@
 "audio_id": 438307,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/945387.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 95074,
+"length": 12210
 },
 {
 "id": 1198554,
@@ -1221,7 +1524,10 @@
 "audio_id": 442598,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1198554.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 107284,
+"length": 10693
 },
 {
 "id": 1476557,
@@ -1233,7 +1539,10 @@
 "audio_id": 599116,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1476557.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 117977,
+"length": 11999
 },
 {
 "id": 1505974,
@@ -1245,7 +1554,10 @@
 "audio_id": 501199,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1505974.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 129976,
+"length": 11131
 },
 {
 "id": 1705578,
@@ -1257,7 +1569,10 @@
 "audio_id": 78019,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1705578.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 141107,
+"length": 12119
 },
 {
 "id": 2038454,
@@ -1269,7 +1584,10 @@
 "audio_id": 97957,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2038454.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 153226,
+"length": 11564
 },
 {
 "id": 2096613,
@@ -1281,7 +1599,10 @@
 "audio_id": 637058,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2096613.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 164790,
+"length": 11563
 },
 {
 "id": 2136703,
@@ -1293,7 +1614,10 @@
 "audio_id": 639872,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2136703.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 176353,
+"length": 10479
 },
 {
 "id": 2474162,
@@ -1305,7 +1629,10 @@
 "audio_id": 441718,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2474162.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 186832,
+"length": 11129
 },
 {
 "id": 4548467,
@@ -1317,7 +1644,10 @@
 "audio_id": 637231,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/4548467.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 197961,
+"length": 9829
 },
 {
 "id": 4799595,
@@ -1329,7 +1659,10 @@
 "audio_id": 735075,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/4799595.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 207790,
+"length": 13732
 },
 {
 "id": 3028,
@@ -1341,7 +1674,10 @@
 "audio_id": 1604,
 "license": "CC BY-NC 4.0",
 "audio": "clips/3028.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 221522,
+"length": 16926
 },
 {
 "id": 454978,
@@ -1353,7 +1689,10 @@
 "audio_id": 35075,
 "license": "CC BY-NC 4.0",
 "audio": "clips/454978.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 238448,
+"length": 19016
 },
 {
 "id": 459196,
@@ -1365,7 +1704,10 @@
 "audio_id": 35303,
 "license": "CC BY-NC 4.0",
 "audio": "clips/459196.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 257464,
+"length": 19225
 },
 {
 "id": 534282,
@@ -1377,7 +1719,10 @@
 "audio_id": 39118,
 "license": "CC BY-NC 4.0",
 "audio": "clips/534282.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 276689,
+"length": 18180
 },
 {
 "id": 632683,
@@ -1389,7 +1734,10 @@
 "audio_id": 568223,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/632683.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 294869,
+"length": 15467
 },
 {
 "id": 1178518,
@@ -1401,7 +1749,10 @@
 "audio_id": 552733,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1178518.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 310336,
+"length": 13734
 },
 {
 "id": 1701725,
@@ -1413,7 +1764,10 @@
 "audio_id": 77768,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1701725.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 324070,
+"length": 15672
 },
 {
 "id": 1705542,
@@ -1425,7 +1779,10 @@
 "audio_id": 77996,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1705542.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 339742,
+"length": 17762
 },
 {
 "id": 1799856,
@@ -1437,7 +1794,10 @@
 "audio_id": 590347,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1799856.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 357504,
+"length": 15249
 },
 {
 "id": 1968931,
@@ -1449,7 +1809,10 @@
 "audio_id": 90738,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1968931.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 372753,
+"length": 11993
 },
 {
 "id": 2208884,
@@ -1461,7 +1824,10 @@
 "audio_id": 518158,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2208884.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 384746,
+"length": 15242
 },
 {
 "id": 2857608,
@@ -1473,7 +1839,10 @@
 "audio_id": 582401,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2857608.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 399988,
+"length": 18498
 },
 {
 "id": 4392692,
@@ -1485,7 +1854,10 @@
 "audio_id": 459090,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/4392692.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 418486,
+"length": 12870
 },
 {
 "id": 4600492,
@@ -1497,7 +1869,10 @@
 "audio_id": 448526,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/4600492.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 431356,
+"length": 11995
 },
 {
 "id": 5131616,
@@ -1509,7 +1884,10 @@
 "audio_id": 633817,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/5131616.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 443351,
+"length": 35870
 },
 {
 "id": 5566234,
@@ -1521,7 +1899,10 @@
 "audio_id": 704295,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/5566234.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 479221,
+"length": 11357
 },
 {
 "id": 6826486,
@@ -1533,7 +1914,10 @@
 "audio_id": 506264,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/6826486.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 490578,
+"length": 15685
 },
 {
 "id": 9704237,
@@ -1545,7 +1929,10 @@
 "audio_id": 820376,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/9704237.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 506263,
+"length": 48233
 },
 {
 "id": 2606,
@@ -1557,7 +1944,10 @@
 "audio_id": 1374,
 "license": "CC BY-NC 4.0",
 "audio": "clips/2606.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 554496,
+"length": 22986
 },
 {
 "id": 452054,
@@ -1569,7 +1959,10 @@
 "audio_id": 34821,
 "license": "CC BY-NC 4.0",
 "audio": "clips/452054.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 577482,
+"length": 19016
 },
 {
 "id": 453654,
@@ -1581,7 +1974,10 @@
 "audio_id": 34938,
 "license": "CC BY-NC 4.0",
 "audio": "clips/453654.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 596498,
+"length": 19643
 },
 {
 "id": 453850,
@@ -1593,7 +1989,10 @@
 "audio_id": 34958,
 "license": "CC BY-NC 4.0",
 "audio": "clips/453850.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 616141,
+"length": 23404
 },
 {
 "id": 454564,
@@ -1605,7 +2004,10 @@
 "audio_id": 35022,
 "license": "CC BY-NC 4.0",
 "audio": "clips/454564.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 639545,
+"length": 17344
 },
 {
 "id": 454980,
@@ -1617,7 +2019,10 @@
 "audio_id": 35077,
 "license": "CC BY-NC 4.0",
 "audio": "clips/454980.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 656889,
+"length": 24449
 },
 {
 "id": 481989,
@@ -1629,7 +2034,10 @@
 "audio_id": 36234,
 "license": "CC BY-NC 4.0",
 "audio": "clips/481989.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 681338,
+"length": 18180
 },
 {
 "id": 490938,
@@ -1641,7 +2049,10 @@
 "audio_id": 37565,
 "license": "CC BY-NC 4.0",
 "audio": "clips/490938.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 699518,
+"length": 27793
 },
 {
 "id": 534046,
@@ -1653,7 +2064,10 @@
 "audio_id": 39098,
 "license": "CC BY-NC 4.0",
 "audio": "clips/534046.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 727311,
+"length": 16926
 },
 {
 "id": 979463,
@@ -1665,7 +2079,10 @@
 "audio_id": 706286,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/979463.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 744237,
+"length": 15474
 },
 {
 "id": 1123267,
@@ -1677,7 +2094,10 @@
 "audio_id": 64547,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1123267.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 759711,
+"length": 16090
 },
 {
 "id": 1134223,
@@ -1689,7 +2109,10 @@
 "audio_id": 65056,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1134223.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 775801,
+"length": 23822
 },
 {
 "id": 1238589,
@@ -1701,7 +2124,10 @@
 "audio_id": 531590,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1238589.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 799623,
+"length": 16550
 },
 {
 "id": 1688066,
@@ -1713,7 +2139,10 @@
 "audio_id": 77217,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1688066.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 816173,
+"length": 22568
 },
 {
 "id": 1690874,
@@ -1725,7 +2154,10 @@
 "audio_id": 77384,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1690874.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 838741,
+"length": 20896
 },
 {
 "id": 6569891,
@@ -1737,7 +2169,10 @@
 "audio_id": 410488,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/6569891.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 859637,
+"length": 13516
 },
 {
 "id": 6618010,
@@ -1749,7 +2184,10 @@
 "audio_id": 416128,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/6618010.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 873153,
+"length": 16973
 },
 {
 "id": 6634265,
@@ -1761,7 +2199,10 @@
 "audio_id": 616023,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/6634265.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 890126,
+"length": 19150
 },
 {
 "id": 342724,
@@ -1773,7 +2214,10 @@
 "audio_id": 527199,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/342724.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 909276,
+"length": 16983
 },
 {
 "id": 460869,
@@ -1785,7 +2229,10 @@
 "audio_id": 35371,
 "license": "CC BY-NC 4.0",
 "audio": "clips/460869.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 926259,
+"length": 27375
 },
 {
 "id": 540333,
@@ -1797,7 +2244,10 @@
 "audio_id": 568176,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/540333.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 953634,
+"length": 13733
 },
 {
 "id": 666102,
@@ -1809,7 +2259,10 @@
 "audio_id": 833092,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/666102.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 967367,
+"length": 78315
 },
 {
 "id": 1007943,
@@ -1821,7 +2274,10 @@
 "audio_id": 721107,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1007943.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 1045682,
+"length": 19590
 },
 {
 "id": 1115586,
@@ -1833,7 +2289,10 @@
 "audio_id": 64225,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1115586.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 1065272,
+"length": 36152
 },
 {
 "id": 1131304,
@@ -1845,7 +2304,10 @@
 "audio_id": 64977,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1131304.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 1101424,
+"length": 24031
 },
 {
 "id": 1133052,
@@ -1857,7 +2319,10 @@
 "audio_id": 65034,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1133052.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 1125455,
+"length": 34898
 },
 {
 "id": 1137091,
@@ -1869,7 +2334,10 @@
 "audio_id": 65187,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1137091.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 1160353,
+"length": 26539
 },
 {
 "id": 1264234,
@@ -1881,7 +2349,10 @@
 "audio_id": 687644,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1264234.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 1186892,
+"length": 15469
 },
 {
 "id": 1322698,
@@ -1893,7 +2364,10 @@
 "audio_id": 353999,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1322698.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 1202361,
+"length": 15900
 },
 {
 "id": 1441634,
@@ -1905,7 +2379,10 @@
 "audio_id": 609078,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1441634.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 1218261,
+"length": 20666
 },
 {
 "id": 1747144,
@@ -1917,7 +2394,10 @@
 "audio_id": 693473,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1747144.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 1238927,
+"length": 17414
 },
 {
 "id": 1939054,
@@ -1929,7 +2409,10 @@
 "audio_id": 767890,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1939054.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 1256341,
+"length": 30600
 },
 {
 "id": 3006676,
@@ -1941,7 +2424,10 @@
 "audio_id": 594869,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/3006676.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 1286941,
+"length": 16763
 },
 {
 "id": 5720497,
@@ -1953,7 +2439,10 @@
 "audio_id": 301554,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/5720497.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 1303704,
+"length": 23035
 },
 {
 "id": 6627104,
@@ -1965,7 +2454,10 @@
 "audio_id": 417850,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/6627104.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 1326739,
+"length": 22180
 },
 {
 "id": 10051218,
@@ -1977,7 +2469,10 @@
 "audio_id": 851385,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/10051218.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 1348919,
+"length": 77598
 },
 {
 "id": 501274,
@@ -1989,7 +2484,10 @@
 "audio_id": 38129,
 "license": "CC BY-NC 4.0",
 "audio": "clips/501274.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 1426517,
+"length": 37406
 },
 {
 "id": 697465,
@@ -2001,7 +2499,10 @@
 "audio_id": 610866,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/697465.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 1463923,
+"length": 21537
 },
 {
 "id": 804805,
@@ -2013,7 +2514,10 @@
 "audio_id": 943390,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/804805.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 1485460,
+"length": 73621
 },
 {
 "id": 1007879,
@@ -2025,7 +2529,10 @@
 "audio_id": 721101,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1007879.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 1559081,
+"length": 35398
 },
 {
 "id": 1306669,
@@ -2037,7 +2544,10 @@
 "audio_id": 692760,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1306669.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 1594479,
+"length": 26734
 },
 {
 "id": 1316952,
@@ -2049,7 +2559,10 @@
 "audio_id": 932288,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1316952.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 1621213,
+"length": 82385
 },
 {
 "id": 1322703,
@@ -2061,7 +2574,10 @@
 "audio_id": 692781,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1322703.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 1703598,
+"length": 18504
 },
 {
 "id": 1500414,
@@ -2073,7 +2589,10 @@
 "audio_id": 692897,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1500414.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 1722102,
+"length": 16769
 },
 {
 "id": 1564494,
@@ -2085,7 +2604,10 @@
 "audio_id": 692920,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1564494.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 1738871,
+"length": 22837
 },
 {
 "id": 1831983,
@@ -2097,7 +2619,10 @@
 "audio_id": 693642,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1831983.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 1761708,
+"length": 20680
 },
 {
 "id": 1995836,
@@ -2109,7 +2634,10 @@
 "audio_id": 693797,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1995836.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 1782388,
+"length": 25434
 },
 {
 "id": 1995843,
@@ -2121,7 +2649,10 @@
 "audio_id": 693799,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1995843.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 1807822,
+"length": 25435
 },
 {
 "id": 2067024,
@@ -2133,7 +2664,10 @@
 "audio_id": 693842,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2067024.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 1833257,
+"length": 23703
 },
 {
 "id": 2278525,
@@ -2145,7 +2679,10 @@
 "audio_id": 694021,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2278525.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 1856960,
+"length": 17636
 },
 {
 "id": 5051272,
@@ -2157,7 +2694,10 @@
 "audio_id": 728410,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/5051272.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 1874596,
+"length": 29765
 },
 {
 "id": 6569907,
@@ -2169,7 +2709,10 @@
 "audio_id": 410494,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/6569907.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 1904361,
+"length": 25431
 },
 {
 "id": 6627082,
@@ -2181,7 +2724,10 @@
 "audio_id": 417833,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/6627082.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 1929792,
+"length": 26732
 },
 {
 "id": 12342121,
@@ -2193,7 +2739,10 @@
 "audio_id": 1187447,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/12342121.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 1956524,
+"length": 61257
 },
 {
 "id": 865669,
@@ -2205,7 +2754,10 @@
 "audio_id": 691884,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/865669.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 2017781,
+"length": 21977
 },
 {
 "id": 1685579,
@@ -2217,7 +2769,10 @@
 "audio_id": 693274,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1685579.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 2039758,
+"length": 14386
 },
 {
 "id": 1692384,
@@ -2229,7 +2784,10 @@
 "audio_id": 693316,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1692384.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 2054144,
+"length": 22834
 },
 {
 "id": 1995911,
@@ -2241,7 +2799,10 @@
 "audio_id": 693805,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1995911.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 2076978,
+"length": 22843
 },
 {
 "id": 2208902,
@@ -2253,7 +2814,10 @@
 "audio_id": 693944,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2208902.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 2099821,
+"length": 17640
 },
 {
 "id": 3260709,
@@ -2265,7 +2829,10 @@
 "audio_id": 609964,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/3260709.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 2117461,
+"length": 22404
 },
 {
 "id": 5629124,
@@ -2277,7 +2844,10 @@
 "audio_id": 296071,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/5629124.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 2139865,
+"length": 37536
 },
 {
 "id": 5698866,
@@ -2289,7 +2859,10 @@
 "audio_id": 300324,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/5698866.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 2177401,
+"length": 30408
 },
 {
 "id": 6797186,
@@ -2301,7 +2874,10 @@
 "audio_id": 456561,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/6797186.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 2207809,
+"length": 34300
 },
 {
 "id": 9723610,
@@ -2313,7 +2889,10 @@
 "audio_id": 823807,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/9723610.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/health.bin",
+"offset": 2242109,
+"length": 76332
 },
 {
 "id": 479860,
@@ -2325,7 +2904,10 @@
 "audio_id": 36006,
 "license": "CC BY-NC 4.0",
 "audio": "clips/479860.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 0,
+"length": 12955
 },
 {
 "id": 504469,
@@ -2337,7 +2919,10 @@
 "audio_id": 38308,
 "license": "CC BY-NC 4.0",
 "audio": "clips/504469.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 12955,
+"length": 16090
 },
 {
 "id": 738642,
@@ -2349,7 +2934,10 @@
 "audio_id": 582317,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/738642.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 29045,
+"length": 12214
 },
 {
 "id": 881987,
@@ -2361,7 +2949,10 @@
 "audio_id": 930527,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/881987.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 41259,
+"length": 38158
 },
 {
 "id": 1404225,
@@ -2373,7 +2964,10 @@
 "audio_id": 734492,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1404225.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 79417,
+"length": 13737
 },
 {
 "id": 1690723,
@@ -2385,7 +2979,10 @@
 "audio_id": 77352,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1690723.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 93154,
+"length": 12537
 },
 {
 "id": 1703192,
@@ -2397,7 +2994,10 @@
 "audio_id": 77902,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1703192.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 105691,
+"length": 14836
 },
 {
 "id": 2198441,
@@ -2409,7 +3009,10 @@
 "audio_id": 534476,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2198441.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 120527,
+"length": 13079
 },
 {
 "id": 2470824,
@@ -2421,7 +3024,10 @@
 "audio_id": 139507,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2470824.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 133606,
+"length": 15027
 },
 {
 "id": 2852370,
@@ -2433,7 +3039,10 @@
 "audio_id": 438696,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2852370.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 148633,
+"length": 9829
 },
 {
 "id": 2941716,
@@ -2445,7 +3054,10 @@
 "audio_id": 515225,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2941716.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 158462,
+"length": 12650
 },
 {
 "id": 4256354,
@@ -2457,7 +3069,10 @@
 "audio_id": 454796,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/4256354.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 171112,
+"length": 12868
 },
 {
 "id": 4613367,
@@ -2469,7 +3084,10 @@
 "audio_id": 440350,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/4613367.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 183980,
+"length": 15242
 },
 {
 "id": 4658382,
@@ -2481,7 +3099,10 @@
 "audio_id": 550378,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/4658382.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 199222,
+"length": 9838
 },
 {
 "id": 4767329,
@@ -2493,7 +3114,10 @@
 "audio_id": 443501,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/4767329.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 209060,
+"length": 12643
 },
 {
 "id": 5783716,
@@ -2505,7 +3129,10 @@
 "audio_id": 448922,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/5783716.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 221703,
+"length": 11567
 },
 {
 "id": 6695015,
@@ -2517,7 +3144,10 @@
 "audio_id": 427625,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/6695015.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 233270,
+"length": 14164
 },
 {
 "id": 7316684,
@@ -2529,7 +3159,10 @@
 "audio_id": 616316,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/7316684.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 247434,
+"length": 9839
 },
 {
 "id": 2601,
@@ -2541,7 +3174,10 @@
 "audio_id": 1372,
 "license": "CC BY-NC 4.0",
 "audio": "clips/2601.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 257273,
+"length": 12537
 },
 {
 "id": 2838,
@@ -2553,7 +3189,10 @@
 "audio_id": 1505,
 "license": "CC BY-NC 4.0",
 "audio": "clips/2838.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 269810,
+"length": 14209
 },
 {
 "id": 445679,
@@ -2565,7 +3204,10 @@
 "audio_id": 34480,
 "license": "CC BY-NC 4.0",
 "audio": "clips/445679.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 284019,
+"length": 17762
 },
 {
 "id": 449746,
@@ -2577,7 +3219,10 @@
 "audio_id": 34672,
 "license": "CC BY-NC 4.0",
 "audio": "clips/449746.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 301781,
+"length": 22150
 },
 {
 "id": 459241,
@@ -2589,7 +3234,10 @@
 "audio_id": 35314,
 "license": "CC BY-NC 4.0",
 "audio": "clips/459241.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 323931,
+"length": 21732
 },
 {
 "id": 475569,
@@ -2601,7 +3249,10 @@
 "audio_id": 35835,
 "license": "CC BY-NC 4.0",
 "audio": "clips/475569.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 345663,
+"length": 9821
 },
 {
 "id": 488867,
@@ -2613,7 +3264,10 @@
 "audio_id": 37309,
 "license": "CC BY-NC 4.0",
 "audio": "clips/488867.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 355484,
+"length": 14209
 },
 {
 "id": 490919,
@@ -2625,7 +3279,10 @@
 "audio_id": 37557,
 "license": "CC BY-NC 4.0",
 "audio": "clips/490919.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 369693,
+"length": 15672
 },
 {
 "id": 496204,
@@ -2637,7 +3294,10 @@
 "audio_id": 37874,
 "license": "CC BY-NC 4.0",
 "audio": "clips/496204.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 385365,
+"length": 20061
 },
 {
 "id": 504454,
@@ -2649,7 +3309,10 @@
 "audio_id": 38296,
 "license": "CC BY-NC 4.0",
 "audio": "clips/504454.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 405426,
+"length": 15254
 },
 {
 "id": 504467,
@@ -2661,7 +3324,10 @@
 "audio_id": 38307,
 "license": "CC BY-NC 4.0",
 "audio": "clips/504467.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 420680,
+"length": 13373
 },
 {
 "id": 945703,
@@ -2673,7 +3339,10 @@
 "audio_id": 1195585,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/945703.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 434053,
+"length": 26828
 },
 {
 "id": 945709,
@@ -2685,7 +3354,10 @@
 "audio_id": 462133,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/945709.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 460881,
+"length": 13083
 },
 {
 "id": 1134240,
@@ -2697,7 +3369,10 @@
 "audio_id": 65061,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1134240.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 473964,
+"length": 18598
 },
 {
 "id": 1556134,
@@ -2709,7 +3384,10 @@
 "audio_id": 75158,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1556134.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 492562,
+"length": 19643
 },
 {
 "id": 1703110,
@@ -2721,7 +3399,10 @@
 "audio_id": 77887,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1703110.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 512205,
+"length": 16508
 },
 {
 "id": 1703156,
@@ -2733,7 +3414,10 @@
 "audio_id": 77893,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1703156.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 528713,
+"length": 17762
 },
 {
 "id": 1705559,
@@ -2745,7 +3429,10 @@
 "audio_id": 78003,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1705559.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 546475,
+"length": 17762
 },
 {
 "id": 342334,
@@ -2757,7 +3444,10 @@
 "audio_id": 534305,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/342334.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 564237,
+"length": 17634
 },
 {
 "id": 455729,
@@ -2769,7 +3459,10 @@
 "audio_id": 35122,
 "license": "CC BY-NC 4.0",
 "audio": "clips/455729.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 581871,
+"length": 14836
 },
 {
 "id": 475263,
@@ -2781,7 +3474,10 @@
 "audio_id": 35801,
 "license": "CC BY-NC 4.0",
 "audio": "clips/475263.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 596707,
+"length": 20479
 },
 {
 "id": 496806,
@@ -2793,7 +3489,10 @@
 "audio_id": 37945,
 "license": "CC BY-NC 4.0",
 "audio": "clips/496806.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 617186,
+"length": 21732
 },
 {
 "id": 499668,
@@ -2805,7 +3504,10 @@
 "audio_id": 38076,
 "license": "CC BY-NC 4.0",
 "audio": "clips/499668.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 638918,
+"length": 21732
 },
 {
 "id": 500136,
@@ -2817,7 +3519,10 @@
 "audio_id": 38098,
 "license": "CC BY-NC 4.0",
 "audio": "clips/500136.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 660650,
+"length": 20061
 },
 {
 "id": 504714,
@@ -2829,7 +3534,10 @@
 "audio_id": 38360,
 "license": "CC BY-NC 4.0",
 "audio": "clips/504714.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 680711,
+"length": 16926
 },
 {
 "id": 919373,
@@ -2841,7 +3549,10 @@
 "audio_id": 611052,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/919373.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 697637,
+"length": 16774
 },
 {
 "id": 968714,
@@ -2853,7 +3564,10 @@
 "audio_id": 687432,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/968714.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 714411,
+"length": 16551
 },
 {
 "id": 1126385,
@@ -2865,7 +3579,10 @@
 "audio_id": 64691,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1126385.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 730962,
+"length": 24031
 },
 {
 "id": 1683382,
@@ -2877,7 +3594,10 @@
 "audio_id": 703507,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1683382.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 754993,
+"length": 21536
 },
 {
 "id": 1703194,
@@ -2889,7 +3609,10 @@
 "audio_id": 77904,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1703194.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 776529,
+"length": 18180
 },
 {
 "id": 1713696,
@@ -2901,7 +3624,10 @@
 "audio_id": 78329,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1713696.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 794709,
+"length": 22568
 },
 {
 "id": 1862541,
@@ -2913,7 +3639,10 @@
 "audio_id": 733743,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1862541.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 817277,
+"length": 15902
 },
 {
 "id": 3234033,
@@ -2925,7 +3654,10 @@
 "audio_id": 194941,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/3234033.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 833179,
+"length": 19134
 },
 {
 "id": 6719187,
@@ -2937,7 +3669,10 @@
 "audio_id": 430259,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/6719187.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 852313,
+"length": 15030
 },
 {
 "id": 6814536,
@@ -2949,7 +3684,10 @@
 "audio_id": 451044,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/6814536.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 867343,
+"length": 13728
 },
 {
 "id": 10354481,
@@ -2961,7 +3699,10 @@
 "audio_id": 919954,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/10354481.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 881071,
+"length": 43316
 },
 {
 "id": 339829,
@@ -2973,7 +3714,10 @@
 "audio_id": 706799,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/339829.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 924387,
+"length": 14608
 },
 {
 "id": 358275,
@@ -2985,7 +3729,10 @@
 "audio_id": 634877,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/358275.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 938995,
+"length": 51351
 },
 {
 "id": 454570,
@@ -2997,7 +3744,10 @@
 "audio_id": 35027,
 "license": "CC BY-NC 4.0",
 "audio": "clips/454570.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 990346,
+"length": 28420
 },
 {
 "id": 503287,
@@ -3009,7 +3759,10 @@
 "audio_id": 730025,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/503287.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 1018766,
+"length": 15032
 },
 {
 "id": 856272,
@@ -3021,7 +3774,10 @@
 "audio_id": 733608,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/856272.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 1033798,
+"length": 18290
 },
 {
 "id": 892009,
@@ -3033,7 +3789,10 @@
 "audio_id": 611007,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/892009.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 1052088,
+"length": 25872
 },
 {
 "id": 968508,
@@ -3045,7 +3804,10 @@
 "audio_id": 692106,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/968508.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 1077960,
+"length": 18287
 },
 {
 "id": 998663,
@@ -3057,7 +3819,10 @@
 "audio_id": 611606,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/998663.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 1096247,
+"length": 16121
 },
 {
 "id": 1036183,
@@ -3069,7 +3834,10 @@
 "audio_id": 689164,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1036183.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 1112368,
+"length": 16988
 },
 {
 "id": 1080767,
@@ -3081,7 +3849,10 @@
 "audio_id": 692466,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1080767.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 1129356,
+"length": 17432
 },
 {
 "id": 1296543,
@@ -3093,7 +3864,10 @@
 "audio_id": 645462,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1296543.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 1146788,
+"length": 21321
 },
 {
 "id": 1318502,
@@ -3105,7 +3879,10 @@
 "audio_id": 608706,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1318502.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 1168109,
+"length": 18068
 },
 {
 "id": 1331689,
@@ -3117,7 +3894,10 @@
 "audio_id": 354644,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1331689.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 1186177,
+"length": 17413
 },
 {
 "id": 1687038,
@@ -3129,7 +3909,10 @@
 "audio_id": 514873,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1687038.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 1203590,
+"length": 18941
 },
 {
 "id": 2389296,
@@ -3141,7 +3924,10 @@
 "audio_id": 609893,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2389296.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 1222531,
+"length": 14171
 },
 {
 "id": 2945364,
@@ -3153,7 +3939,10 @@
 "audio_id": 635530,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2945364.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 1236702,
+"length": 56789
 },
 {
 "id": 9449042,
@@ -3165,7 +3954,10 @@
 "audio_id": 819243,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/9449042.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 1293491,
+"length": 61349
 },
 {
 "id": 9706989,
@@ -3177,7 +3969,10 @@
 "audio_id": 821389,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/9706989.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 1354840,
+"length": 71685
 },
 {
 "id": 491050,
@@ -3189,7 +3984,10 @@
 "audio_id": 691340,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/491050.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 1426525,
+"length": 23488
 },
 {
 "id": 697499,
@@ -3201,7 +3999,10 @@
 "audio_id": 691670,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/697499.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 1450013,
+"length": 20893
 },
 {
 "id": 789189,
@@ -3213,7 +4014,10 @@
 "audio_id": 770008,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/789189.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 1470906,
+"length": 92018
 },
 {
 "id": 832463,
@@ -3225,7 +4029,10 @@
 "audio_id": 1187644,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/832463.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 1562924,
+"length": 31293
 },
 {
 "id": 871487,
@@ -3237,7 +4044,10 @@
 "audio_id": 939516,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/871487.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 1594217,
+"length": 108419
 },
 {
 "id": 970027,
@@ -3249,7 +4059,10 @@
 "audio_id": 553897,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/970027.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 1702636,
+"length": 25434
 },
 {
 "id": 980690,
@@ -3261,7 +4074,10 @@
 "audio_id": 692222,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/980690.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 1728070,
+"length": 20526
 },
 {
 "id": 1327435,
@@ -3273,7 +4089,10 @@
 "audio_id": 589968,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1327435.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 1748596,
+"length": 20667
 },
 {
 "id": 1713697,
@@ -3285,7 +4104,10 @@
 "audio_id": 78330,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1713697.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 1769263,
+"length": 26539
 },
 {
 "id": 2204594,
@@ -3297,7 +4119,10 @@
 "audio_id": 531830,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2204594.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 1795802,
+"length": 22398
 },
 {
 "id": 2667277,
@@ -3309,7 +4134,10 @@
 "audio_id": 538241,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2667277.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 1818200,
+"length": 21318
 },
 {
 "id": 4553938,
@@ -3321,7 +4149,10 @@
 "audio_id": 611710,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/4553938.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 1839518,
+"length": 25301
 },
 {
 "id": 5854236,
@@ -3333,7 +4164,10 @@
 "audio_id": 306478,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/5854236.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 1864819,
+"length": 38198
 },
 {
 "id": 6565534,
@@ -3345,7 +4179,10 @@
 "audio_id": 409764,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/6565534.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 1903017,
+"length": 30624
 },
 {
 "id": 6565559,
@@ -3357,7 +4194,10 @@
 "audio_id": 409787,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/6565559.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 1933641,
+"length": 20666
 },
 {
 "id": 7135945,
@@ -3369,7 +4209,10 @@
 "audio_id": 506684,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/7135945.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 1954307,
+"length": 26517
 },
 {
 "id": 8567995,
@@ -3381,7 +4224,10 @@
 "audio_id": 730382,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/8567995.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 1980824,
+"length": 21325
 },
 {
 "id": 8820614,
@@ -3393,7 +4239,10 @@
 "audio_id": 741194,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/8820614.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 2002149,
+"length": 23485
 },
 {
 "id": 856093,
@@ -3405,7 +4254,10 @@
 "audio_id": 858491,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/856093.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 2025634,
+"length": 71420
 },
 {
 "id": 871057,
@@ -3417,7 +4269,10 @@
 "audio_id": 691888,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/871057.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 2097054,
+"length": 25876
 },
 {
 "id": 1338598,
@@ -3429,7 +4284,10 @@
 "audio_id": 589983,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1338598.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 2122930,
+"length": 29984
 },
 {
 "id": 1694208,
@@ -3441,7 +4299,10 @@
 "audio_id": 77474,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1694208.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 2152914,
+"length": 33017
 },
 {
 "id": 2157790,
@@ -3453,7 +4314,10 @@
 "audio_id": 693909,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2157790.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 2185931,
+"length": 20028
 },
 {
 "id": 6767985,
@@ -3465,7 +4329,10 @@
 "audio_id": 694232,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/6767985.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/hotel.bin",
+"offset": 2205959,
+"length": 39082
 },
 {
 "id": 2830,
@@ -3477,7 +4344,10 @@
 "audio_id": 1502,
 "license": "CC BY-NC 4.0",
 "audio": "clips/2830.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 0,
+"length": 8149
 },
 {
 "id": 2964,
@@ -3489,7 +4359,10 @@
 "audio_id": 1570,
 "license": "CC BY-NC 4.0",
 "audio": "clips/2964.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 8149,
+"length": 12955
 },
 {
 "id": 180324,
@@ -3501,7 +4374,10 @@
 "audio_id": 639096,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/180324.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 21104,
+"length": 11349
 },
 {
 "id": 451650,
@@ -3513,7 +4389,10 @@
 "audio_id": 34790,
 "license": "CC BY-NC 4.0",
 "audio": "clips/451650.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 32453,
+"length": 15672
 },
 {
 "id": 451698,
@@ -3525,7 +4404,10 @@
 "audio_id": 34800,
 "license": "CC BY-NC 4.0",
 "audio": "clips/451698.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 48125,
+"length": 12955
 },
 {
 "id": 455666,
@@ -3537,7 +4419,10 @@
 "audio_id": 35110,
 "license": "CC BY-NC 4.0",
 "audio": "clips/455666.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 61080,
+"length": 11283
 },
 {
 "id": 497587,
@@ -3549,7 +4434,10 @@
 "audio_id": 38004,
 "license": "CC BY-NC 4.0",
 "audio": "clips/497587.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 72363,
+"length": 10030
 },
 {
 "id": 539408,
@@ -3561,7 +4449,10 @@
 "audio_id": 39218,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/539408.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 82393,
+"length": 9830
 },
 {
 "id": 619612,
@@ -3573,7 +4464,10 @@
 "audio_id": 41229,
 "license": "CC BY-NC 4.0",
 "audio": "clips/619612.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 92223,
+"length": 11283
 },
 {
 "id": 1123465,
@@ -3585,7 +4479,10 @@
 "audio_id": 64567,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1123465.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 103506,
+"length": 16508
 },
 {
 "id": 1695531,
@@ -3597,7 +4494,10 @@
 "audio_id": 77576,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1695531.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 120014,
+"length": 15672
 },
 {
 "id": 1695566,
@@ -3609,7 +4509,10 @@
 "audio_id": 77580,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1695566.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 135686,
+"length": 11283
 },
 {
 "id": 1695604,
@@ -3621,7 +4524,10 @@
 "audio_id": 77585,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1695604.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 146969,
+"length": 11283
 },
 {
 "id": 1701665,
@@ -3633,7 +4539,10 @@
 "audio_id": 77758,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1701665.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 158252,
+"length": 14209
 },
 {
 "id": 1712677,
@@ -3645,7 +4554,10 @@
 "audio_id": 78172,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1712677.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 172461,
+"length": 12119
 },
 {
 "id": 1713620,
@@ -3657,7 +4569,10 @@
 "audio_id": 78288,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1713620.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 184580,
+"length": 12119
 },
 {
 "id": 5057071,
@@ -3669,7 +4584,10 @@
 "audio_id": 448712,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/5057071.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 196699,
+"length": 11345
 },
 {
 "id": 7304339,
@@ -3681,7 +4599,10 @@
 "audio_id": 616287,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/7304339.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 208044,
+"length": 11135
 },
 {
 "id": 2507,
@@ -3693,7 +4614,10 @@
 "audio_id": 1318,
 "license": "CC BY-NC 4.0",
 "audio": "clips/2507.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 219179,
+"length": 20061
 },
 {
 "id": 2515,
@@ -3705,7 +4629,10 @@
 "audio_id": 1322,
 "license": "CC BY-NC 4.0",
 "audio": "clips/2515.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 239240,
+"length": 17762
 },
 {
 "id": 2909,
@@ -3717,7 +4644,10 @@
 "audio_id": 1537,
 "license": "CC BY-NC 4.0",
 "audio": "clips/2909.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 257002,
+"length": 14418
 },
 {
 "id": 452985,
@@ -3729,7 +4659,10 @@
 "audio_id": 34879,
 "license": "CC BY-NC 4.0",
 "audio": "clips/452985.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 271420,
+"length": 15254
 },
 {
 "id": 454580,
@@ -3741,7 +4674,10 @@
 "audio_id": 35033,
 "license": "CC BY-NC 4.0",
 "audio": "clips/454580.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 286674,
+"length": 14836
 },
 {
 "id": 455024,
@@ -3753,7 +4689,10 @@
 "audio_id": 35091,
 "license": "CC BY-NC 4.0",
 "audio": "clips/455024.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 301510,
+"length": 11701
 },
 {
 "id": 490907,
@@ -3765,7 +4704,10 @@
 "audio_id": 37554,
 "license": "CC BY-NC 4.0",
 "audio": "clips/490907.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 313211,
+"length": 26539
 },
 {
 "id": 534308,
@@ -3777,7 +4719,10 @@
 "audio_id": 39128,
 "license": "CC BY-NC 4.0",
 "audio": "clips/534308.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 339750,
+"length": 12119
 },
 {
 "id": 1683813,
@@ -3789,7 +4734,10 @@
 "audio_id": 76921,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1683813.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 351869,
+"length": 14209
 },
 {
 "id": 1688022,
@@ -3801,7 +4749,10 @@
 "audio_id": 77207,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1688022.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 366078,
+"length": 15672
 },
 {
 "id": 1694700,
@@ -3813,7 +4764,10 @@
 "audio_id": 77511,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1694700.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 381750,
+"length": 13791
 },
 {
 "id": 1695500,
@@ -3825,7 +4779,10 @@
 "audio_id": 77570,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1695500.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 395541,
+"length": 19643
 },
 {
 "id": 1695629,
@@ -3837,7 +4794,10 @@
 "audio_id": 77590,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1695629.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 415184,
+"length": 20061
 },
 {
 "id": 1702992,
@@ -3849,7 +4809,10 @@
 "audio_id": 77860,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1702992.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 435245,
+"length": 12119
 },
 {
 "id": 1703024,
@@ -3861,7 +4824,10 @@
 "audio_id": 77864,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1703024.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 447364,
+"length": 17344
 },
 {
 "id": 1703731,
@@ -3873,7 +4839,10 @@
 "audio_id": 77914,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1703731.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 464708,
+"length": 13373
 },
 {
 "id": 1705359,
@@ -3885,7 +4854,10 @@
 "audio_id": 77982,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1705359.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 478081,
+"length": 17762
 },
 {
 "id": 1713890,
@@ -3897,7 +4869,10 @@
 "audio_id": 78351,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1713890.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 495843,
+"length": 17344
 },
 {
 "id": 330634,
@@ -3909,7 +4884,10 @@
 "audio_id": 25356,
 "license": "CC BY-NC 4.0",
 "audio": "clips/330634.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 513187,
+"length": 21732
 },
 {
 "id": 492996,
@@ -3921,7 +4899,10 @@
 "audio_id": 37724,
 "license": "CC BY-NC 4.0",
 "audio": "clips/492996.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 534919,
+"length": 19643
 },
 {
 "id": 497570,
@@ -3933,7 +4914,10 @@
 "audio_id": 37996,
 "license": "CC BY-NC 4.0",
 "audio": "clips/497570.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 554562,
+"length": 15254
 },
 {
 "id": 501685,
@@ -3945,7 +4929,10 @@
 "audio_id": 38137,
 "license": "CC BY-NC 4.0",
 "audio": "clips/501685.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 569816,
+"length": 14209
 },
 {
 "id": 871526,
@@ -3957,7 +4944,10 @@
 "audio_id": 939526,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/871526.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 584025,
+"length": 61237
 },
 {
 "id": 1129806,
@@ -3969,7 +4959,10 @@
 "audio_id": 64921,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1129806.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 645262,
+"length": 19016
 },
 {
 "id": 1433608,
@@ -3981,7 +4974,10 @@
 "audio_id": 692864,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1433608.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 664278,
+"length": 14607
 },
 {
 "id": 1688030,
@@ -3993,7 +4989,10 @@
 "audio_id": 77209,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1688030.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 678885,
+"length": 20479
 },
 {
 "id": 1693605,
@@ -4005,7 +5004,10 @@
 "audio_id": 77454,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1693605.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 699364,
+"length": 28838
 },
 {
 "id": 1695504,
@@ -4017,7 +5019,10 @@
 "audio_id": 77572,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1695504.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 728202,
+"length": 16926
 },
 {
 "id": 1695603,
@@ -4029,7 +5034,10 @@
 "audio_id": 77584,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1695603.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 745128,
+"length": 15672
 },
 {
 "id": 1695618,
@@ -4041,7 +5049,10 @@
 "audio_id": 77587,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1695618.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 760800,
+"length": 24031
 },
 {
 "id": 1695621,
@@ -4053,7 +5064,10 @@
 "audio_id": 77588,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1695621.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 784831,
+"length": 19225
 },
 {
 "id": 1697760,
@@ -4065,7 +5079,10 @@
 "audio_id": 77607,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1697760.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 804056,
+"length": 13373
 },
 {
 "id": 1702273,
@@ -4077,7 +5094,10 @@
 "audio_id": 77795,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1702273.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 817429,
+"length": 16508
 },
 {
 "id": 1703746,
@@ -4089,7 +5109,10 @@
 "audio_id": 77917,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1703746.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 833937,
+"length": 13373
 },
 {
 "id": 1706180,
@@ -4101,7 +5124,10 @@
 "audio_id": 78062,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1706180.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 847310,
+"length": 27793
 },
 {
 "id": 1713387,
@@ -4113,7 +5139,10 @@
 "audio_id": 78230,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1713387.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 875103,
+"length": 15672
 },
 {
 "id": 451631,
@@ -4125,7 +5154,10 @@
 "audio_id": 34785,
 "license": "CC BY-NC 4.0",
 "audio": "clips/451631.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 890775,
+"length": 28838
 },
 {
 "id": 735499,
@@ -4137,7 +5169,10 @@
 "audio_id": 515829,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/735499.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 919613,
+"length": 12217
 },
 {
 "id": 956755,
@@ -4149,7 +5184,10 @@
 "audio_id": 611076,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/956755.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 931830,
+"length": 13578
 },
 {
 "id": 1128010,
@@ -4161,7 +5199,10 @@
 "audio_id": 64824,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1128010.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 945408,
+"length": 36152
 },
 {
 "id": 1137093,
@@ -4173,7 +5214,10 @@
 "audio_id": 65188,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1137093.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 981560,
+"length": 23822
 },
 {
 "id": 1687665,
@@ -4185,7 +5229,10 @@
 "audio_id": 77153,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1687665.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 1005382,
+"length": 27793
 },
 {
 "id": 1687958,
@@ -4197,7 +5244,10 @@
 "audio_id": 77193,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1687958.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 1033175,
+"length": 25703
 },
 {
 "id": 1690894,
@@ -4209,7 +5259,10 @@
 "audio_id": 77388,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1690894.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 1058878,
+"length": 29256
 },
 {
 "id": 1695505,
@@ -4221,7 +5274,10 @@
 "audio_id": 77573,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1695505.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 1088134,
+"length": 22568
 },
 {
 "id": 1695506,
@@ -4233,7 +5289,10 @@
 "audio_id": 77574,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1695506.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 1110702,
+"length": 26539
 },
 {
 "id": 1695586,
@@ -4245,7 +5304,10 @@
 "audio_id": 77583,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1695586.mp3",
-"latam": "vale → está bien / de acuerdo / dale"
+"latam": "vale → está bien / de acuerdo / dale",
+"pack": "audio/plans.bin",
+"offset": 1137241,
+"length": 22568
 },
 {
 "id": 1748314,
@@ -4257,7 +5319,10 @@
 "audio_id": 693495,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1748314.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 1159809,
+"length": 18290
 },
 {
 "id": 2102072,
@@ -4269,7 +5334,10 @@
 "audio_id": 609651,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2102072.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 1178099,
+"length": 16986
 },
 {
 "id": 2168468,
@@ -4281,7 +5349,10 @@
 "audio_id": 693931,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2168468.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 1195085,
+"length": 17423
 },
 {
 "id": 2353318,
@@ -4293,7 +5364,10 @@
 "audio_id": 694037,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2353318.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 1212508,
+"length": 18934
 },
 {
 "id": 5975022,
@@ -4305,7 +5379,10 @@
 "audio_id": 694206,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/5975022.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 1231442,
+"length": 15256
 },
 {
 "id": 6151048,
@@ -4317,7 +5394,10 @@
 "audio_id": 634157,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/6151048.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 1246698,
+"length": 53438
 },
 {
 "id": 7262781,
@@ -4329,7 +5409,10 @@
 "audio_id": 523378,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/7262781.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 1300136,
+"length": 18939
 },
 {
 "id": 562045,
@@ -4341,7 +5424,10 @@
 "audio_id": 691445,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/562045.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 1319075,
+"length": 20451
 },
 {
 "id": 666106,
@@ -4353,7 +5439,10 @@
 "audio_id": 833096,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/666106.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 1339526,
+"length": 81777
 },
 {
 "id": 858381,
@@ -4365,7 +5454,10 @@
 "audio_id": 932170,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/858381.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 1421303,
+"length": 79681
 },
 {
 "id": 1061384,
@@ -4377,7 +5469,10 @@
 "audio_id": 1187924,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1061384.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 1500984,
+"length": 41018
 },
 {
 "id": 1116629,
@@ -4389,7 +5484,10 @@
 "audio_id": 64363,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1116629.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 1542002,
+"length": 37824
 },
 {
 "id": 1133031,
@@ -4401,7 +5499,10 @@
 "audio_id": 65022,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1133031.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 1579826,
+"length": 22150
 },
 {
 "id": 1133034,
@@ -4413,7 +5514,10 @@
 "audio_id": 65025,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1133034.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 1601976,
+"length": 39287
 },
 {
 "id": 1414677,
@@ -4425,7 +5529,10 @@
 "audio_id": 692847,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1414677.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 1641263,
+"length": 21332
 },
 {
 "id": 1442664,
@@ -4437,7 +5544,10 @@
 "audio_id": 609087,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1442664.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 1662595,
+"length": 15256
 },
 {
 "id": 1586441,
@@ -4449,7 +5559,10 @@
 "audio_id": 515885,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1586441.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 1677851,
+"length": 29336
 },
 {
 "id": 1695551,
@@ -4461,7 +5574,10 @@
 "audio_id": 77579,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1695551.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 1707187,
+"length": 30928
 },
 {
 "id": 1695627,
@@ -4473,7 +5589,10 @@
 "audio_id": 77589,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1695627.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 1738115,
+"length": 32181
 },
 {
 "id": 1778446,
@@ -4485,7 +5604,10 @@
 "audio_id": 693541,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1778446.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 1770296,
+"length": 26304
 },
 {
 "id": 1937371,
@@ -4497,7 +5619,10 @@
 "audio_id": 693737,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1937371.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 1796600,
+"length": 21321
 },
 {
 "id": 2112142,
@@ -4509,7 +5634,10 @@
 "audio_id": 693874,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2112142.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 1817921,
+"length": 24570
 },
 {
 "id": 5714299,
@@ -4521,7 +5649,10 @@
 "audio_id": 301227,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/5714299.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 1842491,
+"length": 29311
 },
 {
 "id": 7192797,
@@ -4533,7 +5664,10 @@
 "audio_id": 512085,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/7192797.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 1871802,
+"length": 18510
 },
 {
 "id": 10527838,
@@ -4545,7 +5679,10 @@
 "audio_id": 939602,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/10527838.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 1890312,
+"length": 80254
 },
 {
 "id": 810101,
@@ -4557,7 +5694,10 @@
 "audio_id": 691833,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/810101.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 1970566,
+"length": 23918
 },
 {
 "id": 2084233,
@@ -4569,7 +5709,10 @@
 "audio_id": 693846,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2084233.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 1994484,
+"length": 22192
 },
 {
 "id": 2094505,
@@ -4581,7 +5724,10 @@
 "audio_id": 693852,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2094505.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 2016676,
+"length": 21967
 },
 {
 "id": 9667834,
@@ -4593,7 +5739,10 @@
 "audio_id": 819810,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/9667834.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/plans.bin",
+"offset": 2038643,
+"length": 83034
 },
 {
 "id": 2876,
@@ -4605,7 +5754,10 @@
 "audio_id": 1522,
 "license": "CC BY-NC 4.0",
 "audio": "clips/2876.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 0,
+"length": 11701
 },
 {
 "id": 2963,
@@ -4617,7 +5769,10 @@
 "audio_id": 1569,
 "license": "CC BY-NC 4.0",
 "audio": "clips/2963.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 11701,
+"length": 14836
 },
 {
 "id": 445725,
@@ -4629,7 +5784,10 @@
 "audio_id": 34498,
 "license": "CC BY-NC 4.0",
 "audio": "clips/445725.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 26537,
+"length": 14836
 },
 {
 "id": 449696,
@@ -4641,7 +5799,10 @@
 "audio_id": 34642,
 "license": "CC BY-NC 4.0",
 "audio": "clips/449696.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 41373,
+"length": 14418
 },
 {
 "id": 449719,
@@ -4653,7 +5814,10 @@
 "audio_id": 34653,
 "license": "CC BY-NC 4.0",
 "audio": "clips/449719.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 55791,
+"length": 15254
 },
 {
 "id": 451685,
@@ -4665,7 +5829,10 @@
 "audio_id": 34798,
 "license": "CC BY-NC 4.0",
 "audio": "clips/451685.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 71045,
+"length": 12119
 },
 {
 "id": 473458,
@@ -4677,7 +5844,10 @@
 "audio_id": 35735,
 "license": "CC BY-NC 4.0",
 "audio": "clips/473458.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 83164,
+"length": 10448
 },
 {
 "id": 473467,
@@ -4689,7 +5859,10 @@
 "audio_id": 35738,
 "license": "CC BY-NC 4.0",
 "audio": "clips/473467.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 93612,
+"length": 12955
 },
 {
 "id": 473471,
@@ -4701,7 +5874,10 @@
 "audio_id": 35741,
 "license": "CC BY-NC 4.0",
 "audio": "clips/473471.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 106567,
+"length": 13791
 },
 {
 "id": 475511,
@@ -4713,7 +5889,10 @@
 "audio_id": 35817,
 "license": "CC BY-NC 4.0",
 "audio": "clips/475511.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 120358,
+"length": 10448
 },
 {
 "id": 501961,
@@ -4725,7 +5904,10 @@
 "audio_id": 38153,
 "license": "CC BY-NC 4.0",
 "audio": "clips/501961.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 130806,
+"length": 10865
 },
 {
 "id": 1129759,
@@ -4737,7 +5919,10 @@
 "audio_id": 64915,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1129759.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 141671,
+"length": 13373
 },
 {
 "id": 1137095,
@@ -4749,7 +5934,10 @@
 "audio_id": 65189,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1137095.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 155044,
+"length": 12119
 },
 {
 "id": 1702133,
@@ -4761,7 +5949,10 @@
 "audio_id": 77784,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1702133.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 167163,
+"length": 15254
 },
 {
 "id": 1702301,
@@ -4773,7 +5964,10 @@
 "audio_id": 77799,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1702301.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 182417,
+"length": 14836
 },
 {
 "id": 1702656,
@@ -4785,7 +5979,10 @@
 "audio_id": 77828,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1702656.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 197253,
+"length": 11701
 },
 {
 "id": 1706174,
@@ -4797,7 +5994,10 @@
 "audio_id": 78061,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1706174.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 208954,
+"length": 12119
 },
 {
 "id": 1713852,
@@ -4809,7 +6009,10 @@
 "audio_id": 78339,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1713852.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 221073,
+"length": 14209
 },
 {
 "id": 2671,
@@ -4821,7 +6024,10 @@
 "audio_id": 1415,
 "license": "CC BY-NC 4.0",
 "audio": "clips/2671.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 235282,
+"length": 19016
 },
 {
 "id": 445880,
@@ -4833,7 +6039,10 @@
 "audio_id": 34536,
 "license": "CC BY-NC 4.0",
 "audio": "clips/445880.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 254298,
+"length": 23822
 },
 {
 "id": 449935,
@@ -4845,7 +6054,10 @@
 "audio_id": 34713,
 "license": "CC BY-NC 4.0",
 "audio": "clips/449935.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 278120,
+"length": 16090
 },
 {
 "id": 451721,
@@ -4857,7 +6069,10 @@
 "audio_id": 34805,
 "license": "CC BY-NC 4.0",
 "audio": "clips/451721.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 294210,
+"length": 14418
 },
 {
 "id": 454521,
@@ -4869,7 +6084,10 @@
 "audio_id": 35003,
 "license": "CC BY-NC 4.0",
 "audio": "clips/454521.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 308628,
+"length": 21314
 },
 {
 "id": 460402,
@@ -4881,7 +6099,10 @@
 "audio_id": 35356,
 "license": "CC BY-NC 4.0",
 "audio": "clips/460402.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 329942,
+"length": 14209
 },
 {
 "id": 475519,
@@ -4893,7 +6114,10 @@
 "audio_id": 35820,
 "license": "CC BY-NC 4.0",
 "audio": "clips/475519.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 344151,
+"length": 14836
 },
 {
 "id": 475521,
@@ -4905,7 +6129,10 @@
 "audio_id": 35822,
 "license": "CC BY-NC 4.0",
 "audio": "clips/475521.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 358987,
+"length": 19225
 },
 {
 "id": 475558,
@@ -4917,7 +6144,10 @@
 "audio_id": 35831,
 "license": "CC BY-NC 4.0",
 "audio": "clips/475558.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 378212,
+"length": 14209
 },
 {
 "id": 496810,
@@ -4929,7 +6159,10 @@
 "audio_id": 37949,
 "license": "CC BY-NC 4.0",
 "audio": "clips/496810.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 392421,
+"length": 14836
 },
 {
 "id": 499609,
@@ -4941,7 +6174,10 @@
 "audio_id": 38061,
 "license": "CC BY-NC 4.0",
 "audio": "clips/499609.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 407257,
+"length": 17344
 },
 {
 "id": 502007,
@@ -4953,7 +6189,10 @@
 "audio_id": 38158,
 "license": "CC BY-NC 4.0",
 "audio": "clips/502007.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 424601,
+"length": 17344
 },
 {
 "id": 503471,
@@ -4965,7 +6204,10 @@
 "audio_id": 38213,
 "license": "CC BY-NC 4.0",
 "audio": "clips/503471.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 441945,
+"length": 21314
 },
 {
 "id": 534153,
@@ -4977,7 +6219,10 @@
 "audio_id": 39106,
 "license": "CC BY-NC 4.0",
 "audio": "clips/534153.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 463259,
+"length": 15672
 },
 {
 "id": 1556133,
@@ -4989,7 +6234,10 @@
 "audio_id": 75157,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1556133.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 478931,
+"length": 14209
 },
 {
 "id": 1695473,
@@ -5001,7 +6249,10 @@
 "audio_id": 77566,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1695473.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 493140,
+"length": 15254
 },
 {
 "id": 1697918,
@@ -5013,7 +6264,10 @@
 "audio_id": 77613,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1697918.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 508394,
+"length": 15254
 },
 {
 "id": 1702682,
@@ -5025,7 +6279,10 @@
 "audio_id": 77835,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1702682.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 523648,
+"length": 14836
 },
 {
 "id": 3040,
@@ -5037,7 +6294,10 @@
 "audio_id": 1612,
 "license": "CC BY-NC 4.0",
 "audio": "clips/3040.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 538484,
+"length": 20061
 },
 {
 "id": 449836,
@@ -5049,7 +6309,10 @@
 "audio_id": 34696,
 "license": "CC BY-NC 4.0",
 "audio": "clips/449836.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 558545,
+"length": 20061
 },
 {
 "id": 459178,
@@ -5061,7 +6324,10 @@
 "audio_id": 35289,
 "license": "CC BY-NC 4.0",
 "audio": "clips/459178.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 578606,
+"length": 19643
 },
 {
 "id": 459264,
@@ -5073,7 +6339,10 @@
 "audio_id": 35323,
 "license": "CC BY-NC 4.0",
 "audio": "clips/459264.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 598249,
+"length": 16926
 },
 {
 "id": 460894,
@@ -5085,7 +6354,10 @@
 "audio_id": 35389,
 "license": "CC BY-NC 4.0",
 "audio": "clips/460894.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 615175,
+"length": 17762
 },
 {
 "id": 475520,
@@ -5097,7 +6369,10 @@
 "audio_id": 35821,
 "license": "CC BY-NC 4.0",
 "audio": "clips/475520.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 632937,
+"length": 16090
 },
 {
 "id": 482006,
@@ -5109,7 +6384,10 @@
 "audio_id": 36242,
 "license": "CC BY-NC 4.0",
 "audio": "clips/482006.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 649027,
+"length": 22986
 },
 {
 "id": 483438,
@@ -5121,7 +6399,10 @@
 "audio_id": 36311,
 "license": "CC BY-NC 4.0",
 "audio": "clips/483438.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 672013,
+"length": 19016
 },
 {
 "id": 502056,
@@ -5133,7 +6414,10 @@
 "audio_id": 38164,
 "license": "CC BY-NC 4.0",
 "audio": "clips/502056.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 691029,
+"length": 20896
 },
 {
 "id": 504448,
@@ -5145,7 +6429,10 @@
 "audio_id": 38290,
 "license": "CC BY-NC 4.0",
 "audio": "clips/504448.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 711925,
+"length": 20061
 },
 {
 "id": 1688055,
@@ -5157,7 +6444,10 @@
 "audio_id": 77214,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1688055.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 731986,
+"length": 24449
 },
 {
 "id": 1690708,
@@ -5169,7 +6459,10 @@
 "audio_id": 77347,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1690708.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 756435,
+"length": 23404
 },
 {
 "id": 1694303,
@@ -5181,7 +6474,10 @@
 "audio_id": 77489,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1694303.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 779839,
+"length": 16090
 },
 {
 "id": 1695493,
@@ -5193,7 +6489,10 @@
 "audio_id": 77568,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1695493.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 795929,
+"length": 25703
 },
 {
 "id": 1695637,
@@ -5205,7 +6504,10 @@
 "audio_id": 77591,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1695637.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 821632,
+"length": 21732
 },
 {
 "id": 1706264,
@@ -5217,7 +6519,10 @@
 "audio_id": 78079,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1706264.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 843364,
+"length": 19643
 },
 {
 "id": 1706357,
@@ -5229,7 +6534,10 @@
 "audio_id": 78090,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1706357.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 863007,
+"length": 20061
 },
 {
 "id": 1706373,
@@ -5241,7 +6549,10 @@
 "audio_id": 78096,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1706373.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 883068,
+"length": 18598
 },
 {
 "id": 3036,
@@ -5253,7 +6564,10 @@
 "audio_id": 1610,
 "license": "CC BY-NC 4.0",
 "audio": "clips/3036.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 901666,
+"length": 27375
 },
 {
 "id": 460893,
@@ -5265,7 +6579,10 @@
 "audio_id": 35388,
 "license": "CC BY-NC 4.0",
 "audio": "clips/460893.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 929041,
+"length": 20479
 },
 {
 "id": 959880,
@@ -5277,7 +6594,10 @@
 "audio_id": 553647,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/959880.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 949520,
+"length": 22182
 },
 {
 "id": 987509,
@@ -5289,7 +6609,10 @@
 "audio_id": 767666,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/987509.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 971702,
+"length": 29967
 },
 {
 "id": 1126388,
@@ -5301,7 +6624,10 @@
 "audio_id": 64692,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1126388.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1001669,
+"length": 24867
 },
 {
 "id": 1134288,
@@ -5313,7 +6639,10 @@
 "audio_id": 65076,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1134288.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1026536,
+"length": 15672
 },
 {
 "id": 1137127,
@@ -5325,7 +6654,10 @@
 "audio_id": 65194,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1137127.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1042208,
+"length": 28211
 },
 {
 "id": 1235421,
@@ -5337,7 +6669,10 @@
 "audio_id": 589846,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1235421.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1070419,
+"length": 16983
 },
 {
 "id": 1683944,
@@ -5349,7 +6684,10 @@
 "audio_id": 76956,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1683944.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1087402,
+"length": 27375
 },
 {
 "id": 1689193,
@@ -5361,7 +6699,10 @@
 "audio_id": 77256,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1689193.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1114777,
+"length": 22986
 },
 {
 "id": 1781705,
@@ -5373,7 +6714,10 @@
 "audio_id": 693559,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1781705.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1137763,
+"length": 21969
 },
 {
 "id": 1828366,
@@ -5385,7 +6729,10 @@
 "audio_id": 689415,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1828366.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1159732,
+"length": 15471
 },
 {
 "id": 1831925,
@@ -5397,7 +6744,10 @@
 "audio_id": 330780,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1831925.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1175203,
+"length": 16107
 },
 {
 "id": 2077740,
@@ -5409,7 +6759,10 @@
 "audio_id": 599254,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2077740.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1191310,
+"length": 18068
 },
 {
 "id": 2268647,
@@ -5421,7 +6774,10 @@
 "audio_id": 689531,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2268647.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1209378,
+"length": 15901
 },
 {
 "id": 5137806,
@@ -5433,7 +6789,10 @@
 "audio_id": 518319,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/5137806.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1225279,
+"length": 19147
 },
 {
 "id": 8464289,
@@ -5445,7 +6804,10 @@
 "audio_id": 722667,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/8464289.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1244426,
+"length": 19153
 },
 {
 "id": 10199224,
@@ -5457,7 +6819,10 @@
 "audio_id": 915893,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/10199224.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1263579,
+"length": 34986
 },
 {
 "id": 180565,
@@ -5469,7 +6834,10 @@
 "audio_id": 820153,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/180565.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1298565,
+"length": 70288
 },
 {
 "id": 473469,
@@ -5481,7 +6849,10 @@
 "audio_id": 35739,
 "license": "CC BY-NC 4.0",
 "audio": "clips/473469.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1368853,
+"length": 32599
 },
 {
 "id": 889390,
@@ -5493,7 +6864,10 @@
 "audio_id": 611000,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/889390.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1401452,
+"length": 16560
 },
 {
 "id": 1021931,
@@ -5505,7 +6879,10 @@
 "audio_id": 608446,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1021931.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1418012,
+"length": 27820
 },
 {
 "id": 1120159,
@@ -5517,7 +6894,10 @@
 "audio_id": 608530,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1120159.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1445832,
+"length": 29771
 },
 {
 "id": 1127432,
@@ -5529,7 +6909,10 @@
 "audio_id": 64779,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1127432.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1475603,
+"length": 40959
 },
 {
 "id": 1129821,
@@ -5541,7 +6924,10 @@
 "audio_id": 64928,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1129821.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1516562,
+"length": 26957
 },
 {
 "id": 1133055,
@@ -5553,7 +6939,10 @@
 "audio_id": 65037,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1133055.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1543519,
+"length": 33017
 },
 {
 "id": 1136859,
@@ -5565,7 +6954,10 @@
 "audio_id": 65152,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1136859.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1576536,
+"length": 27375
 },
 {
 "id": 1205575,
@@ -5577,7 +6969,10 @@
 "audio_id": 586779,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1205575.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1603911,
+"length": 20873
 },
 {
 "id": 1626606,
@@ -5589,7 +6984,10 @@
 "audio_id": 531718,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1626606.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1624784,
+"length": 20882
 },
 {
 "id": 1890570,
@@ -5601,7 +6999,10 @@
 "audio_id": 693721,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1890570.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1645666,
+"length": 25008
 },
 {
 "id": 4381420,
@@ -5613,7 +7014,10 @@
 "audio_id": 606670,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/4381420.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1670674,
+"length": 19588
 },
 {
 "id": 4727834,
@@ -5625,7 +7029,10 @@
 "audio_id": 730696,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/4727834.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1690262,
+"length": 21976
 },
 {
 "id": 6843397,
@@ -5637,7 +7044,10 @@
 "audio_id": 456739,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/6843397.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1712238,
+"length": 20886
 },
 {
 "id": 6884938,
@@ -5649,7 +7059,10 @@
 "audio_id": 506337,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/6884938.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1733124,
+"length": 25871
 },
 {
 "id": 7634539,
@@ -5661,7 +7074,10 @@
 "audio_id": 578094,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/7634539.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1758995,
+"length": 23486
 },
 {
 "id": 10106192,
@@ -5673,7 +7089,10 @@
 "audio_id": 871957,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/10106192.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1782481,
+"length": 63810
 },
 {
 "id": 566418,
@@ -5685,7 +7104,10 @@
 "audio_id": 825769,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/566418.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1846291,
+"length": 83355
 },
 {
 "id": 886448,
@@ -5697,7 +7119,10 @@
 "audio_id": 691920,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/886448.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1929646,
+"length": 23708
 },
 {
 "id": 976191,
@@ -5709,7 +7134,10 @@
 "audio_id": 720941,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/976191.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1953354,
+"length": 22836
 },
 {
 "id": 1036666,
@@ -5721,7 +7149,10 @@
 "audio_id": 930664,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1036666.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 1976190,
+"length": 103634
 },
 {
 "id": 1205529,
@@ -5733,7 +7164,10 @@
 "audio_id": 1187994,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1205529.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 2079824,
+"length": 62622
 },
 {
 "id": 1389587,
@@ -5745,7 +7179,10 @@
 "audio_id": 692834,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1389587.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 2142446,
+"length": 19799
 },
 {
 "id": 1584048,
@@ -5757,7 +7194,10 @@
 "audio_id": 692929,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1584048.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 2162245,
+"length": 26407
 },
 {
 "id": 1831949,
@@ -5769,7 +7209,10 @@
 "audio_id": 609241,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1831949.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 2188652,
+"length": 23920
 },
 {
 "id": 4986402,
@@ -5781,7 +7224,10 @@
 "audio_id": 730828,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/4986402.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/restaurant.bin",
+"offset": 2212572,
+"length": 20456
 },
 {
 "id": 2885,
@@ -5793,7 +7239,10 @@
 "audio_id": 1527,
 "license": "CC BY-NC 4.0",
 "audio": "clips/2885.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 0,
+"length": 12537
 },
 {
 "id": 449729,
@@ -5805,7 +7254,10 @@
 "audio_id": 34662,
 "license": "CC BY-NC 4.0",
 "audio": "clips/449729.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 12537,
+"length": 14836
 },
 {
 "id": 459172,
@@ -5817,7 +7269,10 @@
 "audio_id": 35286,
 "license": "CC BY-NC 4.0",
 "audio": "clips/459172.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 27373,
+"length": 15672
 },
 {
 "id": 491168,
@@ -5829,7 +7284,10 @@
 "audio_id": 37596,
 "license": "CC BY-NC 4.0",
 "audio": "clips/491168.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 43045,
+"length": 14836
 },
 {
 "id": 496209,
@@ -5841,7 +7299,10 @@
 "audio_id": 37876,
 "license": "CC BY-NC 4.0",
 "audio": "clips/496209.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 57881,
+"length": 14836
 },
 {
 "id": 869757,
@@ -5853,7 +7314,10 @@
 "audio_id": 939493,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/869757.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 72717,
+"length": 33372
 },
 {
 "id": 1143671,
@@ -5865,7 +7329,10 @@
 "audio_id": 639496,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1143671.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 106089,
+"length": 13081
 },
 {
 "id": 1307203,
@@ -5877,7 +7344,10 @@
 "audio_id": 509907,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1307203.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 119170,
+"length": 12645
 },
 {
 "id": 1554705,
@@ -5889,7 +7359,10 @@
 "audio_id": 75078,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1554705.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 131815,
+"length": 13791
 },
 {
 "id": 1642978,
@@ -5901,7 +7374,10 @@
 "audio_id": 735586,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1642978.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 145606,
+"length": 14161
 },
 {
 "id": 1706622,
@@ -5913,7 +7389,10 @@
 "audio_id": 78108,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1706622.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 159767,
+"length": 13373
 },
 {
 "id": 1711001,
@@ -5925,7 +7404,10 @@
 "audio_id": 78152,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1711001.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 173140,
+"length": 10865
 },
 {
 "id": 1713319,
@@ -5937,7 +7419,10 @@
 "audio_id": 78203,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1713319.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 184005,
+"length": 18180
 },
 {
 "id": 1713320,
@@ -5949,7 +7434,10 @@
 "audio_id": 78204,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1713320.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 202185,
+"length": 12537
 },
 {
 "id": 1713884,
@@ -5961,7 +7449,10 @@
 "audio_id": 78350,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1713884.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 214722,
+"length": 15254
 },
 {
 "id": 5952253,
@@ -5973,7 +7464,10 @@
 "audio_id": 441829,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/5952253.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 229976,
+"length": 8962
 },
 {
 "id": 5952657,
@@ -5985,7 +7479,10 @@
 "audio_id": 443676,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/5952657.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 238938,
+"length": 11567
 },
 {
 "id": 10871032,
@@ -5997,7 +7494,10 @@
 "audio_id": 1061751,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/10871032.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 250505,
+"length": 20977
 },
 {
 "id": 3062,
@@ -6009,7 +7509,10 @@
 "audio_id": 1623,
 "license": "CC BY-NC 4.0",
 "audio": "clips/3062.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 271482,
+"length": 13791
 },
 {
 "id": 445785,
@@ -6021,7 +7524,10 @@
 "audio_id": 34517,
 "license": "CC BY-NC 4.0",
 "audio": "clips/445785.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 285273,
+"length": 20479
 },
 {
 "id": 449691,
@@ -6033,7 +7539,10 @@
 "audio_id": 34640,
 "license": "CC BY-NC 4.0",
 "audio": "clips/449691.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 305752,
+"length": 20896
 },
 {
 "id": 452943,
@@ -6045,7 +7554,10 @@
 "audio_id": 34866,
 "license": "CC BY-NC 4.0",
 "audio": "clips/452943.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 326648,
+"length": 15254
 },
 {
 "id": 453847,
@@ -6057,7 +7569,10 @@
 "audio_id": 34956,
 "license": "CC BY-NC 4.0",
 "audio": "clips/453847.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 341902,
+"length": 18180
 },
 {
 "id": 454586,
@@ -6069,7 +7584,10 @@
 "audio_id": 35038,
 "license": "CC BY-NC 4.0",
 "audio": "clips/454586.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 360082,
+"length": 16090
 },
 {
 "id": 460881,
@@ -6081,7 +7599,10 @@
 "audio_id": 35380,
 "license": "CC BY-NC 4.0",
 "audio": "clips/460881.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 376172,
+"length": 18180
 },
 {
 "id": 483524,
@@ -6093,7 +7614,10 @@
 "audio_id": 36322,
 "license": "CC BY-NC 4.0",
 "audio": "clips/483524.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 394352,
+"length": 18180
 },
 {
 "id": 488855,
@@ -6105,7 +7629,10 @@
 "audio_id": 37301,
 "license": "CC BY-NC 4.0",
 "audio": "clips/488855.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 412532,
+"length": 16090
 },
 {
 "id": 1115721,
@@ -6117,7 +7644,10 @@
 "audio_id": 64239,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1115721.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 428622,
+"length": 17762
 },
 {
 "id": 1132984,
@@ -6129,7 +7659,10 @@
 "audio_id": 65015,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1132984.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 446384,
+"length": 15672
 },
 {
 "id": 1702618,
@@ -6141,7 +7674,10 @@
 "audio_id": 77817,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1702618.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 462056,
+"length": 17762
 },
 {
 "id": 1713313,
@@ -6153,7 +7689,10 @@
 "audio_id": 78200,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1713313.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 479818,
+"length": 18180
 },
 {
 "id": 1713316,
@@ -6165,7 +7704,10 @@
 "audio_id": 78201,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1713316.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 497998,
+"length": 16508
 },
 {
 "id": 1713318,
@@ -6177,7 +7719,10 @@
 "audio_id": 78202,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1713318.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 514506,
+"length": 18180
 },
 {
 "id": 1713357,
@@ -6189,7 +7734,10 @@
 "audio_id": 78216,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1713357.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 532686,
+"length": 20061
 },
 {
 "id": 6760855,
@@ -6201,7 +7749,10 @@
 "audio_id": 612015,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/6760855.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 552747,
+"length": 10705
 },
 {
 "id": 6863648,
@@ -6213,7 +7764,10 @@
 "audio_id": 461313,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/6863648.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 563452,
+"length": 11569
 },
 {
 "id": 454581,
@@ -6225,7 +7779,10 @@
 "audio_id": 35034,
 "license": "CC BY-NC 4.0",
 "audio": "clips/454581.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 575021,
+"length": 20061
 },
 {
 "id": 477927,
@@ -6237,7 +7794,10 @@
 "audio_id": 788388,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/477927.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 595082,
+"length": 60763
 },
 {
 "id": 490893,
@@ -6249,7 +7809,10 @@
 "audio_id": 37551,
 "license": "CC BY-NC 4.0",
 "audio": "clips/490893.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 655845,
+"length": 21732
 },
 {
 "id": 875183,
@@ -6261,7 +7824,10 @@
 "audio_id": 46355,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/875183.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 677577,
+"length": 16543
 },
 {
 "id": 967989,
@@ -6273,7 +7839,10 @@
 "audio_id": 553852,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/967989.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 694120,
+"length": 12652
 },
 {
 "id": 1137126,
@@ -6285,7 +7854,10 @@
 "audio_id": 65193,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1137126.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 706772,
+"length": 22986
 },
 {
 "id": 1344790,
@@ -6297,7 +7869,10 @@
 "audio_id": 608840,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1344790.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 729758,
+"length": 19588
 },
 {
 "id": 1459536,
@@ -6309,7 +7884,10 @@
 "audio_id": 767769,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1459536.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 749346,
+"length": 30231
 },
 {
 "id": 1582027,
@@ -6321,7 +7899,10 @@
 "audio_id": 612345,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1582027.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 779577,
+"length": 13086
 },
 {
 "id": 1684102,
@@ -6333,7 +7914,10 @@
 "audio_id": 76988,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1684102.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 792663,
+"length": 20479
 },
 {
 "id": 1695413,
@@ -6345,7 +7929,10 @@
 "audio_id": 77558,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1695413.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 813142,
+"length": 23822
 },
 {
 "id": 1699540,
@@ -6357,7 +7944,10 @@
 "audio_id": 77713,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1699540.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 836964,
+"length": 20061
 },
 {
 "id": 1704787,
@@ -6369,7 +7959,10 @@
 "audio_id": 77942,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1704787.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 857025,
+"length": 17762
 },
 {
 "id": 1707750,
@@ -6381,7 +7974,10 @@
 "audio_id": 78123,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1707750.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 874787,
+"length": 14836
 },
 {
 "id": 1869407,
@@ -6393,7 +7989,10 @@
 "audio_id": 704068,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1869407.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 889623,
+"length": 14169
 },
 {
 "id": 2813272,
@@ -6405,7 +8004,10 @@
 "audio_id": 767989,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2813272.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 903792,
+"length": 33840
 },
 {
 "id": 2878301,
@@ -6417,7 +8019,10 @@
 "audio_id": 635446,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2878301.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 937632,
+"length": 38378
 },
 {
 "id": 5036539,
@@ -6429,7 +8034,10 @@
 "audio_id": 518861,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/5036539.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 976010,
+"length": 22395
 },
 {
 "id": 2806,
@@ -6441,7 +8049,10 @@
 "audio_id": 1487,
 "license": "CC BY-NC 4.0",
 "audio": "clips/2806.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 998405,
+"length": 30092
 },
 {
 "id": 2821,
@@ -6453,7 +8064,10 @@
 "audio_id": 1495,
 "license": "CC BY-NC 4.0",
 "audio": "clips/2821.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 1028497,
+"length": 22986
 },
 {
 "id": 449728,
@@ -6465,7 +8079,10 @@
 "audio_id": 34661,
 "license": "CC BY-NC 4.0",
 "audio": "clips/449728.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 1051483,
+"length": 20479
 },
 {
 "id": 615616,
@@ -6477,7 +8094,10 @@
 "audio_id": 538050,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/615616.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 1071962,
+"length": 18278
 },
 {
 "id": 855939,
@@ -6489,7 +8109,10 @@
 "audio_id": 733529,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/855939.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 1090240,
+"length": 14391
 },
 {
 "id": 856236,
@@ -6501,7 +8124,10 @@
 "audio_id": 733596,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/856236.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 1104631,
+"length": 18507
 },
 {
 "id": 860286,
@@ -6513,7 +8139,10 @@
 "audio_id": 733643,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/860286.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 1123138,
+"length": 19152
 },
 {
 "id": 964191,
@@ -6525,7 +8154,10 @@
 "audio_id": 705843,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/964191.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 1142290,
+"length": 20892
 },
 {
 "id": 1116688,
@@ -6537,7 +8169,10 @@
 "audio_id": 64381,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1116688.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 1163182,
+"length": 17762
 },
 {
 "id": 1123761,
@@ -6549,7 +8184,10 @@
 "audio_id": 522008,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1123761.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 1180944,
+"length": 18284
 },
 {
 "id": 1294994,
@@ -6561,7 +8199,10 @@
 "audio_id": 589912,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1294994.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 1199228,
+"length": 23912
 },
 {
 "id": 1619572,
@@ -6573,7 +8214,10 @@
 "audio_id": 689343,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1619572.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 1223140,
+"length": 15252
 },
 {
 "id": 1690641,
@@ -6585,7 +8229,10 @@
 "audio_id": 77331,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1690641.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 1238392,
+"length": 24449
 },
 {
 "id": 1695388,
@@ -6597,7 +8244,10 @@
 "audio_id": 77554,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1695388.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 1262841,
+"length": 25285
 },
 {
 "id": 2216628,
@@ -6609,7 +8259,10 @@
 "audio_id": 689519,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2216628.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 1288126,
+"length": 20885
 },
 {
 "id": 2435976,
@@ -6621,7 +8274,10 @@
 "audio_id": 734029,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2435976.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 1309011,
+"length": 17638
 },
 {
 "id": 3209975,
@@ -6633,7 +8289,10 @@
 "audio_id": 694132,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/3209975.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 1326649,
+"length": 18292
 },
 {
 "id": 7558014,
@@ -6645,7 +8304,10 @@
 "audio_id": 556856,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/7558014.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 1344941,
+"length": 15257
 },
 {
 "id": 646920,
@@ -6657,7 +8319,10 @@
 "audio_id": 833073,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/646920.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 1360198,
+"length": 76980
 },
 {
 "id": 728898,
@@ -6669,7 +8334,10 @@
 "audio_id": 937812,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/728898.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 1437178,
+"length": 77072
 },
 {
 "id": 865278,
@@ -6681,7 +8349,10 @@
 "audio_id": 932237,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/865278.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 1514250,
+"length": 84839
 },
 {
 "id": 962933,
@@ -6693,7 +8364,10 @@
 "audio_id": 553700,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/962933.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 1599089,
+"length": 23053
 },
 {
 "id": 981415,
@@ -6705,7 +8379,10 @@
 "audio_id": 767664,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/981415.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 1622142,
+"length": 41056
 },
 {
 "id": 1017911,
@@ -6717,7 +8394,10 @@
 "audio_id": 930629,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1017911.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 1663198,
+"length": 80248
 },
 {
 "id": 1068483,
@@ -6729,7 +8409,10 @@
 "audio_id": 767682,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1068483.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 1743446,
+"length": 51828
 },
 {
 "id": 1126587,
@@ -6741,7 +8424,10 @@
 "audio_id": 64720,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1126587.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 1795274,
+"length": 35316
 },
 {
 "id": 1129889,
@@ -6753,7 +8439,10 @@
 "audio_id": 64936,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1129889.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 1830590,
+"length": 39287
 },
 {
 "id": 1360772,
@@ -6765,7 +8454,10 @@
 "audio_id": 608873,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1360772.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 1869877,
+"length": 25223
 },
 {
 "id": 1582658,
@@ -6777,7 +8469,10 @@
 "audio_id": 581576,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1582658.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 1895100,
+"length": 22834
 },
 {
 "id": 2013751,
@@ -6789,7 +8484,10 @@
 "audio_id": 770092,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2013751.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 1917934,
+"length": 61602
 },
 {
 "id": 3302139,
@@ -6801,7 +8499,10 @@
 "audio_id": 609975,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/3302139.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 1979536,
+"length": 17420
 },
 {
 "id": 5706541,
@@ -6813,7 +8514,10 @@
 "audio_id": 300855,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/5706541.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 1996956,
+"length": 26933
 },
 {
 "id": 6876144,
@@ -6825,7 +8529,10 @@
 "audio_id": 460394,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/6876144.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 2023889,
+"length": 22837
 },
 {
 "id": 8395126,
@@ -6837,7 +8544,10 @@
 "audio_id": 722161,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/8395126.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 2046726,
+"length": 22183
 },
 {
 "id": 8814149,
@@ -6849,7 +8559,10 @@
 "audio_id": 741079,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/8814149.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 2068909,
+"length": 22184
 },
 {
 "id": 10154802,
@@ -6861,7 +8574,10 @@
 "audio_id": 872488,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/10154802.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 2091093,
+"length": 88986
 },
 {
 "id": 481951,
@@ -6873,7 +8589,10 @@
 "audio_id": 36223,
 "license": "CC BY-NC 4.0",
 "audio": "clips/481951.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 2180079,
+"length": 39287
 },
 {
 "id": 558572,
@@ -6885,7 +8604,10 @@
 "audio_id": 691440,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/558572.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 2219366,
+"length": 21324
 },
 {
 "id": 1001013,
@@ -6897,7 +8619,10 @@
 "audio_id": 692319,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1001013.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 2240690,
+"length": 30637
 },
 {
 "id": 1335687,
@@ -6909,7 +8634,10 @@
 "audio_id": 692795,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1335687.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 2271327,
+"length": 20460
 },
 {
 "id": 1391550,
@@ -6921,7 +8649,10 @@
 "audio_id": 609035,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1391550.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 2291787,
+"length": 28897
 },
 {
 "id": 1583714,
@@ -6933,7 +8664,10 @@
 "audio_id": 705307,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1583714.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 2320684,
+"length": 23052
 },
 {
 "id": 1706626,
@@ -6945,7 +8679,10 @@
 "audio_id": 770069,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1706626.mp3",
-"latam": "ordenador → computadora"
+"latam": "ordenador → computadora",
+"pack": "audio/shopping.bin",
+"offset": 2343736,
+"length": 87511
 },
 {
 "id": 7634548,
@@ -6957,7 +8694,10 @@
 "audio_id": 578098,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/7634548.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 2431247,
+"length": 34745
 },
 {
 "id": 10067091,
@@ -6969,7 +8709,10 @@
 "audio_id": 858018,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/10067091.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/shopping.bin",
+"offset": 2465992,
+"length": 91407
 },
 {
 "id": 2609,
@@ -6981,7 +8724,10 @@
 "audio_id": 1377,
 "license": "CC BY-NC 4.0",
 "audio": "clips/2609.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 0,
+"length": 14836
 },
 {
 "id": 2822,
@@ -6993,7 +8739,10 @@
 "audio_id": 1496,
 "license": "CC BY-NC 4.0",
 "audio": "clips/2822.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 14836,
+"length": 9403
 },
 {
 "id": 2823,
@@ -7005,7 +8754,10 @@
 "audio_id": 1497,
 "license": "CC BY-NC 4.0",
 "audio": "clips/2823.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 24239,
+"length": 8985
 },
 {
 "id": 451717,
@@ -7017,7 +8769,10 @@
 "audio_id": 34804,
 "license": "CC BY-NC 4.0",
 "audio": "clips/451717.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 33224,
+"length": 8149
 },
 {
 "id": 454589,
@@ -7029,7 +8784,10 @@
 "audio_id": 35041,
 "license": "CC BY-NC 4.0",
 "audio": "clips/454589.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 41373,
+"length": 15672
 },
 {
 "id": 455047,
@@ -7041,7 +8799,10 @@
 "audio_id": 35094,
 "license": "CC BY-NC 4.0",
 "audio": "clips/455047.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 57045,
+"length": 9821
 },
 {
 "id": 457843,
@@ -7053,7 +8814,10 @@
 "audio_id": 35244,
 "license": "CC BY-NC 4.0",
 "audio": "clips/457843.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 66866,
+"length": 16508
 },
 {
 "id": 473456,
@@ -7065,7 +8829,10 @@
 "audio_id": 35734,
 "license": "CC BY-NC 4.0",
 "audio": "clips/473456.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 83374,
+"length": 11283
 },
 {
 "id": 473589,
@@ -7077,7 +8844,10 @@
 "audio_id": 35760,
 "license": "CC BY-NC 4.0",
 "audio": "clips/473589.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 94657,
+"length": 14418
 },
 {
 "id": 475659,
@@ -7089,7 +8859,10 @@
 "audio_id": 35849,
 "license": "CC BY-NC 4.0",
 "audio": "clips/475659.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 109075,
+"length": 13373
 },
 {
 "id": 481995,
@@ -7101,7 +8874,10 @@
 "audio_id": 36237,
 "license": "CC BY-NC 4.0",
 "audio": "clips/481995.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 122448,
+"length": 12119
 },
 {
 "id": 481996,
@@ -7113,7 +8889,10 @@
 "audio_id": 36238,
 "license": "CC BY-NC 4.0",
 "audio": "clips/481996.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 134567,
+"length": 14418
 },
 {
 "id": 488871,
@@ -7125,7 +8904,10 @@
 "audio_id": 37312,
 "license": "CC BY-NC 4.0",
 "audio": "clips/488871.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 148985,
+"length": 10030
 },
 {
 "id": 496850,
@@ -7137,7 +8919,10 @@
 "audio_id": 37963,
 "license": "CC BY-NC 4.0",
 "audio": "clips/496850.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 159015,
+"length": 14836
 },
 {
 "id": 499565,
@@ -7149,7 +8934,10 @@
 "audio_id": 38052,
 "license": "CC BY-NC 4.0",
 "audio": "clips/499565.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 173851,
+"length": 18180
 },
 {
 "id": 534048,
@@ -7161,7 +8949,10 @@
 "audio_id": 39099,
 "license": "CC BY-NC 4.0",
 "audio": "clips/534048.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 192031,
+"length": 12537
 },
 {
 "id": 1689661,
@@ -7173,7 +8964,10 @@
 "audio_id": 77275,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1689661.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 204568,
+"length": 11701
 },
 {
 "id": 1713589,
@@ -7185,7 +8979,10 @@
 "audio_id": 78268,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1713589.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 216269,
+"length": 14209
 },
 {
 "id": 445704,
@@ -7197,7 +8994,10 @@
 "audio_id": 34492,
 "license": "CC BY-NC 4.0",
 "audio": "clips/445704.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 230478,
+"length": 14418
 },
 {
 "id": 452956,
@@ -7209,7 +9009,10 @@
 "audio_id": 34873,
 "license": "CC BY-NC 4.0",
 "audio": "clips/452956.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 244896,
+"length": 19643
 },
 {
 "id": 454540,
@@ -7221,7 +9024,10 @@
 "audio_id": 35015,
 "license": "CC BY-NC 4.0",
 "audio": "clips/454540.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 264539,
+"length": 14209
 },
 {
 "id": 455012,
@@ -7233,7 +9039,10 @@
 "audio_id": 35086,
 "license": "CC BY-NC 4.0",
 "audio": "clips/455012.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 278748,
+"length": 19225
 },
 {
 "id": 459155,
@@ -7245,7 +9054,10 @@
 "audio_id": 35278,
 "license": "CC BY-NC 4.0",
 "audio": "clips/459155.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 297973,
+"length": 15254
 },
 {
 "id": 459185,
@@ -7257,7 +9069,10 @@
 "audio_id": 35293,
 "license": "CC BY-NC 4.0",
 "audio": "clips/459185.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 313227,
+"length": 19643
 },
 {
 "id": 460396,
@@ -7269,7 +9084,10 @@
 "audio_id": 35351,
 "license": "CC BY-NC 4.0",
 "audio": "clips/460396.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 332870,
+"length": 19225
 },
 {
 "id": 460397,
@@ -7281,7 +9099,10 @@
 "audio_id": 35352,
 "license": "CC BY-NC 4.0",
 "audio": "clips/460397.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 352095,
+"length": 20479
 },
 {
 "id": 461049,
@@ -7293,7 +9114,10 @@
 "audio_id": 35416,
 "license": "CC BY-NC 4.0",
 "audio": "clips/461049.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 372574,
+"length": 20061
 },
 {
 "id": 461067,
@@ -7305,7 +9129,10 @@
 "audio_id": 35422,
 "license": "CC BY-NC 4.0",
 "audio": "clips/461067.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 392635,
+"length": 15254
 },
 {
 "id": 493722,
@@ -7317,7 +9144,10 @@
 "audio_id": 37750,
 "license": "CC BY-NC 4.0",
 "audio": "clips/493722.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 407889,
+"length": 15254
 },
 {
 "id": 499566,
@@ -7329,7 +9159,10 @@
 "audio_id": 38053,
 "license": "CC BY-NC 4.0",
 "audio": "clips/499566.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 423143,
+"length": 19016
 },
 {
 "id": 501963,
@@ -7341,7 +9174,10 @@
 "audio_id": 38154,
 "license": "CC BY-NC 4.0",
 "audio": "clips/501963.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 442159,
+"length": 20479
 },
 {
 "id": 503609,
@@ -7353,7 +9189,10 @@
 "audio_id": 38242,
 "license": "CC BY-NC 4.0",
 "audio": "clips/503609.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 462638,
+"length": 18180
 },
 {
 "id": 504462,
@@ -7365,7 +9204,10 @@
 "audio_id": 38304,
 "license": "CC BY-NC 4.0",
 "audio": "clips/504462.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 480818,
+"length": 14836
 },
 {
 "id": 506781,
@@ -7377,7 +9219,10 @@
 "audio_id": 38425,
 "license": "CC BY-NC 4.0",
 "audio": "clips/506781.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 495654,
+"length": 13791
 },
 {
 "id": 1688045,
@@ -7389,7 +9234,10 @@
 "audio_id": 77211,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1688045.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 509445,
+"length": 14209
 },
 {
 "id": 1706609,
@@ -7401,7 +9249,10 @@
 "audio_id": 78106,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1706609.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 523654,
+"length": 26121
 },
 {
 "id": 2906,
@@ -7413,7 +9264,10 @@
 "audio_id": 1534,
 "license": "CC BY-NC 4.0",
 "audio": "clips/2906.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 549775,
+"length": 14836
 },
 {
 "id": 329999,
@@ -7425,7 +9279,10 @@
 "audio_id": 25322,
 "license": "CC BY-NC 4.0",
 "audio": "clips/329999.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 564611,
+"length": 19016
 },
 {
 "id": 459186,
@@ -7437,7 +9294,10 @@
 "audio_id": 35294,
 "license": "CC BY-NC 4.0",
 "audio": "clips/459186.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 583627,
+"length": 17344
 },
 {
 "id": 488874,
@@ -7449,7 +9309,10 @@
 "audio_id": 37313,
 "license": "CC BY-NC 4.0",
 "audio": "clips/488874.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 600971,
+"length": 22986
 },
 {
 "id": 490865,
@@ -7461,7 +9324,10 @@
 "audio_id": 37547,
 "license": "CC BY-NC 4.0",
 "audio": "clips/490865.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 623957,
+"length": 24867
 },
 {
 "id": 495341,
@@ -7473,7 +9339,10 @@
 "audio_id": 37826,
 "license": "CC BY-NC 4.0",
 "audio": "clips/495341.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 648824,
+"length": 24031
 },
 {
 "id": 499748,
@@ -7485,7 +9354,10 @@
 "audio_id": 38087,
 "license": "CC BY-NC 4.0",
 "audio": "clips/499748.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 672855,
+"length": 14418
 },
 {
 "id": 1116619,
@@ -7497,7 +9369,10 @@
 "audio_id": 64362,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1116619.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 687273,
+"length": 21732
 },
 {
 "id": 1123607,
@@ -7509,7 +9384,10 @@
 "audio_id": 64592,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1123607.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 709005,
+"length": 22986
 },
 {
 "id": 1126609,
@@ -7521,7 +9399,10 @@
 "audio_id": 64723,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1126609.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 731991,
+"length": 21314
 },
 {
 "id": 1136794,
@@ -7533,7 +9414,10 @@
 "audio_id": 65150,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1136794.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 753305,
+"length": 22986
 },
 {
 "id": 1687957,
@@ -7545,7 +9429,10 @@
 "audio_id": 77192,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1687957.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 776291,
+"length": 24449
 },
 {
 "id": 1693449,
@@ -7557,7 +9444,10 @@
 "audio_id": 77439,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1693449.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 800740,
+"length": 33017
 },
 {
 "id": 1693594,
@@ -7569,7 +9459,10 @@
 "audio_id": 77449,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1693594.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 833757,
+"length": 26539
 },
 {
 "id": 1695166,
@@ -7581,7 +9474,10 @@
 "audio_id": 77538,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1695166.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 860296,
+"length": 29674
 },
 {
 "id": 1703679,
@@ -7593,7 +9489,10 @@
 "audio_id": 77912,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1703679.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 889970,
+"length": 25285
 },
 {
 "id": 1704732,
@@ -7605,7 +9504,10 @@
 "audio_id": 77928,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1704732.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 915255,
+"length": 17762
 },
 {
 "id": 1713356,
@@ -7617,7 +9519,10 @@
 "audio_id": 78215,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1713356.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 933017,
+"length": 22150
 },
 {
 "id": 2551,
@@ -7629,7 +9534,10 @@
 "audio_id": 1343,
 "license": "CC BY-NC 4.0",
 "audio": "clips/2551.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 955167,
+"length": 23822
 },
 {
 "id": 2899,
@@ -7641,7 +9549,10 @@
 "audio_id": 1529,
 "license": "CC BY-NC 4.0",
 "audio": "clips/2899.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 978989,
+"length": 24031
 },
 {
 "id": 445797,
@@ -7653,7 +9564,10 @@
 "audio_id": 34520,
 "license": "CC BY-NC 4.0",
 "audio": "clips/445797.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1003020,
+"length": 19016
 },
 {
 "id": 473437,
@@ -7665,7 +9579,10 @@
 "audio_id": 35727,
 "license": "CC BY-NC 4.0",
 "audio": "clips/473437.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1022036,
+"length": 26957
 },
 {
 "id": 481997,
@@ -7677,7 +9594,10 @@
 "audio_id": 36239,
 "license": "CC BY-NC 4.0",
 "audio": "clips/481997.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1048993,
+"length": 21732
 },
 {
 "id": 493506,
@@ -7689,7 +9609,10 @@
 "audio_id": 37736,
 "license": "CC BY-NC 4.0",
 "audio": "clips/493506.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1070725,
+"length": 36152
 },
 {
 "id": 496807,
@@ -7701,7 +9624,10 @@
 "audio_id": 37946,
 "license": "CC BY-NC 4.0",
 "audio": "clips/496807.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1106877,
+"length": 25703
 },
 {
 "id": 969763,
@@ -7713,7 +9639,10 @@
 "audio_id": 706038,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/969763.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1132580,
+"length": 18930
 },
 {
 "id": 998409,
@@ -7725,7 +9654,10 @@
 "audio_id": 692303,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/998409.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1151510,
+"length": 16990
 },
 {
 "id": 1039754,
@@ -7737,7 +9669,10 @@
 "audio_id": 692418,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1039754.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1168500,
+"length": 19587
 },
 {
 "id": 1116616,
@@ -7749,7 +9684,10 @@
 "audio_id": 64360,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1116616.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1188087,
+"length": 21314
 },
 {
 "id": 1116617,
@@ -7761,7 +9699,10 @@
 "audio_id": 64361,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1116617.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1209401,
+"length": 22568
 },
 {
 "id": 1123581,
@@ -7773,7 +9714,10 @@
 "audio_id": 64585,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1123581.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1231969,
+"length": 25703
 },
 {
 "id": 1128116,
@@ -7785,7 +9729,10 @@
 "audio_id": 64848,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1128116.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1257672,
+"length": 38451
 },
 {
 "id": 1135727,
@@ -7797,7 +9744,10 @@
 "audio_id": 65113,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1135727.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1296123,
+"length": 37406
 },
 {
 "id": 1392362,
@@ -7809,7 +9759,10 @@
 "audio_id": 568474,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1392362.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1333529,
+"length": 15252
 },
 {
 "id": 1695404,
@@ -7821,7 +9774,10 @@
 "audio_id": 77557,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1695404.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1348781,
+"length": 29256
 },
 {
 "id": 4774602,
@@ -7833,7 +9789,10 @@
 "audio_id": 581992,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/4774602.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1378037,
+"length": 15901
 },
 {
 "id": 2607,
@@ -7845,7 +9804,10 @@
 "audio_id": 1375,
 "license": "CC BY-NC 4.0",
 "audio": "clips/2607.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1393938,
+"length": 32181
 },
 {
 "id": 454590,
@@ -7857,7 +9819,10 @@
 "audio_id": 35042,
 "license": "CC BY-NC 4.0",
 "audio": "clips/454590.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1426119,
+"length": 26121
 },
 {
 "id": 761895,
@@ -7869,7 +9834,10 @@
 "audio_id": 691787,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/761895.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1452240,
+"length": 21535
 },
 {
 "id": 938209,
@@ -7881,7 +9849,10 @@
 "audio_id": 691971,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/938209.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1473775,
+"length": 18507
 },
 {
 "id": 1015120,
@@ -7893,7 +9864,10 @@
 "audio_id": 930604,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1015120.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1492282,
+"length": 93682
 },
 {
 "id": 1192050,
@@ -7905,7 +9879,10 @@
 "audio_id": 608592,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1192050.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1585964,
+"length": 23711
 },
 {
 "id": 1287749,
@@ -7917,7 +9894,10 @@
 "audio_id": 692730,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1287749.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1609675,
+"length": 20020
 },
 {
 "id": 1339959,
@@ -7929,7 +9909,10 @@
 "audio_id": 608837,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1339959.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1629695,
+"length": 24005
 },
 {
 "id": 1588558,
@@ -7941,7 +9924,10 @@
 "audio_id": 692952,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1588558.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1653700,
+"length": 19151
 },
 {
 "id": 1695428,
@@ -7953,7 +9939,10 @@
 "audio_id": 77560,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1695428.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1672851,
+"length": 28838
 },
 {
 "id": 1699240,
@@ -7965,7 +9954,10 @@
 "audio_id": 77680,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1699240.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1701689,
+"length": 26121
 },
 {
 "id": 1933209,
@@ -7977,7 +9969,10 @@
 "audio_id": 612393,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1933209.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1727810,
+"length": 20447
 },
 {
 "id": 2084564,
@@ -7989,7 +9984,10 @@
 "audio_id": 689470,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2084564.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1748257,
+"length": 19588
 },
 {
 "id": 3232852,
@@ -8001,7 +9999,10 @@
 "audio_id": 694139,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/3232852.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1767845,
+"length": 25431
 },
 {
 "id": 6866659,
@@ -8013,7 +10014,10 @@
 "audio_id": 462099,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/6866659.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1793276,
+"length": 18073
 },
 {
 "id": 8790312,
@@ -8025,7 +10029,10 @@
 "audio_id": 740985,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/8790312.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1811349,
+"length": 27379
 },
 {
 "id": 10051347,
@@ -8037,7 +10044,10 @@
 "audio_id": 851424,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/10051347.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1838728,
+"length": 97671
 },
 {
 "id": 12980302,
@@ -8049,7 +10059,10 @@
 "audio_id": 1252539,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/12980302.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1936399,
+"length": 38645
 },
 {
 "id": 871551,
@@ -8061,7 +10074,10 @@
 "audio_id": 939532,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/871551.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 1975044,
+"length": 109134
 },
 {
 "id": 1330897,
@@ -8073,7 +10089,10 @@
 "audio_id": 608803,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1330897.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 2084178,
+"length": 23489
 },
 {
 "id": 1360742,
@@ -8085,7 +10104,10 @@
 "audio_id": 608865,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1360742.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 2107667,
+"length": 26953
 },
 {
 "id": 1441548,
@@ -8097,7 +10119,10 @@
 "audio_id": 609064,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1441548.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 2134620,
+"length": 25434
 },
 {
 "id": 1571629,
@@ -8109,7 +10134,10 @@
 "audio_id": 590268,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1571629.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 2160054,
+"length": 24571
 },
 {
 "id": 1742622,
@@ -8121,7 +10149,10 @@
 "audio_id": 538213,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1742622.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 2184625,
+"length": 26732
 },
 {
 "id": 1749044,
@@ -8133,7 +10164,10 @@
 "audio_id": 609197,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1749044.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 2211357,
+"length": 20896
 },
 {
 "id": 1771467,
@@ -8145,7 +10179,10 @@
 "audio_id": 693532,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1771467.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 2232253,
+"length": 22407
 },
 {
 "id": 5630588,
@@ -8157,7 +10194,10 @@
 "audio_id": 296157,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/5630588.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 2254660,
+"length": 39044
 },
 {
 "id": 8416818,
@@ -8169,7 +10209,10 @@
 "audio_id": 722209,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/8416818.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/smalltalk.bin",
+"offset": 2293704,
+"length": 21383
 },
 {
 "id": 449692,
@@ -8181,7 +10224,10 @@
 "audio_id": 34641,
 "license": "CC BY-NC 4.0",
 "audio": "clips/449692.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 0,
+"length": 11283
 },
 {
 "id": 449817,
@@ -8193,7 +10239,10 @@
 "audio_id": 34691,
 "license": "CC BY-NC 4.0",
 "audio": "clips/449817.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 11283,
+"length": 12119
 },
 {
 "id": 459195,
@@ -8205,7 +10254,10 @@
 "audio_id": 35302,
 "license": "CC BY-NC 4.0",
 "audio": "clips/459195.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 23402,
+"length": 13791
 },
 {
 "id": 499610,
@@ -8217,7 +10269,10 @@
 "audio_id": 38062,
 "license": "CC BY-NC 4.0",
 "audio": "clips/499610.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 37193,
+"length": 14418
 },
 {
 "id": 547060,
@@ -8229,7 +10284,10 @@
 "audio_id": 519170,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/547060.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 51611,
+"length": 11996
 },
 {
 "id": 551893,
@@ -8241,7 +10299,10 @@
 "audio_id": 524825,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/551893.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 63607,
+"length": 11350
 },
 {
 "id": 1329589,
@@ -8253,7 +10314,10 @@
 "audio_id": 450380,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1329589.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 74957,
+"length": 9829
 },
 {
 "id": 1386217,
@@ -8265,7 +10329,10 @@
 "audio_id": 450435,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1386217.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 84786,
+"length": 13078
 },
 {
 "id": 1705341,
@@ -8277,7 +10344,10 @@
 "audio_id": 77979,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1705341.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 97864,
+"length": 14418
 },
 {
 "id": 2171120,
@@ -8289,7 +10359,10 @@
 "audio_id": 104149,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2171120.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 112282,
+"length": 13507
 },
 {
 "id": 2307002,
@@ -8301,7 +10374,10 @@
 "audio_id": 461575,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2307002.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 125789,
+"length": 11345
 },
 {
 "id": 2319952,
@@ -8313,7 +10389,10 @@
 "audio_id": 443098,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2319952.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 137134,
+"length": 10044
 },
 {
 "id": 4383935,
@@ -8325,7 +10404,10 @@
 "audio_id": 440679,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/4383935.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 147178,
+"length": 10696
 },
 {
 "id": 4484436,
@@ -8337,7 +10419,10 @@
 "audio_id": 438840,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/4484436.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 157874,
+"length": 8313
 },
 {
 "id": 5036633,
@@ -8349,7 +10434,10 @@
 "audio_id": 518862,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/5036633.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 166187,
+"length": 10701
 },
 {
 "id": 5472512,
@@ -8361,7 +10449,10 @@
 "audio_id": 455329,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/5472512.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 176888,
+"length": 9616
 },
 {
 "id": 6694190,
@@ -8373,7 +10464,10 @@
 "audio_id": 443699,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/6694190.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 186504,
+"length": 8316
 },
 {
 "id": 12296839,
@@ -8385,7 +10479,10 @@
 "audio_id": 1197764,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/12296839.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 194820,
+"length": 19973
 },
 {
 "id": 2679,
@@ -8397,7 +10494,10 @@
 "audio_id": 1421,
 "license": "CC BY-NC 4.0",
 "audio": "clips/2679.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 214793,
+"length": 16926
 },
 {
 "id": 449726,
@@ -8409,7 +10509,10 @@
 "audio_id": 34659,
 "license": "CC BY-NC 4.0",
 "audio": "clips/449726.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 231719,
+"length": 22150
 },
 {
 "id": 452055,
@@ -8421,7 +10524,10 @@
 "audio_id": 34822,
 "license": "CC BY-NC 4.0",
 "audio": "clips/452055.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 253869,
+"length": 19643
 },
 {
 "id": 454565,
@@ -8433,7 +10539,10 @@
 "audio_id": 35023,
 "license": "CC BY-NC 4.0",
 "audio": "clips/454565.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 273512,
+"length": 20896
 },
 {
 "id": 503188,
@@ -8445,7 +10554,10 @@
 "audio_id": 38208,
 "license": "CC BY-NC 4.0",
 "audio": "clips/503188.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 294408,
+"length": 18180
 },
 {
 "id": 504500,
@@ -8457,7 +10569,10 @@
 "audio_id": 38338,
 "license": "CC BY-NC 4.0",
 "audio": "clips/504500.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 312588,
+"length": 14836
 },
 {
 "id": 1127433,
@@ -8469,7 +10584,10 @@
 "audio_id": 64780,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1127433.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 327424,
+"length": 14209
 },
 {
 "id": 1128055,
@@ -8481,7 +10599,10 @@
 "audio_id": 64832,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1128055.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 341633,
+"length": 24449
 },
 {
 "id": 1556101,
@@ -8493,7 +10614,10 @@
 "audio_id": 75146,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1556101.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 366082,
+"length": 14418
 },
 {
 "id": 1684088,
@@ -8505,7 +10629,10 @@
 "audio_id": 76980,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1684088.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 380500,
+"length": 18180
 },
 {
 "id": 1688211,
@@ -8517,7 +10644,10 @@
 "audio_id": 77232,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1688211.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 398680,
+"length": 11283
 },
 {
 "id": 1695051,
@@ -8529,7 +10659,10 @@
 "audio_id": 77531,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1695051.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 409963,
+"length": 25703
 },
 {
 "id": 1695456,
@@ -8541,7 +10674,10 @@
 "audio_id": 77562,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1695456.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 435666,
+"length": 18180
 },
 {
 "id": 1701682,
@@ -8553,7 +10689,10 @@
 "audio_id": 77761,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1701682.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 453846,
+"length": 21314
 },
 {
 "id": 1703065,
@@ -8565,7 +10704,10 @@
 "audio_id": 77872,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1703065.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 475160,
+"length": 12119
 },
 {
 "id": 1704772,
@@ -8577,7 +10719,10 @@
 "audio_id": 77936,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1704772.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 487279,
+"length": 15254
 },
 {
 "id": 1705339,
@@ -8589,7 +10734,10 @@
 "audio_id": 77978,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1705339.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 502533,
+"length": 12955
 },
 {
 "id": 1705342,
@@ -8601,7 +10749,10 @@
 "audio_id": 77980,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1705342.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 515488,
+"length": 16508
 },
 {
 "id": 2746,
@@ -8613,7 +10764,10 @@
 "audio_id": 1460,
 "license": "CC BY-NC 4.0",
 "audio": "clips/2746.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 531996,
+"length": 20061
 },
 {
 "id": 2776,
@@ -8625,7 +10779,10 @@
 "audio_id": 1473,
 "license": "CC BY-NC 4.0",
 "audio": "clips/2776.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 552057,
+"length": 20896
 },
 {
 "id": 2882,
@@ -8637,7 +10794,10 @@
 "audio_id": 1525,
 "license": "CC BY-NC 4.0",
 "audio": "clips/2882.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 572953,
+"length": 17762
 },
 {
 "id": 329824,
@@ -8649,7 +10809,10 @@
 "audio_id": 25312,
 "license": "CC BY-NC 4.0",
 "audio": "clips/329824.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 590715,
+"length": 24031
 },
 {
 "id": 451642,
@@ -8661,7 +10824,10 @@
 "audio_id": 34787,
 "license": "CC BY-NC 4.0",
 "audio": "clips/451642.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 614746,
+"length": 17344
 },
 {
 "id": 454579,
@@ -8673,7 +10839,10 @@
 "audio_id": 35032,
 "license": "CC BY-NC 4.0",
 "audio": "clips/454579.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 632090,
+"length": 16090
 },
 {
 "id": 459165,
@@ -8685,7 +10854,10 @@
 "audio_id": 35283,
 "license": "CC BY-NC 4.0",
 "audio": "clips/459165.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 648180,
+"length": 23822
 },
 {
 "id": 460899,
@@ -8697,7 +10869,10 @@
 "audio_id": 35392,
 "license": "CC BY-NC 4.0",
 "audio": "clips/460899.mp3",
-"latam": "autobús → camión (MX) / colectivo (AR) / bus"
+"latam": "autobús → camión (MX) / colectivo (AR) / bus",
+"pack": "audio/transport.bin",
+"offset": 672002,
+"length": 22150
 },
 {
 "id": 491232,
@@ -8709,7 +10884,10 @@
 "audio_id": 37601,
 "license": "CC BY-NC 4.0",
 "audio": "clips/491232.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 694152,
+"length": 17762
 },
 {
 "id": 502291,
@@ -8721,7 +10899,10 @@
 "audio_id": 38182,
 "license": "CC BY-NC 4.0",
 "audio": "clips/502291.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 711914,
+"length": 21732
 },
 {
 "id": 1129834,
@@ -8733,7 +10914,10 @@
 "audio_id": 64932,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1129834.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 733646,
+"length": 20061
 },
 {
 "id": 1683851,
@@ -8745,7 +10929,10 @@
 "audio_id": 76937,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1683851.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 753707,
+"length": 20479
 },
 {
 "id": 1688209,
@@ -8757,7 +10944,10 @@
 "audio_id": 77231,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1688209.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 774186,
+"length": 10865
 },
 {
 "id": 1693630,
@@ -8769,7 +10959,10 @@
 "audio_id": 77458,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1693630.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 785051,
+"length": 23822
 },
 {
 "id": 1705416,
@@ -8781,7 +10974,10 @@
 "audio_id": 77988,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1705416.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 808873,
+"length": 19643
 },
 {
 "id": 1706363,
@@ -8793,7 +10989,10 @@
 "audio_id": 78091,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1706363.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 828516,
+"length": 21314
 },
 {
 "id": 1713178,
@@ -8805,7 +11004,10 @@
 "audio_id": 78181,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1713178.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 849830,
+"length": 15254
 },
 {
 "id": 1713561,
@@ -8817,7 +11019,10 @@
 "audio_id": 78259,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1713561.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 865084,
+"length": 19225
 },
 {
 "id": 445711,
@@ -8829,7 +11034,10 @@
 "audio_id": 34494,
 "license": "CC BY-NC 4.0",
 "audio": "clips/445711.mp3",
-"latam": "coche → carro / auto"
+"latam": "coche → carro / auto",
+"pack": "audio/transport.bin",
+"offset": 884309,
+"length": 26957
 },
 {
 "id": 483348,
@@ -8841,7 +11049,10 @@
 "audio_id": 788458,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/483348.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 911266,
+"length": 52408
 },
 {
 "id": 483547,
@@ -8853,7 +11064,10 @@
 "audio_id": 36325,
 "license": "CC BY-NC 4.0",
 "audio": "clips/483547.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 963674,
+"length": 28838
 },
 {
 "id": 512416,
@@ -8865,7 +11079,10 @@
 "audio_id": 730090,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/512416.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 992512,
+"length": 17641
 },
 {
 "id": 712107,
@@ -8877,7 +11094,10 @@
 "audio_id": 684334,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/712107.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 1010153,
+"length": 26505
 },
 {
 "id": 863675,
@@ -8889,7 +11109,10 @@
 "audio_id": 932209,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/863675.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 1036658,
+"length": 87081
 },
 {
 "id": 1116707,
@@ -8901,7 +11124,10 @@
 "audio_id": 64384,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1116707.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 1123739,
+"length": 34480
 },
 {
 "id": 1133001,
@@ -8913,7 +11139,10 @@
 "audio_id": 65017,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1133001.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 1158219,
+"length": 21732
 },
 {
 "id": 1133073,
@@ -8925,7 +11154,10 @@
 "audio_id": 65041,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1133073.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 1179951,
+"length": 24867
 },
 {
 "id": 1137123,
@@ -8937,7 +11169,10 @@
 "audio_id": 65191,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1137123.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 1204818,
+"length": 29256
 },
 {
 "id": 1699438,
@@ -8949,7 +11184,10 @@
 "audio_id": 77703,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1699438.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 1234074,
+"length": 33017
 },
 {
 "id": 1703067,
@@ -8961,7 +11199,10 @@
 "audio_id": 77874,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1703067.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 1267091,
+"length": 20896
 },
 {
 "id": 1703068,
@@ -8973,7 +11214,10 @@
 "audio_id": 77875,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1703068.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 1287987,
+"length": 22986
 },
 {
 "id": 1713654,
@@ -8985,7 +11229,10 @@
 "audio_id": 78302,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1713654.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 1310973,
+"length": 24449
 },
 {
 "id": 1834091,
@@ -8997,7 +11244,10 @@
 "audio_id": 689426,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1834091.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 1335422,
+"length": 17421
 },
 {
 "id": 2134594,
@@ -9009,7 +11259,10 @@
 "audio_id": 594369,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2134594.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 1352843,
+"length": 25429
 },
 {
 "id": 2156089,
@@ -9021,7 +11274,10 @@
 "audio_id": 609754,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2156089.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 1378272,
+"length": 16769
 },
 {
 "id": 4415290,
@@ -9033,7 +11289,10 @@
 "audio_id": 586501,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/4415290.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 1395041,
+"length": 13091
 },
 {
 "id": 398235,
@@ -9045,7 +11304,10 @@
 "audio_id": 599940,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/398235.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 1408132,
+"length": 27384
 },
 {
 "id": 511414,
@@ -9057,7 +11319,10 @@
 "audio_id": 730086,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/511414.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 1435516,
+"length": 26731
 },
 {
 "id": 611114,
@@ -9069,7 +11334,10 @@
 "audio_id": 832960,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/611114.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 1462247,
+"length": 68612
 },
 {
 "id": 712928,
@@ -9081,7 +11349,10 @@
 "audio_id": 610885,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/712928.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 1530859,
+"length": 20457
 },
 {
 "id": 742197,
@@ -9093,7 +11364,10 @@
 "audio_id": 937560,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/742197.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 1551316,
+"length": 43899
 },
 {
 "id": 803432,
@@ -9105,7 +11379,10 @@
 "audio_id": 691823,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/803432.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 1595215,
+"length": 22408
 },
 {
 "id": 868269,
@@ -9117,7 +11394,10 @@
 "audio_id": 939456,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/868269.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 1617623,
+"length": 73626
 },
 {
 "id": 868271,
@@ -9129,7 +11409,10 @@
 "audio_id": 921241,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/868271.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 1691249,
+"length": 72585
 },
 {
 "id": 991008,
@@ -9141,7 +11424,10 @@
 "audio_id": 692258,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/991008.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 1763834,
+"length": 21973
 },
 {
 "id": 993302,
@@ -9153,7 +11439,10 @@
 "audio_id": 594324,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/993302.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 1785807,
+"length": 21534
 },
 {
 "id": 1595262,
@@ -9165,7 +11454,10 @@
 "audio_id": 770057,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1595262.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 1807341,
+"length": 81778
 },
 {
 "id": 1687978,
@@ -9177,7 +11469,10 @@
 "audio_id": 77199,
 "license": "CC BY-NC 4.0",
 "audio": "clips/1687978.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 1889119,
+"length": 32599
 },
 {
 "id": 2721728,
@@ -9189,7 +11484,10 @@
 "audio_id": 635366,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2721728.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 1921718,
+"length": 45498
 },
 {
 "id": 2858526,
@@ -9201,7 +11499,10 @@
 "audio_id": 635422,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/2858526.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 1967216,
+"length": 83991
 },
 {
 "id": 5056518,
@@ -9213,7 +11514,10 @@
 "audio_id": 518975,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/5056518.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 2051207,
+"length": 25435
 },
 {
 "id": 6832621,
@@ -9225,7 +11529,10 @@
 "audio_id": 450708,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/6832621.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 2076642,
+"length": 21527
 },
 {
 "id": 8820608,
@@ -9237,7 +11544,10 @@
 "audio_id": 741191,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/8820608.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 2098169,
+"length": 30634
 },
 {
 "id": 10106195,
@@ -9249,7 +11559,10 @@
 "audio_id": 871958,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/10106195.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 2128803,
+"length": 53882
 },
 {
 "id": 2742,
@@ -9261,7 +11574,10 @@
 "audio_id": 1457,
 "license": "CC BY-NC 4.0",
 "audio": "clips/2742.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 2182685,
+"length": 37406
 },
 {
 "id": 495216,
@@ -9273,7 +11589,10 @@
 "audio_id": 788473,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/495216.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 2220091,
+"length": 83979
 },
 {
 "id": 884239,
@@ -9285,7 +11604,10 @@
 "audio_id": 610990,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/884239.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 2304070,
+"length": 21976
 },
 {
 "id": 1316971,
@@ -9297,7 +11619,10 @@
 "audio_id": 932294,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/1316971.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 2326046,
+"length": 92751
 },
 {
 "id": 7726598,
@@ -9309,7 +11634,10 @@
 "audio_id": 578327,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/7726598.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 2418797,
+"length": 26729
 },
 {
 "id": 9667916,
@@ -9321,7 +11649,10 @@
 "audio_id": 819826,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/9667916.mp3",
-"latam": "coche → carro / auto"
+"latam": "coche → carro / auto",
+"pack": "audio/transport.bin",
+"offset": 2445526,
+"length": 83994
 },
 {
 "id": 12403662,
@@ -9333,6 +11664,9 @@
 "audio_id": 1252460,
 "license": "CC BY-NC-ND 3.0",
 "audio": "clips/12403662.mp3",
-"latam": null
+"latam": null,
+"pack": "audio/transport.bin",
+"offset": 2529520,
+"length": 61565
 }
 ]

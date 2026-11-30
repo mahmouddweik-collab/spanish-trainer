@@ -57,3 +57,18 @@ def test_every_clip_is_audio():
         assert os.path.exists(p), p
         head = open(p, "rb").read(4)
         assert head[:3] == b"ID3" or head[0] == 0xFF, p
+
+def test_audio_packs():
+    b = json.load(open(BANK))
+    root = os.path.join(os.path.dirname(BANK), "..")
+    packs = {}
+    for x in b:
+        assert x["pack"].startswith("audio/") and x["pack"].endswith(".bin")
+        if x["pack"] not in packs:
+            packs[x["pack"]] = open(os.path.join(root, x["pack"]), "rb").read()
+        chunk = packs[x["pack"]][x["offset"]:x["offset"] + x["length"]]
+        assert len(chunk) == x["length"] > 1000
+        assert chunk[:3] == b"ID3" or chunk[0] == 0xFF
+        assert chunk == open(os.path.join(root, x["audio"]), "rb").read()
+    assert len(packs) <= 12
+    assert all(len(v) < 15 * 1024 * 1024 for v in packs.values())

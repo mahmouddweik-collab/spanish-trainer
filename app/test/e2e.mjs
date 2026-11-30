@@ -16,7 +16,7 @@ try {
   page.on('pageerror', e => errors.push(e.message));
   page.on('console', m => { if (m.type() === 'error' && !/Failed to load resource/.test(m.text())) errors.push(m.text()); });
   let clipReqs = 0, clipOk = 0, forced = null;
-  await page.route('**/clips/*.mp3', async (route) => {
+  await page.route('**/audio/*.bin', async (route) => {
     clipReqs++;
     if (forced === null) { forced = route.request().url(); return route.fulfill({ status: 404, body: '' }); }
     const r = await route.fetch(); if (r.status() === 200) clipOk++; return route.fulfill({ response: r });
@@ -52,7 +52,7 @@ try {
   await page.getByRole('button', { name: 'Home' }).click();
   await page.evaluate(async (u) => { const a = new Audio(u); try { await a.play(); } catch (e) { window.__err = e.message; } }, forced);
   const pv = await browser.newPage();
-  await pv.route('**/clips/*.mp3', r => r.fulfill({ status: 404, body: '' }));
+  await pv.route('**/audio/*.bin', r => r.fulfill({ status: 404, body: '' }));
   await pv.goto('http://localhost:8765/index.html');
   await pv.getByRole('button', { name: 'Find my level' }).click();
   await pv.getByRole('button', { name: 'Play audio' }).first().click();

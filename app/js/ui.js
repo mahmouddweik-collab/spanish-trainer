@@ -2,6 +2,8 @@
 import { newState, placementItems, placeFromResults, record, adjustLevel, nextItems, loadState, saveState, reviewSlots } from './engine.js';
 import { checkTyped, distractors } from './check.js';
 import { playClip, speak } from './voice.js';
+import { makeClipResolver } from './packs.js';
+const clipUrl = makeClipResolver((u) => fetch(u), (blob) => URL.createObjectURL(blob));
 
 const SCEN = {
   smalltalk: ['Small talk', 'Charla'], transport: ['Transport', 'Transporte'], hotel: ['Hotel', 'Hotel'],
@@ -84,7 +86,7 @@ function audioRow({ item, text, autoplay = false, onAudioFail = null }) {
   const row = h('div', { class: 'row' }, play, slow, h('span', { class: 'spacer' }), badge);
   const go = () => {
     const p = human
-      ? playClip(item.audio, { rate: A.slow ? 0.75 : 1 }).catch((e) => {
+      ? clipUrl(item).then(url => playClip(url, { rate: A.slow ? 0.75 : 1 })).catch((e) => {
           if (isSilentError(e)) throw e;
           human = false; // recording missing: use the computer voice from now on
           setBadge('badge tts', '🤖 Computer voice · recording unavailable');
