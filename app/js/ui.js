@@ -1,5 +1,5 @@
 // Pasaporte Español: UI, screens and exercise flow.
-import { newState, placementItems, placeFromResults, record, adjustLevel, nextItems, loadState, saveState } from './engine.js';
+import { newState, placementItems, placeFromResults, record, adjustLevel, nextItems, loadState, saveState, reviewSlots } from './engine.js';
 import { checkTyped, distractors } from './check.js';
 import { playClip, speak } from './voice.js';
 
@@ -67,22 +67,34 @@ async function speakEs(text) {
   const rate = A.slow ? 0.75 : 1;
   try { return await speak(text, { rate }); }
   catch (e) {
-    if (A.caps.tts) return A.caps.tts.speak(text, { language: 'es-MX', rate: Math.max(0.7, rate) });
+    if (A.caps.tts && !isSilentError(e)) return A.caps.tts.speak(text, { language: 'es-MX', rate: Math.max(0.7, rate) });
     throw e;
   }
 }
-function audioRow({ item, text, autoplay = false }) {
-  const human = item && item.speaker in SPEAKER;
+// Speech that the browser blocked or that we cancelled ourselves is not a missing voice.
+const isSilentError = (e) => !!e && (e.name === 'NotAllowedError' || ['not-allowed', 'interrupted', 'canceled'].includes(e.error));
+function audioRow({ item, text, autoplay = false, onAudioFail = null }) {
+  let human = !!item && item.speaker in SPEAKER;
+  const spoken = text || (item && item.es);
   const badge = h('span', { class: 'badge ' + (human ? item.speaker : 'tts'), text: human ? SPEAKER[item.speaker] : '🤖 Computer voice' });
+  let label = { cls: badge.className, text: badge.textContent };
+  const setBadge = (cls, t, keep = true) => { badge.className = cls; badge.textContent = t; if (keep) label = { cls, text: t }; };
   const play = h('button', { class: 'icon-btn', type: 'button', 'aria-label': 'Play audio' }, svg(ICON.play), 'Play');
   const slow = h('button', { class: 'icon-btn', type: 'button', 'aria-pressed': String(A.slow), title: 'Play at 0.75× speed' }, svg(ICON.slow), '0.75×');
   const row = h('div', { class: 'row' }, play, slow, h('span', { class: 'spacer' }), badge);
   const go = () => {
-    const p = human ? playClip(item.audio, { rate: A.slow ? 0.75 : 1 }) : speakEs(text);
-    p.catch((e) => {
-      if (e && (e.name === 'NotAllowedError')) return; // autoplay blocked: wait for a tap
-      badge.className = 'badge err';
-      badge.textContent = human ? 'Audio unavailable' : 'No Spanish voice here · read the text';
+    const p = human
+      ? playClip(item.audio, { rate: A.slow ? 0.75 : 1 }).catch((e) => {
+          if (isSilentError(e)) throw e;
+          human = false; // recording missing: use the computer voice from now on
+          setBadge('badge tts', '🤖 Computer voice · recording unavailable');
+          return speakEs(spoken);
+        })
+      : speakEs(spoken);
+    p.then(() => setBadge(label.cls, label.text)).catch((e) => {
+      if (isSilentError(e)) return; // autoplay blocked: wait for a tap
+      setBadge('badge err', item && item.speaker in SPEAKER ? 'Audio unavailable' : 'No Spanish voice here · read the text', false);
+      if (onAudioFail) { const f = onAudioFail; onAudioFail = null; f(); }
     });
   };
   play.addEventListener('click', go);
@@ -197,7 +209,7 @@ function home() {
       h('div', { class: 'row' }, h('p', { class: 'label', text: `Level ${s.level} of 6 · ${CEFR[s.level]}` }), h('span', { class: 'spacer' }), s.lastChange ? h('span', { class: 'badge ' + (s.lastChange > 0 ? 'chile' : 'tts'), text: s.lastChange > 0 ? 'Moved up' : 'Eased off' }) : null),
       levelBar(s.level),
       h('h2', { text: nextIsRoleplay ? 'Next: a session ending in a role-play conversation' : 'Next: a 12-ticket session' }),
-      h('p', { class: 'muted', text: `Mostly level ${s.level}, some level ${Math.min(6, s.level + 1)}${due ? `, plus ${due} review${due > 1 ? 's' : ''} due` : ''}${A.focus ? `, focused on ${SCEN[A.focus][0].toLowerCase()}` : ''}.` }),
+      h('p', { class: 'muted', text: `Mostly level ${s.level}, some level ${Math.min(6, s.level + 1)}${due ? `, plus ${Math.min(due, reviewSlots(10, due))} of your ${due} due review${due > 1 ? 's' : ''}` : ''}${A.focus ? `, focused on ${SCEN[A.focus][0].toLowerCase()}` : ''}.` }),
       h('div', { class: 'row' }, h('button', { class: 'btn', type: 'button', onclick: () => go('session') }, 'Start session')),
     ),
     h('div', { class: 'stats' },
@@ -255,7 +267,7 @@ function mcTicket(item, type, onResult, onNext, opts = {}) {
   return h('article', { class: 'ticket' },
     h('div', { class: 'main' },
       h('p', { class: 'label', text: (type === 'listen' ? 'Listen' : 'Read') + ' · ' + SCEN[item.scenario][0] + (item.review ? ' · review' : '') }),
-      type === 'listen' ? audioRow({ item, autoplay: true }) : null,
+      type === 'listen' ? audioRow({ item, autoplay: true, onAudioFail: () => { esLine.classList.remove('hidden-text'); esLine.removeAttribute('aria-hidden'); } }) : null,
       esLine),
     stub);
 }
@@ -290,12 +302,14 @@ function typedTicket(item, type, onResult, onNext) {
   input.addEventListener('keydown', (e) => { if (e.key === 'Enter') submit(); });
   stub.append(input, h('div', { class: 'row' }, check, mic, h('button', { class: 'btn ghost small', type: 'button', onclick: () => { input.value = ''; finish(false, h('div', { class: 'feedback bad' }, h('b', { text: 'Here it is.' }))); } }, 'Show me')));
   setTimeout(() => input.focus({ preventScroll: true }), 50);
-  return h('article', { class: 'ticket' },
+  const swapToRead = () => { if (!done && article.isConnected) article.replaceWith(mcTicket(item, 'read', onResult, onNext)); };
+  const article = h('article', { class: 'ticket' },
     h('div', { class: 'main' },
       h('p', { class: 'label', text: (type === 'say' ? 'Say it in Spanish' : 'Listen and type') + ' · ' + SCEN[item.scenario][0] + (item.review ? ' · review' : '') }),
-      type === 'say' ? h('p', { class: 'es', text: item.en }) : audioRow({ item, autoplay: true }),
+      type === 'say' ? h('p', { class: 'es', text: item.en }) : audioRow({ item, autoplay: true, onAudioFail: swapToRead }),
       type === 'say' ? h('p', { class: 'muted', text: 'Type or speak your answer, then hear a native speaker say it.' }) : null),
     stub);
+  return article;
 }
 // "Mine also works": replace the last recorded miss for this item with a hit.
 function undoLast(state, id) {
@@ -386,7 +400,7 @@ function roleplayScreen(dlg, onDone) {
       const c = options[i];
       if (!c.ok) { b.classList.add('wrong'); b.disabled = true; why.replaceChildren(h('div', { class: 'feedback bad' }, h('b', { text: 'Try another.' }), h('span', { text: c.why || '' }))); return; }
       log.append(h('div', { class: 'bubble me' }, h('span', { lang: 'es', text: c.es }), h('span', { class: 'en', text: c.en })));
-      speakEs(c.es).catch(() => {}).finally(() => { t++; stepTurn(); });
+      Promise.race([speakEs(c.es).catch(() => {}), new Promise(r => setTimeout(r, 6000))]).then(() => { t++; stepTurn(); });
     }));
     area.replaceChildren(audioRow({ text: turn.npc_es, autoplay: true }), h('p', { class: 'label', text: 'Your reply' }), h('div', { class: 'choices' }, buttons), why);
   };

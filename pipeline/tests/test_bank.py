@@ -37,3 +37,14 @@ def test_bank_constraints():
     assert all(1 <= x["level"] <= 6 for x in b)
     assert {x["scenario"] for x in b} == set(SCENARIOS)
     assert len({x["id"] for x in b}) == len(b)
+
+def test_vosotros_more_forms():
+    for s in ["Cerrad la puerta.", "Venid mañana.", "Dejasteis la ventana abierta.", "Comisteis mucho.",
+              "Hablabais muy alto.", "¿Teníais hambre?", "¿Hablaríais con él?", "Sois muy amables.",
+              "¿Vais a la playa?", "¿Dais un paseo?", "Estad tranquilos."]:
+        assert has_vosotros(s), s
+
+def test_vosotros_no_false_positives():
+    for s in ["Son las dieciséis.", "Tengo veintiséis años.", "Compré unos esquís.", "Vivo en la ciudad.",
+              "Es verdad.", "¿Usted tiene sed?", "David llegó.", "Fui a Asís.", "Tengo salud.", "Una red wifi."]:
+        assert not has_vosotros(s), s

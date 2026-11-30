@@ -82,3 +82,19 @@ test('loadState round trip', () => {
   const r = loadState(st);
   assert.equal(r.persistent, true); assert.equal(r.state.level, 4);
 });
+test('review share grows to 30% when many are due', () => {
+  let s = { ...newState(), level: 3, placed: true };
+  const l1 = bank.filter(x => x.level === 1).slice(0, 5);
+  for (const it of l1) s = record(s, it.id, false, 0);
+  s = { ...s, counter: 50 };
+  const items = nextItems(s, bank, 10, seeded(7));
+  assert.equal(items.length, 10);
+  assert.equal(items.filter(x => x.review).length, 3);
+  assert.equal(items.filter(x => x.level === 4).length, 2);
+  assert.equal(items.filter(x => x.level === 3 && !x.review).length, 5);
+});
+test('reviewSlots reports what a session will take', async () => {
+  const { reviewSlots } = await import('../js/engine.js');
+  assert.equal(reviewSlots(10, 0), 1);
+  assert.equal(reviewSlots(10, 7), 3);
+});

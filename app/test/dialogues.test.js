@@ -33,3 +33,7 @@ test('shape and Latin American forms', () => {
     }
   }
 });
+test('hasVosotros extended forms', () => {
+  for (const s of ['Cerrad la puerta.', 'Dejasteis la ventana.', '¿Teníais hambre?', 'Sois amables.', '¿Vais a la playa?']) assert.ok(hasVosotros(s), s);
+  for (const s of ['Son las dieciséis.', 'Tengo veintiséis años.', 'Vivo en la ciudad.', '¿Usted tiene sed?', 'Es verdad.']) assert.ok(!hasVosotros(s), s);
+});

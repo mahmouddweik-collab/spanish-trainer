@@ -64,9 +64,16 @@ export function adjustLevel(state) {
   return { ...state, level, window: [], lastChange: level - state.level };
 }
 
+// Review slots: the base 10%, growing up to 30% (taken from the current-level share) when a backlog is due.
+export function reviewSlots(n, dueCount) {
+  const base = n - Math.round(n * 0.7) - Math.round(n * 0.2);
+  return Math.max(base, Math.min(dueCount, Math.round(n * 0.3)));
+}
+
 export function nextItems(state, bank, n = 10, rand = Math.random, scenario = null) {
   const L = state.level;
-  const nCur = Math.round(n * 0.7), nUp = Math.round(n * 0.2), nRev = n - nCur - nUp;
+  const dueCount = Object.values(state.srs).filter(v => v.due <= state.counter).length;
+  const nUp = Math.round(n * 0.2), nRev = reviewSlots(n, dueCount), nCur = n - nUp - nRev;
   const recent = new Set(state.history.slice(-RECENT).map(h => h.id));
   const used = new Set();
   const byId = new Map(bank.map(x => [x.id, x]));

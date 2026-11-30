@@ -1,13 +1,21 @@
 """Latin American filter: detect vosotros forms and flag Spain-only words."""
 import re
 
-_VOS_WORDS = re.compile(r"\b(vosotr[oa]s|vuestr[oa]s?|os)\b", re.I)
+_VOS_WORDS = re.compile(r"\b(vosotr[oa]s|vuestr[oa]s?|os|sois|vais|dais|veis|id|estad)\b", re.I)
+_VOS_TENSES = re.compile(r"\b\w+(asteis|isteis|abais|[ií]ais)\b", re.I)
+_IMPERATIVE = re.compile(r"(?:^|[¡¿.!?;:]\s*)([A-ZÁÉÍÓÚÑ][a-záéíóúñ]*[aei]d)\b")
+_NOT_IMPERATIVE = {"usted", "sed", "red", "pared", "madrid", "david", "huésped", "césped", "bid", "ted", "ed", "sid"}
 _VOS_VERB = re.compile(r"\b\w+(áis|éis|ís)\b", re.I)
-_NOT_VERBS = {"país", "anís", "parís", "maíz", "jerséis", "lis", "tenís", "frenesís"}
+_NOT_VERBS = {"país", "anís", "parís", "maíz", "jerséis", "lis", "tenís", "frenesís", "dieciséis", "veintiséis",
+              "esquís", "jabalís", "maniquís", "rubís", "bisturís", "asís", "colibrís", "maravedís", "pirulís"}
 
 def has_vosotros(es: str) -> bool:
-    if _VOS_WORDS.search(es):
+    if _VOS_WORDS.search(es) or _VOS_TENSES.search(es):
         return True
+    for m in _IMPERATIVE.finditer(es):
+        w = m.group(1).lower()
+        if w not in _NOT_IMPERATIVE and not w.endswith(("dad", "tad", "tud")):
+            return True
     for m in _VOS_VERB.finditer(es):
         if m.group(0).lower() not in _NOT_VERBS:
             return True
