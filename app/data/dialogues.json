@@ -1,0 +1,305 @@
+[
+{"id":"smalltalk-1","scenario":"smalltalk","level":2,"title":"En el hostal","title_en":"At the hostel","setting_en":"You meet another traveler in the hostel kitchen in Bogotá.",
+"turns":[
+{"npc_es":"¡Hola! ¿Tú también te quedas aquí?","npc_en":"Hi! Are you staying here too?","choices":[
+{"es":"Sí, llegué ayer. ¿Y tú?","en":"Yes, I arrived yesterday. And you?","ok":true},
+{"es":"Sí, me quedo a la izquierda.","en":"Yes, I stay on the left.","ok":false,"why":"«Quedarse» here means staying at the hostel, not a direction."},
+{"es":"No, gracias, ya comí.","en":"No thanks, I already ate.","ok":false,"why":"That answers an offer of food, not the question."}]},
+{"npc_es":"Yo llegué hace una semana. ¿De dónde eres?","npc_en":"I got here a week ago. Where are you from?","choices":[
+{"es":"Soy de Estados Unidos, pero vivo en Canadá.","en":"I'm from the US, but I live in Canada.","ok":true},
+{"es":"Estoy de vacaciones.","en":"I'm on vacation.","ok":false,"why":"They asked where you're from, not why you're here."},
+{"es":"Es de las ocho.","en":"It's from eight o'clock.","ok":false,"why":"«¿De dónde eres?» asks about your origin."}]},
+{"npc_es":"¡Qué chévere! ¿Y cuánto tiempo vas a estar en Colombia?","npc_en":"How cool! And how long are you going to be in Colombia?","choices":[
+{"es":"Unas dos semanas. Después voy a Ecuador.","en":"About two weeks. Then I'm going to Ecuador.","ok":true},
+{"es":"Tengo treinta años.","en":"I'm thirty years old.","ok":false,"why":"«Cuánto tiempo» is about how long you'll stay, not your age."},
+{"es":"Hace mucho calor.","en":"It's very hot.","ok":false,"why":"That talks about the weather, not your plans."}]},
+{"npc_es":"Esta noche vamos a salir a bailar salsa. ¿Te animas?","npc_en":"Tonight we're going out salsa dancing. Are you up for it?","choices":[
+{"es":"¡Claro que sí! Pero no sé bailar muy bien.","en":"Of course! But I don't dance very well.","ok":true},
+{"es":"Sí, me animo de Canadá.","en":"Yes, I'm up for it from Canada.","ok":false,"why":"That mixes two answers and doesn't make sense."},
+{"es":"No, el baño está ocupado.","en":"No, the bathroom is occupied.","ok":false,"why":"Unrelated to the invitation."}]}]},
+
+{"id":"smalltalk-2","scenario":"smalltalk","level":5,"title":"Conversación en el bus","title_en":"Chatting on the bus","setting_en":"A long-distance bus in Mexico. The person next to you starts a conversation.",
+"turns":[
+{"npc_es":"Disculpe, ¿es la primera vez que viene a México?","npc_en":"Excuse me, is this the first time you've come to Mexico?","choices":[
+{"es":"No, ya había venido hace unos años, pero solo conocí la capital.","en":"No, I had come a few years ago, but I only saw the capital.","ok":true},
+{"es":"Sí, es la primera vez que vengo mañana.","en":"Yes, it's the first time I come tomorrow.","ok":false,"why":"Mixing «first time» with «tomorrow» doesn't work. You're already here."},
+{"es":"No, prefiero el asiento de la ventana.","en":"No, I prefer the window seat.","ok":false,"why":"That's about seats, not the question."}]},
+{"npc_es":"¿Y qué le ha parecido la comida hasta ahora?","npc_en":"And what have you thought of the food so far?","choices":[
+{"es":"Me ha encantado, aunque algunos platillos me han parecido bastante picantes.","en":"I've loved it, although some dishes have seemed quite spicy to me.","ok":true},
+{"es":"Me parece que son las tres.","en":"I think it's three o'clock.","ok":false,"why":"«¿Qué le ha parecido?» asks your opinion of the food."},
+{"es":"Todavía no he parecido.","en":"I haven't seemed yet.","ok":false,"why":"«Parecer» needs an indirect object: «me ha parecido…»."}]},
+{"npc_es":"Si tuviera más tiempo, le recomendaría ir a Oaxaca. Es precioso.","npc_en":"If you had more time, I'd recommend going to Oaxaca. It's beautiful.","choices":[
+{"es":"Ojalá pudiera, pero tengo que regresar a trabajar el lunes.","en":"I wish I could, but I have to go back to work on Monday.","ok":true},
+{"es":"Sí, tengo más tiempo que usted.","en":"Yes, I have more time than you.","ok":false,"why":"That answers literally and sounds rude. They're giving a suggestion."},
+{"es":"Oaxaca es mi nombre.","en":"Oaxaca is my name.","ok":false,"why":"Oaxaca is a state and city in Mexico."}]},
+{"npc_es":"Bueno, para la próxima. ¿A qué se dedica, si no es indiscreción?","npc_en":"Well, next time then. What do you do for a living, if you don't mind me asking?","choices":[
+{"es":"Trabajo en salud; soy médico, aunque ahora estoy de vacaciones.","en":"I work in health; I'm a doctor, though I'm on vacation now.","ok":true},
+{"es":"Me dedico al bus.","en":"I dedicate myself to the bus.","ok":false,"why":"«¿A qué se dedica?» asks about your job."},
+{"es":"No, no es indiscreción.","en":"No, it's not indiscreet.","ok":false,"why":"Polite, but it doesn't answer the question."}]}]},
+
+{"id":"transport-1","scenario":"transport","level":2,"title":"Comprar un boleto","title_en":"Buying a ticket","setting_en":"At the bus terminal in Lima, buying a ticket to Arequipa.",
+"turns":[
+{"npc_es":"Buenas tardes. ¿A dónde viaja?","npc_en":"Good afternoon. Where are you traveling to?","choices":[
+{"es":"A Arequipa, por favor. Un boleto de ida.","en":"To Arequipa, please. A one-way ticket.","ok":true},
+{"es":"Viajo en bus.","en":"I travel by bus.","ok":false,"why":"They asked where to, not how."},
+{"es":"Buenas noches, adiós.","en":"Good evening, goodbye.","ok":false,"why":"That ends the conversation before it starts."}]},
+{"npc_es":"Hay un bus a las ocho de la noche y otro a las diez. ¿Cuál prefiere?","npc_en":"There's a bus at eight p.m. and another at ten. Which do you prefer?","choices":[
+{"es":"El de las ocho, por favor.","en":"The eight o'clock one, please.","ok":true},
+{"es":"Prefiero el pollo.","en":"I prefer the chicken.","ok":false,"why":"This isn't a menu. Pick a time."},
+{"es":"Tengo ocho maletas.","en":"I have eight suitcases.","ok":false,"why":"They're asking about the departure time."}]},
+{"npc_es":"Son ciento veinte soles. ¿Paga con tarjeta o en efectivo?","npc_en":"It's one hundred twenty soles. Are you paying by card or cash?","choices":[
+{"es":"Con tarjeta, por favor.","en":"By card, please.","ok":true},
+{"es":"Sí, gracias.","en":"Yes, thanks.","ok":false,"why":"It's an either/or question. Choose one."},
+{"es":"Pago el lunes.","en":"I'll pay on Monday.","ok":false,"why":"You need to pay now to get the ticket."}]},
+{"npc_es":"Listo. El bus sale de la plataforma cuatro.","npc_en":"Done. The bus leaves from platform four.","choices":[
+{"es":"Perfecto. ¿A qué hora llega a Arequipa?","en":"Perfect. What time does it arrive in Arequipa?","ok":true},
+{"es":"¿Dónde está la plataforma de Lima?","en":"Where is Lima's platform?","ok":false,"why":"You're already in Lima. Ask about arrival or the platform."},
+{"es":"Me llamo cuatro.","en":"My name is four.","ok":false,"why":"Four is the platform number."}]}]},
+
+{"id":"transport-2","scenario":"transport","level":5,"title":"Vuelo cancelado","title_en":"Cancelled flight","setting_en":"Your flight from Buenos Aires was cancelled. You're at the airline counter.",
+"turns":[
+{"npc_es":"Lamentablemente el vuelo fue cancelado por el mal tiempo. ¿En qué lo puedo ayudar?","npc_en":"Unfortunately the flight was cancelled due to bad weather. How can I help you?","choices":[
+{"es":"Necesito llegar a Santiago hoy. ¿Habría algún otro vuelo disponible?","en":"I need to get to Santiago today. Would there be any other flight available?","ok":true},
+{"es":"Qué bueno que lo cancelaron.","en":"How good that they cancelled it.","ok":false,"why":"Sounds sarcastic, and it doesn't ask for help."},
+{"es":"Quiero un vuelo ayer.","en":"I want a flight yesterday.","ok":false,"why":"You can't book a flight in the past."}]},
+{"npc_es":"El próximo sale mañana a las seis de la mañana. Le podemos dar un hotel esta noche.","npc_en":"The next one leaves tomorrow at six a.m. We can give you a hotel tonight.","choices":[
+{"es":"Está bien, pero ¿la aerolínea también cubre el transporte al hotel?","en":"Okay, but does the airline also cover transport to the hotel?","ok":true},
+{"es":"No, gracias, prefiero dormir en el avión cancelado.","en":"No thanks, I prefer to sleep on the cancelled plane.","ok":false,"why":"Not a realistic option."},
+{"es":"¿A qué hora sale el hotel?","en":"What time does the hotel leave?","ok":false,"why":"Hotels don't depart. Ask about the flight or the transfer."}]},
+{"npc_es":"Sí, hay una camioneta que sale cada hora desde la puerta tres.","npc_en":"Yes, there's a van that leaves every hour from door three.","choices":[
+{"es":"Perfecto. ¿Y mi maleta? Ya la había despachado.","en":"Perfect. And my suitcase? I had already checked it.","ok":true},
+{"es":"¿Cada hora de qué día?","en":"Every hour of which day?","ok":false,"why":"«Cada hora» is clear: one every hour."},
+{"es":"Quiero la puerta cuatro.","en":"I want door four.","ok":false,"why":"The van leaves from door three. You can't choose."}]},
+{"npc_es":"Su maleta va directamente al vuelo de mañana; no se preocupe.","npc_en":"Your suitcase goes directly onto tomorrow's flight; don't worry.","choices":[
+{"es":"Entonces necesitaría sacar mi cargador, que lo dejé adentro. ¿Es posible?","en":"Then I'd need to get my charger out; I left it inside. Is that possible?","ok":true},
+{"es":"Bueno, me preocupo mañana.","en":"Well, I'll worry tomorrow.","ok":false,"why":"Odd reply. Better to raise a real need."},
+{"es":"¿Mi maleta tiene boleto?","en":"Does my suitcase have a ticket?","ok":false,"why":"Bags travel on your ticket. No separate one needed."}]}]},
+
+{"id":"hotel-1","scenario":"hotel","level":2,"title":"Registro en el hotel","title_en":"Hotel check-in","setting_en":"Checking in at a small hotel in Cusco.",
+"turns":[
+{"npc_es":"Bienvenido. ¿Tiene una reservación?","npc_en":"Welcome. Do you have a reservation?","choices":[
+{"es":"Sí, a nombre de Smith, por tres noches.","en":"Yes, under the name Smith, for three nights.","ok":true},
+{"es":"Sí, tengo hambre.","en":"Yes, I'm hungry.","ok":false,"why":"They asked about a reservation."},
+{"es":"No, gracias, no fumo.","en":"No thanks, I don't smoke.","ok":false,"why":"Unrelated to the question."}]},
+{"npc_es":"Perfecto. Su habitación es la doscientos cinco, en el segundo piso.","npc_en":"Perfect. Your room is two hundred five, on the second floor.","choices":[
+{"es":"Gracias. ¿A qué hora es el desayuno?","en":"Thanks. What time is breakfast?","ok":true},
+{"es":"¿Dónde está el segundo piso de Cusco?","en":"Where is Cusco's second floor?","ok":false,"why":"The floor is in the hotel, not the city."},
+{"es":"Quiero la doscientos cinco, por favor.","en":"I want two hundred five, please.","ok":false,"why":"They already gave you that room."}]},
+{"npc_es":"El desayuno es de siete a diez. ¿Necesita algo más?","npc_en":"Breakfast is from seven to ten. Do you need anything else?","choices":[
+{"es":"Sí, ¿cuál es la contraseña del wifi?","en":"Yes, what's the wifi password?","ok":true},
+{"es":"Sí, necesito el desayuno a las once.","en":"Yes, I need breakfast at eleven.","ok":false,"why":"Breakfast ends at ten. Ask for something they can give you."},
+{"es":"No, tengo algo más.","en":"No, I have something else.","ok":false,"why":"Contradictory. Answer «sí» or «no» clearly."}]},
+{"npc_es":"Es «machupicchu» todo junto, en minúsculas.","npc_en":"It's 'machupicchu', all together, in lowercase.","choices":[
+{"es":"Muchas gracias. ¡Hasta luego!","en":"Thank you very much. See you later!","ok":true},
+{"es":"¿Machu Picchu está en minúsculas?","en":"Is Machu Picchu in lowercase?","ok":false,"why":"That's the password, not a question about the ruins."},
+{"es":"De nada.","en":"You're welcome.","ok":false,"why":"They helped you, so you say «gracias»."}]}]},
+
+{"id":"hotel-2","scenario":"hotel","level":5,"title":"Un problema con la habitación","title_en":"A problem with the room","setting_en":"You call the front desk because something is wrong in your room.",
+"turns":[
+{"npc_es":"Recepción, buenas noches. ¿En qué le puedo servir?","npc_en":"Front desk, good evening. How may I help you?","choices":[
+{"es":"Hola, le hablo de la habitación 312. El aire acondicionado no funciona.","en":"Hi, I'm calling from room 312. The air conditioning isn't working.","ok":true},
+{"es":"Quiero servir la cena.","en":"I want to serve dinner.","ok":false,"why":"«¿En qué le puedo servir?» means 'how can I help you?'."},
+{"es":"Buenos días, adiós.","en":"Good morning, goodbye.","ok":false,"why":"You haven't explained the problem."}]},
+{"npc_es":"Disculpe las molestias. ¿Ya intentó usar el control remoto?","npc_en":"Sorry for the inconvenience. Have you already tried using the remote control?","choices":[
+{"es":"Sí, ya lo intenté varias veces y no prende.","en":"Yes, I've already tried several times and it won't turn on.","ok":true},
+{"es":"No, no veo la tele.","en":"No, I don't watch TV.","ok":false,"why":"The remote here is for the air conditioner."},
+{"es":"Sí, intentaré ayer.","en":"Yes, I will try yesterday.","ok":false,"why":"Future tense with «ayer» doesn't work."}]},
+{"npc_es":"Le puedo mandar a alguien de mantenimiento, pero tardaría como una hora.","npc_en":"I can send someone from maintenance, but it would take about an hour.","choices":[
+{"es":"Es bastante tarde. ¿No sería posible cambiarme de habitación?","en":"It's quite late. Wouldn't it be possible to change rooms?","ok":true},
+{"es":"Perfecto, espero dos horas.","en":"Perfect, I'll wait two hours.","ok":false,"why":"They said one hour. Don't offer to wait longer."},
+{"es":"¿Mantenimiento es su nombre?","en":"Is Maintenance your name?","ok":false,"why":"«Mantenimiento» is the maintenance department."}]},
+{"npc_es":"Claro, tenemos una libre en el cuarto piso. Le subo la llave enseguida.","npc_en":"Sure, we have a free one on the fourth floor. I'll bring the key up right away.","choices":[
+{"es":"Se lo agradezco mucho. Voy empacando mis cosas.","en":"I really appreciate it. I'll start packing my things.","ok":true},
+{"es":"No, prefiero el aire que no funciona.","en":"No, I prefer the air that doesn't work.","ok":false,"why":"That's the opposite of what you asked for."},
+{"es":"¿Cuánto cuesta la llave?","en":"How much does the key cost?","ok":false,"why":"The key comes with the room."}]}]},
+
+{"id":"restaurant-1","scenario":"restaurant","level":2,"title":"Pedir en una fonda","title_en":"Ordering at a diner","setting_en":"A small family restaurant in Mexico City at lunchtime.",
+"turns":[
+{"npc_es":"Buenas tardes, ¿mesa para cuántos?","npc_en":"Good afternoon, table for how many?","choices":[
+{"es":"Para dos, por favor.","en":"For two, please.","ok":true},
+{"es":"A las dos, por favor.","en":"At two, please.","ok":false,"why":"«¿Para cuántos?» asks how many people, not what time."},
+{"es":"Dos cuentas, por favor.","en":"Two checks, please.","ok":false,"why":"You ask for the check at the end, not at the door."}]},
+{"npc_es":"Aquí está el menú. ¿Qué les traigo de tomar?","npc_en":"Here's the menu. What can I bring you to drink?","choices":[
+{"es":"Un agua de jamaica y un jugo de naranja, por favor.","en":"A hibiscus water and an orange juice, please.","ok":true},
+{"es":"Tomo el bus.","en":"I take the bus.","ok":false,"why":"«De tomar» here means 'to drink'."},
+{"es":"Traigo mi menú.","en":"I bring my menu.","ok":false,"why":"They're offering to bring you drinks."}]},
+{"npc_es":"¿Y para comer? Hoy tenemos sopa de tortilla y enchiladas verdes.","npc_en":"And to eat? Today we have tortilla soup and green enchiladas.","choices":[
+{"es":"Yo quiero las enchiladas, pero sin cebolla, por favor.","en":"I'd like the enchiladas, but without onion, please.","ok":true},
+{"es":"Tengo sopa.","en":"I have soup.","ok":false,"why":"Order with «quiero» or «me trae»."},
+{"es":"No como hoy ni mañana.","en":"I don't eat today or tomorrow.","ok":false,"why":"You came to eat!"}]},
+{"npc_es":"¿Algo más? ¿Les traigo la cuenta?","npc_en":"Anything else? Shall I bring the check?","choices":[
+{"es":"Sí, la cuenta, por favor. ¿Aceptan tarjeta?","en":"Yes, the check, please. Do you take cards?","ok":true},
+{"es":"Sí, cuento hasta diez.","en":"Yes, I count to ten.","ok":false,"why":"«La cuenta» is the check."},
+{"es":"No, la cuenta es para mi carro.","en":"No, the check is for my car.","ok":false,"why":"Doesn't make sense here."}]}]},
+
+{"id":"restaurant-2","scenario":"restaurant","level":5,"title":"Una alergia en el restaurante","title_en":"An allergy at the restaurant","setting_en":"A nice restaurant in Santiago. You have a nut allergy.",
+"turns":[
+{"npc_es":"¿Ya saben qué van a pedir?","npc_en":"Do you already know what you're going to order?","choices":[
+{"es":"Casi. Antes quería preguntarle si el pescado lleva algún tipo de nuez.","en":"Almost. First I wanted to ask you whether the fish has any kind of nut in it.","ok":true},
+{"es":"Sí, ya sabemos pedir.","en":"Yes, we already know how to order.","ok":false,"why":"They're asking what you'll order, not whether you know how."},
+{"es":"Pediría si tuviera.","en":"I'd order if I had.","ok":false,"why":"An incomplete sentence."}]},
+{"npc_es":"La salsa tiene almendras, pero se la podemos servir aparte o sin salsa.","npc_en":"The sauce has almonds, but we can serve it on the side or without sauce.","choices":[
+{"es":"Prefiero que me lo traigan sin salsa, porque soy alérgico a los frutos secos.","en":"I'd rather you bring it without sauce, because I'm allergic to nuts.","ok":true},
+{"es":"Entonces tráigame más almendras.","en":"Then bring me more almonds.","ok":false,"why":"Dangerous with a nut allergy!"},
+{"es":"Aparte de eso, soy de aquí.","en":"Apart from that, I'm from here.","ok":false,"why":"«Aparte» here means 'on the side'."}]},
+{"npc_es":"Entendido. Le voy a avisar al chef para que tenga cuidado en la cocina.","npc_en":"Understood. I'll let the chef know so they're careful in the kitchen.","choices":[
+{"es":"Muchas gracias, se lo agradecería muchísimo.","en":"Thank you so much, I'd really appreciate it.","ok":true},
+{"es":"No hace falta que el chef cocine.","en":"There's no need for the chef to cook.","ok":false,"why":"You do want your food cooked."},
+{"es":"Avíseme cuando el chef sea alérgico.","en":"Let me know when the chef is allergic.","ok":false,"why":"You're the one with the allergy."}]},
+{"npc_es":"¿Y para tomar? Tenemos un vino blanco chileno que va muy bien con el pescado.","npc_en":"And to drink? We have a Chilean white wine that goes very well with the fish.","choices":[
+{"es":"Suena rico. Tráiganos una copa para cada uno, por favor.","en":"Sounds delicious. Bring us a glass each, please.","ok":true},
+{"es":"Sí, el pescado toma vino.","en":"Yes, the fish drinks wine.","ok":false,"why":"The wine is for you, with the fish."},
+{"es":"Prefiero que el vino vaya a Chile.","en":"I prefer that the wine go to Chile.","ok":false,"why":"Misreads «va muy bien con» ('goes well with')."}]}]},
+
+{"id":"directions-1","scenario":"directions","level":2,"title":"¿Dónde está el museo?","title_en":"Where is the museum?","setting_en":"You're lost in downtown Quito and ask someone for directions.",
+"turns":[
+{"npc_es":"¿Le puedo ayudar? Parece perdido.","npc_en":"Can I help you? You look lost.","choices":[
+{"es":"Sí, por favor. ¿Dónde está el museo de la ciudad?","en":"Yes, please. Where is the city museum?","ok":true},
+{"es":"No, estoy perdido de comer.","en":"No, I'm lost of eating.","ok":false,"why":"Doesn't make sense. Ask your question."},
+{"es":"Sí, me llamo Perdido.","en":"Yes, my name is Lost.","ok":false,"why":"«Perdido» means 'lost'."}]},
+{"npc_es":"Siga derecho dos cuadras y luego doble a la izquierda.","npc_en":"Go straight two blocks and then turn left.","choices":[
+{"es":"Dos cuadras derecho y a la izquierda. ¿Está lejos?","en":"Two blocks straight and to the left. Is it far?","ok":true},
+{"es":"¿Derecho es a la derecha?","en":"Is 'straight' to the right?","ok":false,"why":"«Derecho» means straight ahead; «a la derecha» means to the right."},
+{"es":"Doblo la ropa.","en":"I fold the clothes.","ok":false,"why":"«Doblar» here means 'to turn'."}]},
+{"npc_es":"No, son como cinco minutos caminando.","npc_en":"No, it's about five minutes walking.","choices":[
+{"es":"¡Qué bien! ¿Y sabe si está abierto hoy?","en":"Great! And do you know if it's open today?","ok":true},
+{"es":"Prefiero diez minutos.","en":"I prefer ten minutes.","ok":false,"why":"You can't choose the distance."},
+{"es":"¿Cinco minutos en carro?","en":"Five minutes by car?","ok":false,"why":"They said «caminando», on foot."}]},
+{"npc_es":"Creo que sí, cierra a las cinco.","npc_en":"I think so, it closes at five.","choices":[
+{"es":"Muchísimas gracias, muy amable.","en":"Thank you so much, very kind.","ok":true},
+{"es":"Entonces abro a las cinco.","en":"Then I'll open at five.","ok":false,"why":"The museum closes at five."},
+{"es":"No creo.","en":"I don't think so.","ok":false,"why":"Thank them for the help instead."}]}]},
+
+{"id":"directions-2","scenario":"directions","level":5,"title":"Llegar a la playa","title_en":"Getting to the beach","setting_en":"You ask a local in Cartagena the best way to get to a quieter beach.",
+"turns":[
+{"npc_es":"¿Buscaba algo en particular?","npc_en":"Were you looking for something in particular?","choices":[
+{"es":"Sí, me dijeron que había una playa más tranquila por aquí cerca, pero no la encuentro.","en":"Yes, they told me there was a quieter beach near here, but I can't find it.","ok":true},
+{"es":"Sí, busco en particular.","en":"Yes, I search in particular.","ok":false,"why":"Say what you're looking for."},
+{"es":"No buscaba, buscaré.","en":"I wasn't looking, I will look.","ok":false,"why":"A confusing reply."}]},
+{"npc_es":"Ah, usted se refiere a la que queda pasando el puerto. Caminando es lejos.","npc_en":"Ah, you mean the one past the port. It's far on foot.","choices":[
+{"es":"¿Y cuál sería la mejor manera de llegar? ¿Me conviene tomar un taxi?","en":"And what would be the best way to get there? Should I take a taxi?","ok":true},
+{"es":"Entonces me refiero al puerto.","en":"Then I mean the port.","ok":false,"why":"You want the beach, not the port."},
+{"es":"Lejos está bien, camino tres días.","en":"Far is fine, I'll walk three days.","ok":false,"why":"Not realistic."}]},
+{"npc_es":"Un taxi le sale como en quince mil pesos. También hay lanchas, pero salen temprano.","npc_en":"A taxi will cost you about fifteen thousand pesos. There are also boats, but they leave early.","choices":[
+{"es":"Ya es mediodía, así que tomaré un taxi. ¿Le pido que me espere?","en":"It's already noon, so I'll take a taxi. Should I ask them to wait for me?","ok":true},
+{"es":"Quince mil lanchas es mucho.","en":"Fifteen thousand boats is a lot.","ok":false,"why":"The price is fifteen thousand pesos."},
+{"es":"Salgo temprano ayer.","en":"I leave early yesterday.","ok":false,"why":"A mistake in tense."}]},
+{"npc_es":"Mejor que no; allá hay taxis para volver. Lleve efectivo, por si acaso.","npc_en":"Better not; there are taxis there to come back. Bring cash, just in case.","choices":[
+{"es":"Buen consejo. Si no fuera por usted, no la habría encontrado nunca.","en":"Good advice. If it weren't for you, I would never have found it.","ok":true},
+{"es":"Por si acaso, no llevo nada.","en":"Just in case, I won't bring anything.","ok":false,"why":"The opposite of the advice."},
+{"es":"¿Los taxis aceptan conchas?","en":"Do taxis accept seashells?","ok":false,"why":"A joke answer. Cash means «efectivo»."}]}]},
+
+{"id":"shopping-1","scenario":"shopping","level":2,"title":"En el mercado","title_en":"At the market","setting_en":"Buying fruit and a souvenir at a market in La Paz.",
+"turns":[
+{"npc_es":"¡Pase, pase! ¿Qué le doy?","npc_en":"Come in, come in! What can I give you?","choices":[
+{"es":"Un kilo de mangos, por favor. ¿Cuánto cuestan?","en":"A kilo of mangoes, please. How much are they?","ok":true},
+{"es":"Paso, gracias, ya pasé.","en":"I pass, thanks, I already passed.","ok":false,"why":"«¡Pase!» is a welcome, an invitation to come and look."},
+{"es":"Le doy un kilo.","en":"I give you a kilo.","ok":false,"why":"You're buying, not giving."}]},
+{"npc_es":"Diez bolivianos el kilo. Están bien dulces.","npc_en":"Ten bolivianos per kilo. They're very sweet.","choices":[
+{"es":"Perfecto, me los llevo. ¿Y esa bolsa tejida cuánto cuesta?","en":"Perfect, I'll take them. And how much is that woven bag?","ok":true},
+{"es":"No, prefiero mangos salados.","en":"No, I prefer salty mangoes.","ok":false,"why":"An odd answer."},
+{"es":"Tengo diez años.","en":"I'm ten years old.","ok":false,"why":"Ten here is the price."}]},
+{"npc_es":"Esa está a ochenta.","npc_en":"That one is eighty.","choices":[
+{"es":"Es un poco cara. ¿Me la deja en sesenta?","en":"It's a bit expensive. Will you let me have it for sixty?","ok":true},
+{"es":"¡Qué barata! Le doy cien.","en":"How cheap! I'll give you a hundred.","ok":false,"why":"At a market you bargain down, not up."},
+{"es":"¿Está a ochenta kilómetros?","en":"Is it eighty kilometers away?","ok":false,"why":"«Está a ochenta» here is the price."}]},
+{"npc_es":"Setenta y es suya.","npc_en":"Seventy and it's yours.","choices":[
+{"es":"Trato hecho. Aquí tiene.","en":"Deal. Here you go.","ok":true},
+{"es":"Setenta es mi número.","en":"Seventy is my number.","ok":false,"why":"Accept or keep bargaining."},
+{"es":"No es mía, es suya.","en":"It's not mine, it's yours.","ok":false,"why":"«Es suya» means it'll be yours once you pay."}]}]},
+
+{"id":"shopping-2","scenario":"shopping","level":5,"title":"Devolver una compra","title_en":"Returning a purchase","setting_en":"You bought a jacket in Buenos Aires yesterday and it's the wrong size.",
+"turns":[
+{"npc_es":"Hola, ¿en qué te puedo ayudar?","npc_en":"Hi, how can I help you?","choices":[
+{"es":"Ayer compré esta campera, pero me queda chica. ¿Podría cambiarla por una talla más grande?","en":"Yesterday I bought this jacket, but it's small on me. Could I exchange it for a bigger size?","ok":true},
+{"es":"Ayer me queda chica.","en":"Yesterday it fits small.","ok":false,"why":"Mixes tenses and leaves out what you want."},
+{"es":"Quiero ayudarte.","en":"I want to help you.","ok":false,"why":"You're the customer."}]},
+{"npc_es":"¿Tenés el ticket de compra?","npc_en":"Do you have the receipt? (Argentine «vos»)","choices":[
+{"es":"Sí, acá lo tengo. La pagué con tarjeta.","en":"Yes, I have it here. I paid by card.","ok":true},
+{"es":"No, no tengo boleto de tren.","en":"No, I don't have a train ticket.","ok":false,"why":"«Ticket de compra» is a receipt."},
+{"es":"¿Tenés vos?","en":"Do you have it?","ok":false,"why":"They asked you for the receipt."}]},
+{"npc_es":"Uy, en ese color ya no nos queda en talla grande. Solo en negro.","npc_en":"Oh, in that color we don't have the large size anymore. Only in black.","choices":[
+{"es":"Bueno, si no hay en este color, preferiría que me devolvieran el dinero.","en":"Well, if there isn't one in this color, I'd prefer you refund the money.","ok":true},
+{"es":"Entonces la quiero más chica.","en":"Then I want it smaller.","ok":false,"why":"It was already too small."},
+{"es":"¿El negro es un color?","en":"Is black a color?","ok":false,"why":"Make a decision instead."}]},
+{"npc_es":"No hay problema. Te hacemos la devolución a la tarjeta; tarda unos días.","npc_en":"No problem. We'll refund it to your card; it takes a few days.","choices":[
+{"es":"Perfecto. ¿Me podrías dar un comprobante de la devolución?","en":"Perfect. Could you give me a receipt for the refund?","ok":true},
+{"es":"Prefiero esperar unos años.","en":"I'd rather wait a few years.","ok":false,"why":"No need to wait that long."},
+{"es":"No, devolvé la tarjeta.","en":"No, return the card.","ok":false,"why":"The refund goes onto your card. The card stays with you."}]}]},
+
+{"id":"health-1","scenario":"health","level":2,"title":"En la farmacia","title_en":"At the pharmacy","setting_en":"You have a cold and go into a pharmacy in Guatemala City.",
+"turns":[
+{"npc_es":"Buenos días, ¿qué necesita?","npc_en":"Good morning, what do you need?","choices":[
+{"es":"Tengo gripe y me duele la garganta.","en":"I have the flu and my throat hurts.","ok":true},
+{"es":"Necesito un taxi a la garganta.","en":"I need a taxi to the throat.","ok":false,"why":"Describe your symptoms."},
+{"es":"Me duele la farmacia.","en":"The pharmacy hurts me.","ok":false,"why":"Name the body part that hurts."}]},
+{"npc_es":"¿Tiene fiebre?","npc_en":"Do you have a fever?","choices":[
+{"es":"Un poco, desde anoche.","en":"A little, since last night.","ok":true},
+{"es":"Sí, tengo fiebre de tren.","en":"Yes, I have train fever.","ok":false,"why":"Not a thing."},
+{"es":"No, tengo veinte años.","en":"No, I'm twenty.","ok":false,"why":"They asked about a fever, not your age."}]},
+{"npc_es":"Le recomiendo estas pastillas. Tome una cada ocho horas.","npc_en":"I recommend these pills. Take one every eight hours.","choices":[
+{"es":"¿Las tomo con comida?","en":"Do I take them with food?","ok":true},
+{"es":"Tomo ocho cada hora.","en":"I'll take eight every hour.","ok":false,"why":"Dangerous! One every eight hours."},
+{"es":"¿Tomo el bus de las ocho?","en":"Do I take the eight o'clock bus?","ok":false,"why":"«Tomar» here means taking medicine."}]},
+{"npc_es":"Sí, mejor después de comer. Y tome mucha agua.","npc_en":"Yes, better after eating. And drink lots of water.","choices":[
+{"es":"Muy bien, gracias. ¿Cuánto le debo?","en":"Very good, thanks. How much do I owe you?","ok":true},
+{"es":"Tomo mucha comida.","en":"I eat a lot of food.","ok":false,"why":"They said water."},
+{"es":"Después de comer, me duele.","en":"After eating, it hurts me.","ok":false,"why":"That's a new symptom, not a reply to the advice."}]}]},
+
+{"id":"health-2","scenario":"health","level":5,"title":"Me robaron el celular","title_en":"My phone was stolen","setting_en":"Your phone was stolen in Medellín. You report it at the police station.",
+"turns":[
+{"npc_es":"Buenas tardes. ¿Qué le pasó?","npc_en":"Good afternoon. What happened to you?","choices":[
+{"es":"Me robaron el celular mientras esperaba el metro, hace como una hora.","en":"My phone was stolen while I was waiting for the metro, about an hour ago.","ok":true},
+{"es":"Me pasó el celular.","en":"The phone passed me.","ok":false,"why":"«¿Qué le pasó?» asks what happened to you."},
+{"es":"Robé un celular.","en":"I stole a phone.","ok":false,"why":"That says you stole it!"}]},
+{"npc_es":"¿Pudo ver a la persona que se lo llevó?","npc_en":"Were you able to see the person who took it?","choices":[
+{"es":"No muy bien; fue muy rápido. Solo sé que llevaba una gorra roja.","en":"Not very well; it was very fast. I only know they were wearing a red cap.","ok":true},
+{"es":"Sí, se lo llevó a su casa.","en":"Yes, they took it to their house.","ok":false,"why":"You can't know that."},
+{"es":"No, no pude ver el metro.","en":"No, I couldn't see the metro.","ok":false,"why":"They asked about the person."}]},
+{"npc_es":"Vamos a hacer la denuncia. Necesito que me diga la marca y el modelo.","npc_en":"Let's file the report. I need you to tell me the brand and model.","choices":[
+{"es":"Es un iPhone negro. ¿Necesitaría también el número de serie?","en":"It's a black iPhone. Would you also need the serial number?","ok":true},
+{"es":"La marca es Medellín.","en":"The brand is Medellín.","ok":false,"why":"That's the city."},
+{"es":"No quiero que me denuncie.","en":"I don't want you to report me.","ok":false,"why":"The report is about the theft, not about you."}]},
+{"npc_es":"Si lo tiene, mejor. Con esta copia de la denuncia puede reclamar al seguro.","npc_en":"If you have it, even better. With this copy of the report you can claim on your insurance.","choices":[
+{"es":"Muchas gracias. Ojalá aparezca, pero al menos tengo el seguro.","en":"Thank you very much. I hope it turns up, but at least I have insurance.","ok":true},
+{"es":"No, prefiero que no aparezca.","en":"No, I'd rather it didn't turn up.","ok":false,"why":"You want it back!"},
+{"es":"¿El seguro está seguro?","en":"Is the insurance safe?","ok":false,"why":"A pun, but not useful here."}]}]},
+
+{"id":"plans-1","scenario":"plans","level":2,"title":"¿Qué hacemos mañana?","title_en":"What should we do tomorrow?","setting_en":"Making plans with a new friend in Montevideo.",
+"turns":[
+{"npc_es":"¿Qué vas a hacer mañana?","npc_en":"What are you going to do tomorrow?","choices":[
+{"es":"No tengo planes todavía. ¿Por qué?","en":"I don't have plans yet. Why?","ok":true},
+{"es":"Ayer fui al museo.","en":"Yesterday I went to the museum.","ok":false,"why":"They asked about tomorrow."},
+{"es":"Mañana es martes.","en":"Tomorrow is Tuesday.","ok":false,"why":"True, but it's not about your plans."}]},
+{"npc_es":"Vamos a la playa con unos amigos. ¿Quieres venir?","npc_en":"We're going to the beach with some friends. Do you want to come?","choices":[
+{"es":"¡Me encantaría! ¿A qué hora salimos?","en":"I'd love to! What time do we leave?","ok":true},
+{"es":"Sí, quiero venir ayer.","en":"Yes, I want to come yesterday.","ok":false,"why":"Wrong day."},
+{"es":"No, la playa está en la playa.","en":"No, the beach is at the beach.","ok":false,"why":"Doesn't answer the invitation."}]},
+{"npc_es":"A las diez. Te paso a buscar por tu hotel.","npc_en":"At ten. I'll pick you up at your hotel.","choices":[
+{"es":"Perfecto. ¿Llevo algo de comer?","en":"Perfect. Should I bring something to eat?","ok":true},
+{"es":"¿Mi hotel va a la playa?","en":"Is my hotel going to the beach?","ok":false,"why":"Your friend is picking you up there."},
+{"es":"A las diez tengo diez.","en":"At ten I have ten.","ok":false,"why":"Doesn't make sense."}]},
+{"npc_es":"Si quieres, trae fruta. Nosotros llevamos el mate.","npc_en":"If you want, bring fruit. We'll bring the mate.","choices":[
+{"es":"Dale, nos vemos mañana.","en":"Okay, see you tomorrow.","ok":true},
+{"es":"No me gusta la fruta de mate.","en":"I don't like mate fruit.","ok":false,"why":"Mate is a tea-like drink, not a fruit."},
+{"es":"Traigo el hotel.","en":"I'll bring the hotel.","ok":false,"why":"Not possible!"}]}]},
+
+{"id":"plans-2","scenario":"plans","level":5,"title":"Cambio de planes","title_en":"Change of plans","setting_en":"Your friend in San José calls: tomorrow's hike might not happen.",
+"turns":[
+{"npc_es":"Oye, dicen que mañana va a llover todo el día. ¿Qué hacemos con la caminata?","npc_en":"Hey, they say it's going to rain all day tomorrow. What do we do about the hike?","choices":[
+{"es":"Si llueve tanto, sería mejor dejarla para el sábado, ¿no crees?","en":"If it rains that much, it'd be better to leave it for Saturday, don't you think?","ok":true},
+{"es":"Caminamos con la lluvia de ayer.","en":"We walk with yesterday's rain.","ok":false,"why":"Mixes up the days."},
+{"es":"No hacemos nada con la caminata, la caminata hace.","en":"We do nothing with the hike; the hike does.","ok":false,"why":"Doesn't make sense."}]},
+{"npc_es":"El sábado no puedo, tengo un cumpleaños. ¿Y si vamos el domingo temprano?","npc_en":"I can't on Saturday, I have a birthday party. What if we go early on Sunday?","choices":[
+{"es":"Me parece bien, siempre y cuando no salgamos antes de las seis.","en":"Sounds good to me, as long as we don't leave before six.","ok":true},
+{"es":"Feliz cumpleaños el domingo.","en":"Happy birthday on Sunday.","ok":false,"why":"The birthday is on Saturday, and it isn't theirs."},
+{"es":"El domingo no existe.","en":"Sunday doesn't exist.","ok":false,"why":"A joke, not a plan."}]},
+{"npc_es":"Jaja, tranquilo. ¿Y mañana qué hacemos si llueve?","npc_en":"Haha, relax. And what do we do tomorrow if it rains?","choices":[
+{"es":"Podríamos ir al Museo del Oro y después a tomar un café.","en":"We could go to the Gold Museum and then get a coffee.","ok":true},
+{"es":"Si llueve, me quedaría mojado afuera todo el día.","en":"If it rains, I'd stay wet outside all day.","ok":false,"why":"Not a great plan."},
+{"es":"Mañana fue lluvioso.","en":"Tomorrow was rainy.","ok":false,"why":"Past tense for tomorrow."}]},
+{"npc_es":"¡Pura vida! Te escribo en la mañana para ver a qué hora nos encontramos.","npc_en":"Great! I'll text you in the morning to see what time we meet.","choices":[
+{"es":"Dale, quedo pendiente de tu mensaje. ¡Que descanses!","en":"Okay, I'll be waiting for your message. Rest well!","ok":true},
+{"es":"Pura vida, pero no me escribas.","en":"Great, but don't text me.","ok":false,"why":"Contradicts the plan."},
+{"es":"¿A qué hora es la mañana?","en":"What time is the morning?","ok":false,"why":"They'll text you to set a time."}]}]}
+]
