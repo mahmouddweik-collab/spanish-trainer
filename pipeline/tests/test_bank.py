@@ -48,3 +48,12 @@ def test_vosotros_no_false_positives():
     for s in ["Son las dieciséis.", "Tengo veintiséis años.", "Compré unos esquís.", "Vivo en la ciudad.",
               "Es verdad.", "¿Usted tiene sed?", "David llegó.", "Fui a Asís.", "Tengo salud.", "Una red wifi."]:
         assert not has_vosotros(s), s
+
+def test_every_clip_is_audio():
+    b = json.load(open(BANK))
+    root = os.path.join(os.path.dirname(BANK), "..")
+    for x in b:
+        p = os.path.join(root, x["audio"])
+        assert os.path.exists(p), p
+        head = open(p, "rb").read(4)
+        assert head[:3] == b"ID3" or head[0] == 0xFF, p

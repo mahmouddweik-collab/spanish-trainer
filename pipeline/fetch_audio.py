@@ -14,7 +14,7 @@ def fetch(item):
         try:
             with urllib.request.urlopen(url, timeout=30) as r:
                 data = r.read()
-            if len(data) > 1000:
+            if len(data) > 1000 and (data[:3] == b"ID3" or data[0] == 0xFF):
                 open(path, "wb").write(data)
                 return True
         except Exception:
