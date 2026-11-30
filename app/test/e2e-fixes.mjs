@@ -22,7 +22,7 @@ try {
   // 1. All clips fail, no Spanish voice: the listen ticket reveals its text.
   {
     const p = await browser.newPage();
-    await p.route('**/audio/*.bin', r => r.fulfill({ status: 404, body: '' }));
+    await p.route('**/audio/*.mp3', r => r.fulfill({ status: 404, body: '' }));
     await p.goto(URL_);
     await p.getByRole('button', { name: 'Find my level' }).click();
     await p.waitForTimeout(800);
@@ -33,7 +33,7 @@ try {
   {
     const p = await browser.newPage();
     await p.addInitScript(fakeVoice('ok'));
-    await p.route('**/audio/*.bin', r => r.fulfill({ status: 404, body: '' }));
+    await p.route('**/audio/*.mp3', r => r.fulfill({ status: 404, body: '' }));
     await p.goto(URL_);
     await p.getByRole('button', { name: 'Find my level' }).click();
     await p.getByRole('button', { name: 'Play audio' }).first().click();

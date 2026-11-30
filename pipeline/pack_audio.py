@@ -12,7 +12,7 @@ def main():
     for x in bank:
         by[x["scenario"]].append(x)
     for sc, items in by.items():
-        rel = f"audio/{sc}.bin"
+        rel = f"audio/{sc}.mp3"
         with open(os.path.join(ROOT, rel), "wb") as out:
             off = 0
             for x in items:

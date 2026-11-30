@@ -63,7 +63,7 @@ def test_audio_packs():
     root = os.path.join(os.path.dirname(BANK), "..")
     packs = {}
     for x in b:
-        assert x["pack"].startswith("audio/") and x["pack"].endswith(".bin")
+        assert x["pack"].startswith("audio/") and x["pack"].endswith(".mp3")
         if x["pack"] not in packs:
             packs[x["pack"]] = open(os.path.join(root, x["pack"]), "rb").read()
         chunk = packs[x["pack"]][x["offset"]:x["offset"] + x["length"]]
