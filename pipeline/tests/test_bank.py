@@ -72,3 +72,14 @@ def test_audio_packs():
         assert chunk == open(os.path.join(root, x["audio"]), "rb").read()
     assert len(packs) <= 12
     assert all(len(v) < 15 * 1024 * 1024 for v in packs.values())
+
+def test_vale_only_as_interjection():
+    assert note("Vale la pena intentarlo.") is None
+    assert note("¿Cuánto vale esto?") is None
+    assert note("Este reloj vale mucho.") is None
+    assert note("Vale, nos vemos mañana.") is not None
+    assert note("¡Vale!") is not None
+
+def test_bank_notes_current():
+    b = json.load(open(BANK))
+    assert all(x["latam"] == note(x["es"]) for x in b)

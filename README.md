@@ -19,9 +19,10 @@ It runs as a single web page with no build step and no server code. It is publis
   - listen and type (dictation)
   - say it in Spanish: type or speak your answer, then hear a native speaker
   - pick the natural reply to a line in a conversation
-- **Role-plays.** Every third session ends with a 4-turn conversation in one of 16 hand-written travel scenes.
+- **Role-plays.** Every third session ends with a 4-turn conversation in one of 16 hand-written travel scenes. Tap a reply or say it.
 - **Eight situations.** Small talk, transport, hotel, food and drink, directions, shopping and prices, health and emergencies, and making plans. You can focus a session on one of them.
-- **Spaced review.** A missed item comes back 2 items later, then after 6, then after 15, until you've answered it right three times.
+- **Spaced review.** Reviews follow the session's topic focus, and items waiting for review aren't drawn as new ones.
+- **Review timing.** A missed item comes back 2 items later, then after 6, then after 15, until you've answered it right three times.
 
 ## The audio
 
@@ -149,13 +150,9 @@ Why the audio is packed: an artifact version can hold at most 512 files, and 778
 
 ## Known limitations
 
-- "Vale la pena" gets a Spain-only note it doesn't need.
-- The forgiving spelling check (about 15% of the characters may differ) can accept a real word mix-up, such as *hombre* for *hambre*.
-- Role-play replies can be chosen but not spoken.
-- Review items ignore the session's scenario focus.
-- If you leave a ticket while dictation is still listening, the late transcript can land in the previous ticket.
-- The "progress can't be saved" note only shows on the home screen.
-- Spaced review: answering "Mine also works" can end a review early, and an item waiting for review can also turn up as a new item.
+- Level 6 is thin: 3–10 sentences per scenario, so top-level sessions borrow level 5 sentences.
+- The spelling check forgives small typos but marks a real different word as wrong (*hombre* for *hambre*). It only knows the words that appear in the sentence bank, so a typo that happens to be another word in the bank is marked wrong too.
+- Speaking answers, saving to a Claude account, and Claude's backup voice only work inside claude.ai, and the automated tests can't exercise them there.
 
 ## Credits and licences
 

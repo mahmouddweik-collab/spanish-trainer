@@ -1,6 +1,6 @@
 // Pasaporte Español: UI, screens and exercise flow.
-import { newState, placementItems, placeFromResults, record, adjustLevel, nextItems, loadState, saveState, reviewSlots } from './engine.js';
-import { checkTyped, distractors } from './check.js';
+import { newState, placementItems, placeFromResults, record, adjustLevel, nextItems, loadState, saveState, reviewSlots, undoMiss } from './engine.js';
+import { checkTyped, distractors, matchChoice, vocabulary } from './check.js';
 import { playClip, speak } from './voice.js';
 import { makeClipResolver } from './packs.js';
 const clipUrl = makeClipResolver((u) => fetch(u), (blob) => URL.createObjectURL(blob));
@@ -42,7 +42,7 @@ function persist() {
   saveState(safeStorage, A.state);
   if (A.cloud) {
     const snapshot = JSON.stringify(A.state);
-    saving = saving.then(() => A.cloud.set({ state: snapshot })).catch(() => {});
+    saving = saving.then(() => A.cloud && A.cloud.set({ state: snapshot })).catch(() => { A.cloud = null; A.cloudFailed = true; renderSaveNote(); });
   }
 }
 async function initCapabilities() {
@@ -108,6 +108,11 @@ function audioRow({ item, text, autoplay = false, onAudioFail = null }) {
 // ---------- speech input ----------
 const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
 let dictHandlers = null;
+let activeStop = null;   // stops whatever microphone session is running
+function stopListening() {
+  if (activeStop) { const f = activeStop; activeStop = null; try { f(); } catch {} }
+  if (dictHandlers) { dictHandlers.forEach(u => u()); dictHandlers = null; }
+}
 function micButton(onText) {
   const d = A.caps.dictation;
   if (!d && !SR) return null;
@@ -117,7 +122,8 @@ function micButton(onText) {
   btn.addEventListener('click', () => {
     if (d) {
       if (listening) { d.stop().catch(() => {}); return; }
-      if (dictHandlers) dictHandlers.forEach(u => u());
+      stopListening();
+      activeStop = () => d.stop().catch(() => {});
       dictHandlers = [
         d.onFinal(({ text }) => onText(text, true)),
         d.onPartial(({ text }) => onText(text, false)),
@@ -135,6 +141,8 @@ function micButton(onText) {
       rec.onresult = (ev) => { const r = ev.results[ev.results.length - 1]; onText(r[0].transcript, r.isFinal); };
       rec.onend = () => setUi(false);
       rec.onerror = () => { setUi(false); btn.remove(); };
+      stopListening();
+      activeStop = () => rec.abort();
       rec.start(); setUi(true);
     } catch { btn.remove(); }
   });
@@ -143,10 +151,23 @@ function micButton(onText) {
 
 // ---------- screens ----------
 const app = () => document.getElementById('app');
+function saveNoteText() {
+  if (A.cloud) return null;
+  if (A.cloudFailed) return A.persistent ? 'Saving to your Claude account failed. Progress is saved in this browser for now.' : 'Saving failed. Progress resets when you close the page.';
+  return A.persistent ? null : 'Progress can\'t be saved in this view. It resets when you close the page.';
+}
+function renderSaveNote() {
+  const old = document.getElementById('save-note'); if (old) old.remove();
+  const t = saveNoteText(); if (!t) return;
+  const header = app().querySelector('header.top');
+  if (header) header.after(h('p', { class: 'note', id: 'save-note', role: 'status', text: t }));
+}
 function frame(...content) {
+  stopListening();
   const root = app(); root.replaceChildren();
   const levelInfo = A.state.placed ? h('span', { class: 'cefr', text: `Level ${A.state.level} · ${CEFR[A.state.level]}` }) : null;
   root.append(h('header', { class: 'top' }, h('button', { class: 'brand', type: 'button', onclick: () => go('home') }, 'Pasaporte ', h('span', { text: 'Español' })), h('span', { class: 'spacer' }), levelInfo), ...content);
+  renderSaveNote();
   window.scrollTo(0, 0);
 }
 function levelBar(level) {
@@ -223,7 +244,7 @@ function home() {
     h('div', { class: 'row' },
       h('button', { class: 'btn ghost small', type: 'button', onclick: () => go('placement') }, 'Retake placement'),
       h('button', { class: 'btn ghost small', type: 'button', onclick: () => go('credits') }, 'About the recordings')),
-    h('p', { class: 'muted toast', text: A.cloud ? 'Progress is saved to your Claude account.' : (A.persistent ? 'Progress is saved in this browser.' : 'Progress can\'t be saved in this view. It resets when you close the page.') }),
+    saveNoteText() ? null : h('p', { class: 'muted toast', text: A.cloud ? 'Progress is saved to your Claude account.' : 'Progress is saved in this browser.' }),
   );
 }
 
@@ -289,14 +310,14 @@ function typedTicket(item, type, onResult, onNext) {
   const submit = () => {
     if (done) return;
     if (!input.value.trim()) { input.focus(); return; }
-    const r = checkTyped(input.value, item.es);
+    const r = checkTyped(input.value, item.es, A.vocab);
     const ok = r.verdict !== 'wrong';
     const box = h('div', { class: 'feedback ' + (r.verdict === 'exact' ? 'good' : r.verdict === 'close' ? 'close' : 'bad') },
       h('b', { text: r.verdict === 'exact' ? '¡Perfecto!' : r.verdict === 'close' ? 'Close enough. Counted as right.' : 'Not this time.' }),
       r.hint ? h('span', { text: r.hint }) : null,
       h('span', { class: 'muted', text: 'You wrote: ' + input.value }));
     if (!ok && type === 'say') {
-      box.append(h('button', { class: 'btn ghost small', type: 'button', onclick: (e) => { e.target.remove(); A.state = { ...A.state, ...undoLast(A.state, item.id) }; box.className = 'feedback good'; box.firstChild.textContent = 'Counted as right. There\'s often more than one way to say it.'; } }, 'Mine also works. Count it.'));
+      box.append(h('button', { class: 'btn ghost small', type: 'button', onclick: (e) => { e.target.remove(); if (A.beforeAnswer) A.state = undoMiss(A.beforeAnswer, item.id); A.sessionResults[A.sessionResults.length - 1] = true; persist(); box.className = 'feedback good'; box.firstChild.textContent = 'Counted as right. There\'s often more than one way to say it.'; } }, 'Mine also works. Count it.'));
     }
     finish(ok, box);
   };
@@ -313,15 +334,6 @@ function typedTicket(item, type, onResult, onNext) {
     stub);
   return article;
 }
-// "Mine also works": replace the last recorded miss for this item with a hit.
-function undoLast(state, id) {
-  const history = state.history.slice(); const window_ = state.window.slice();
-  if (history.length && history[history.length - 1].id === id) { history[history.length - 1] = { ...history[history.length - 1], correct: true }; window_[window_.length - 1] = true; }
-  const srs = { ...state.srs }; if (srs[id] && srs[id].step === 0) delete srs[id];
-  A.sessionResults[A.sessionResults.length - 1] = true;
-  return { history, window: window_, srs };
-}
-
 // reply: choose a natural reply to a line from a dialogue (computer voice)
 function replyTicket(turn, dlg, onResult, onNext) {
   const options = shuffle(turn.choices);
@@ -369,7 +381,7 @@ function runSession() {
     const q = queue[i];
     const onResult = (ok) => {
       A.sessionResults.push(ok);
-      if (q.kind === 'item') { A.state = record(A.state, q.it.id, ok); if (!ok) missed.push(q.it); }
+      if (q.kind === 'item') { A.beforeAnswer = A.state; A.state = record(A.state, q.it.id, ok); if (!ok) missed.push(q.it); }
     };
     const onNext = () => {
       if (q.kind === 'item' && missed.includes(q.it) && A.sessionResults[i] === true) missed.splice(missed.indexOf(q.it), 1);
@@ -398,13 +410,22 @@ function roleplayScreen(dlg, onDone) {
     const options = shuffle(turn.choices);
     const why = h('div');
     const buttons = options.map(c => h('button', { class: 'choice', type: 'button', lang: 'es', text: c.es }));
+    const heard = h('p', { class: 'muted', 'aria-live': 'polite' });
+    const mic = micButton((text, final) => {
+      heard.textContent = 'Heard: ' + text;
+      if (!final) return;
+      const idx = matchChoice(text, options);
+      if (idx < 0 || buttons[idx].disabled) { why.replaceChildren(h('div', { class: 'feedback bad' }, h('b', { text: 'That didn\'t match a reply.' }), h('span', { text: 'Try again, or tap one of the replies.' }))); return; }
+      buttons[idx].click();
+    });
     buttons.forEach((b, i) => b.addEventListener('click', () => {
       const c = options[i];
       if (!c.ok) { b.classList.add('wrong'); b.disabled = true; why.replaceChildren(h('div', { class: 'feedback bad' }, h('b', { text: 'Try another.' }), h('span', { text: c.why || '' }))); return; }
       log.append(h('div', { class: 'bubble me' }, h('span', { lang: 'es', text: c.es }), h('span', { class: 'en', text: c.en })));
       Promise.race([speakEs(c.es).catch(() => {}), new Promise(r => setTimeout(r, 6000))]).then(() => { t++; stepTurn(); });
     }));
-    area.replaceChildren(audioRow({ text: turn.npc_es, autoplay: true }), h('p', { class: 'label', text: 'Your reply' }), h('div', { class: 'choices' }, buttons), why);
+    stopListening();
+    area.replaceChildren(audioRow({ text: turn.npc_es, autoplay: true }), h('div', { class: 'row' }, h('p', { class: 'label', text: mic ? 'Your reply: tap or say it' : 'Your reply' }), h('span', { class: 'spacer' }), mic), h('div', { class: 'choices' }, buttons), heard, why);
   };
   frame(
     h('article', { class: 'ticket' },
@@ -456,7 +477,7 @@ async function boot() {
   A.state = loaded.state; A.persistent = loaded.persistent;
   try {
     const [bank, dialogues] = await Promise.all([fetch('data/bank.json').then(r => r.json()), fetch('data/dialogues.json').then(r => r.json())]);
-    A.bank = bank; A.dialogues = dialogues;
+    A.bank = bank; A.dialogues = dialogues; A.vocab = vocabulary(bank);
   } catch {
     frame(h('section', { class: 'hero' }, h('h2', { text: 'The lessons didn\'t load.' }), h('p', { text: 'Check your connection and reload the page.' })));
     return;

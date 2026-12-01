@@ -98,3 +98,34 @@ test('reviewSlots reports what a session will take', async () => {
   assert.equal(reviewSlots(10, 0), 1);
   assert.equal(reviewSlots(10, 7), 3);
 });
+test('scenario focus also applies to reviews', () => {
+  let s = { ...newState(), level: 3, placed: true };
+  const hotelMiss = bank.find(x => x.level === 3 && x.scenario === 'hotel');
+  const healthMiss = bank.find(x => x.level === 3 && x.scenario === 'health');
+  s = record(s, healthMiss.id, false, 0); s = record(s, hotelMiss.id, false, 0);
+  s = { ...s, counter: 50 };
+  const items = nextItems(s, bank, 10, seeded(3), 'hotel');
+  assert.ok(items.every(x => x.scenario === 'hotel'));
+  assert.ok(items.some(x => x.id === hotelMiss.id && x.review));
+});
+test('items waiting for review are not drawn as new items', () => {
+  let s = { ...newState(), level: 2, placed: true };
+  const waiting = bank.filter(x => x.level === 2).slice(0, 30);
+  for (const w of waiting) s = record(s, w.id, false, 0);   // all scheduled, none due yet (counter 30, due 32+)
+  for (let k = 0; k < 5; k++) {
+    const items = nextItems({ ...s, history: [] }, bank, 10, seeded(k + 1));
+    assert.ok(items.every(x => !s.srs[x.id] || x.review), 'a scheduled item appeared as new');
+  }
+});
+test('undoMiss replays the answer as correct from the earlier state', async () => {
+  const { undoMiss } = await import('../js/engine.js');
+  let s = { ...newState(), level: 2 };
+  const it = bank[0];
+  s = record(s, it.id, false, 0); s = record(s, it.id, true, 0);   // step 1, mid-schedule
+  const before = s;
+  const missed = record(before, it.id, false, 0);
+  const undone = undoMiss(before, it.id);
+  assert.equal(missed.srs[it.id].step, 0);
+  assert.equal(undone.srs[it.id].step, 2);                          // advanced, not graduated or reset
+  assert.equal(undone.window[undone.window.length - 1], true);
+});

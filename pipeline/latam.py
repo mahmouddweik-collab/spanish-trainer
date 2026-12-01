@@ -31,7 +31,6 @@ GLOSSARY = [
     (r"(coger|cojo|coges|coge|cogemos|cogen|cogí|cogió|cogimos|cogieron|coja|cogido)", "coger → tomar / agarrar (in much of Latin America «coger» is vulgar)"),
     (r"gafas", "gafas → lentes / anteojos"),
     (r"patatas?", "patata → papa"),
-    (r"vale", "vale → está bien / de acuerdo / dale"),
     (r"pisos?", "piso (apartment) → departamento / apartamento"),
     (r"autobús|autobuses", "autobús → camión (MX) / colectivo (AR) / bus"),
     (r"conducir|conduce|conduzco|conduces|conducía", "conducir → manejar"),
@@ -44,6 +43,12 @@ GLOSSARY = [
 ]
 _GLOSS = [(re.compile(r"\b(" + p + r")\b", re.I), n) for p, n in GLOSSARY]
 
+# «vale» is Spain-only only as the interjection "OK" (not «vale la pena», not "costs").
+_VALE = re.compile(r"(?:^|[.!?¡¿]\s*)vale\s*(?:[,.!]|$)", re.I)
+VALE_NOTE = "vale → está bien / de acuerdo / dale"
+
 def note(es: str):
     notes = [n for rx, n in _GLOSS if rx.search(es)]
+    if _VALE.search(es):
+        notes.append(VALE_NOTE)
     return "; ".join(notes) if notes else None

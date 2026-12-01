@@ -54,6 +54,11 @@ export function record(state, itemId, correct, now = Date.now()) {
   };
 }
 
+// "Mine also works": replay the answer as correct from the state before the miss was recorded.
+export function undoMiss(prevState, itemId, now = Date.now()) {
+  return record(prevState, itemId, true, now);
+}
+
 export function adjustLevel(state) {
   if (state.window.length < WINDOW) return state;
   const rate = state.window.filter(Boolean).length / state.window.length;
@@ -72,7 +77,9 @@ export function reviewSlots(n, dueCount) {
 
 export function nextItems(state, bank, n = 10, rand = Math.random, scenario = null) {
   const L = state.level;
-  const dueCount = Object.values(state.srs).filter(v => v.due <= state.counter).length;
+  const inFocus = (x) => !scenario || x.scenario === scenario;
+  const byId0 = new Map(bank.map(x => [x.id, x]));
+  const dueCount = Object.entries(state.srs).filter(([id, v]) => v.due <= state.counter && byId0.has(Number(id)) && inFocus(byId0.get(Number(id)))).length;
   const nUp = Math.round(n * 0.2), nRev = reviewSlots(n, dueCount), nCur = n - nUp - nRev;
   const recent = new Set(state.history.slice(-RECENT).map(h => h.id));
   const used = new Set();
@@ -83,11 +90,12 @@ export function nextItems(state, bank, n = 10, rand = Math.random, scenario = nu
     .filter(([, v]) => v.due <= state.counter)
     .sort((a, b) => a[1].due - b[1].due)
     .map(([id]) => byId.get(Number(id)))
-    .filter(Boolean);
+    .filter(x => x && inFocus(x));
   for (const it of due.slice(0, nRev)) { out.push({ ...it, review: true }); used.add(it.id); }
 
   const take = (level, k) => {
-    const fits = x => x.level === level && !used.has(x.id) && (!scenario || x.scenario === scenario);
+    // Items on the review schedule only come back through the review slot.
+    const fits = x => x.level === level && !used.has(x.id) && !(x.id in state.srs) && inFocus(x);
     let pool = shuffle(bank.filter(x => fits(x) && !recent.has(x.id)), rand);
     if (pool.length < k) pool = pool.concat(shuffle(bank.filter(x => fits(x) && recent.has(x.id)), rand));
     const got = pool.slice(0, k);

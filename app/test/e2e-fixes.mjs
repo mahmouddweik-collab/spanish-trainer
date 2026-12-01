@@ -72,5 +72,54 @@ try {
     }
     await p.close();
   }
+  // 5. Storage unavailable: the note shows from the very first screen.
+  {
+    const p = await browser.newPage();
+    await p.addInitScript(() => { Object.defineProperty(window, 'localStorage', { get() { throw new Error('blocked'); } }); });
+    await p.goto(URL_);
+    await p.waitForSelector('text=Find my level');
+    assert(await p.getByText(/can.t be saved/).count() >= 1, 'no-storage note shows on the welcome screen');
+    await p.close();
+  }
+  // 6. Leaving a ticket stops the microphone; 7. role-play replies can be spoken.
+  {
+    const p = await browser.newPage();
+    await p.addInitScript(fakeVoice('ok')); await p.addInitScript(placedState);
+    await p.addInitScript(() => {
+      window.__recs = [];
+      window.SpeechRecognition = window.webkitSpeechRecognition = class { start() { window.__recs.push(this); } stop() { this.stopped = true; this.onend && this.onend(); } abort() { this.aborted = true; this.onend && this.onend(); } };
+      window.__say = (text) => { const r = window.__recs[window.__recs.length - 1]; const res = Object.assign([{ transcript: text }], { isFinal: true }); r.onresult({ results: [res] }); };
+    });
+    await p.goto(URL_);
+    await p.getByRole('button', { name: 'Start session' }).click();
+    let checkedMic = false;
+    for (let i = 0; i < 12; i++) {
+      const label = (await p.locator('.ticket .label').first().textContent()) || '';
+      if (label.startsWith('Say it in Spanish') && !checkedMic) {
+        await p.getByRole('button', { name: 'Answer by speaking' }).click();
+        await p.getByRole('button', { name: 'Show me' }).click();
+        await p.getByRole('button', { name: 'Continue' }).click();
+        const r = await p.evaluate(() => { const x = window.__recs[window.__recs.length - 1]; return !!(x && (x.aborted || x.stopped)); });
+        assert(r, 'leaving a ticket stops the microphone');
+        checkedMic = true; continue;
+      }
+      if (await p.locator('.ticket input[type=text]').count()) { await p.locator('.ticket input[type=text]').fill('x'); await p.getByRole('button', { name: 'Check' }).click(); }
+      else await p.locator('.choice').first().click();
+      await p.getByRole('button', { name: /Continue|See session results/ }).click();
+    }
+    assert(checkedMic, 'session included a say-it ticket');
+    // role-play: speak each choice until one is accepted
+    const texts = await p.locator('.stub .choice').allTextContents();
+    const before = await p.locator('.bubble.me').count();
+    let spoke = false;
+    for (const t of texts) {
+      await p.getByRole('button', { name: 'Answer by speaking' }).click();
+      await p.evaluate((t) => window.__say(t), t);
+      await p.waitForTimeout(150);
+      if (await p.locator('.bubble.me').count() > before) { spoke = true; break; }
+    }
+    assert(spoke, 'a spoken role-play reply is accepted');
+    await p.close();
+  }
 } finally { await browser.close(); srv.kill(); }
 process.exit(fails.length ? 1 : 0);

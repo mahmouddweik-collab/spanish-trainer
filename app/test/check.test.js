@@ -33,3 +33,19 @@ test('pickVoice preference', () => {
   assert.equal(pickVoice([v('en-US')]), null);
   assert.equal(pickVoice([]), null);
 });
+import { matchChoice } from '../js/check.js';
+test('a real but different word is wrong, not a typo', () => {
+  const vocab = new Set(['tengo', 'hambre', 'hombre', 'el', 'bano']);
+  const r = checkTyped('Tengo hombre', 'Tengo hambre', vocab);
+  assert.equal(r.verdict, 'wrong'); assert.match(r.hint, /hombre/); assert.match(r.hint, /hambre/);
+  assert.equal(checkTyped('Tengo hambr', 'Tengo hambre', vocab).verdict, 'close');
+  assert.equal(checkTyped('tengo hambre', 'Tengo hambre', vocab).verdict, 'exact');
+  assert.equal(checkTyped('Tengo hombre', 'Tengo hambre').verdict, 'close'); // no vocab given: old behaviour
+});
+test('matchChoice maps a spoken reply to a choice', () => {
+  const choices = [{ es: 'Sí, llegué ayer. ¿Y tú?' }, { es: 'Sí, me quedo a la izquierda.' }, { es: 'No, gracias, ya comí.' }];
+  assert.equal(matchChoice('si llegue ayer y tu', choices), 0);
+  assert.equal(matchChoice('no gracias ya comí', choices), 2);
+  assert.equal(matchChoice('me gusta el fútbol', choices), -1);
+  assert.equal(matchChoice('', choices), -1);
+});
